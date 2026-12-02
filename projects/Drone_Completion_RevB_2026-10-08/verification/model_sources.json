@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Button_Switch_SMD.3dshapes/SW_Push_1P1T_NO_CK_KMR2.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Button_Switch_SMD.3dshapes/SW_Push_1P1T_NO_CK_KMR2.step",
+    "bytes": 115207,
+    "result": "OK"
+  },
+  {
+    "name": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+    "bytes": 43450,
+    "result": "OK"
+  },
+  {
+    "name": "Connector_JST.3dshapes/JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_JST.3dshapes/JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical.step",
+    "bytes": 205681,
+    "result": "OK"
+  },
+  {
+    "name": "Connector_JST.3dshapes/JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_JST.3dshapes/JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical.step",
+    "bytes": 254733,
+    "result": "OK"
+  },
+  {
+    "name": "Connector_JST.3dshapes/JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_JST.3dshapes/JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical.step",
+    "bytes": 305851,
+    "result": "OK"
+  },
+  {
+    "name": "Connector_JST.3dshapes/JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_JST.3dshapes/JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical.step",
+    "bytes": 353540,
+    "result": "OK"
+  },
+  {
+    "name": "Connector_PinHeader_1.27mm.3dshapes/PinHeader_2x05_P1.27mm_Vertical_SMD.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_PinHeader_1.27mm.3dshapes/PinHeader_2x05_P1.27mm_Vertical_SMD.step",
+    "bytes": 336682,
+    "result": "OK"
+  },
+  {
+    "name": "Connector_USB.3dshapes/USB_Micro-B_Amphenol_10103594-0001LF_Horizontal.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_USB.3dshapes/USB_Micro-B_Amphenol_10103594-0001LF_Horizontal.step",
+    "error": "404 Client Error: Not Found for url: https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_USB.3dshapes/USB_Micro-B_Amphenol_10103594-0001LF_Horizontal.step"
+  },
+  {
+    "name": "Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+    "bytes": 44789,
+    "result": "OK"
+  },
+  {
+    "name": "LED_SMD.3dshapes/LED_0603_1608Metric.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/LED_SMD.3dshapes/LED_0603_1608Metric.step",
+    "bytes": 77068,
+    "result": "OK"
+  },
+  {
+    "name": "Package_LGA.3dshapes/Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_LGA.3dshapes/Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering.step",
+    "bytes": 73927,
+    "result": "OK"
+  },
+  {
+    "name": "Package_LGA.3dshapes/LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_LGA.3dshapes/LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y.step",
+    "bytes": 136601,
+    "result": "OK"
+  },
+  {
+    "name": "Package_QFP.3dshapes/LQFP-64_10x10mm_P0.5mm.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_QFP.3dshapes/LQFP-64_10x10mm_P0.5mm.step",
+    "bytes": 867325,
+    "result": "OK"
+  },
+  {
+    "name": "Package_SON.3dshapes/Texas_X2SON-4_1x1mm_P0.65mm.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_SON.3dshapes/Texas_X2SON-4_1x1mm_P0.65mm.step",
+    "error": "404 Client Error: Not Found for url: https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_SON.3dshapes/Texas_X2SON-4_1x1mm_P0.65mm.step"
+  },
+  {
+    "name": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+    "bytes": 87532,
+    "result": "OK"
+  },
+  {
+    "name": "Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+    "bytes": 99639,
+    "result": "OK"
+  },
+  {
+    "name": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+    "bytes": 40618,
+    "result": "OK"
+  }
+]

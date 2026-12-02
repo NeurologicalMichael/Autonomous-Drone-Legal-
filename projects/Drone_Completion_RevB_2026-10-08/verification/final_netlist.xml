@@ -1,0 +1,2523 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\micha\Documents\Codex\drone_completion_build_20261008\hardware\revision_B_working\Finished Autonomous Drone PCB.kicad_sch</source>
+    <date>2026-10-08T11:37:46</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Larger Drone FC — Revision B</title>
+        <company/>
+        <rev>B</rev>
+        <date>2026-10-08</date>
+        <source>Finished Autonomous Drone PCB.kicad_sch</source>
+        <comment number="1" value="External regulated 5 V only; BAT_RAW is voltage sensing."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7bf7756c-da39-5e4b-bd78-bd798a5b4f37</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>2.2 uF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71A225KE15D</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=GRM188R71A225KE15D</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71A225KE15D"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=GRM188R71A225KE15D"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ac783e07-5688-5397-ba7b-863839c00666</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>2.2 uF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71A225KE15D</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=GRM188R71A225KE15D</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71A225KE15D"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=GRM188R71A225KE15D"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a393572-bfa4-5d98-88ab-481eac071272</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4cfea987-b56c-5429-99cd-dd2772531a08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1b32167a-06e4-565f-ba7e-9048ab998b60</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1119c898-1540-5ddf-a258-2fbc27040480</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b9a9ab8-1a9b-5abb-a260-66ad5fe70cce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a435494b-ad72-5b8d-9752-cdf75fa80fa9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>12 pF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1885C1H120JA01D</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=GRM1885C1H120JA01D</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1885C1H120JA01D"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=GRM1885C1H120JA01D"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8545155d-d8ea-5a9b-88d4-061df31d7582</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>12 pF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM1885C1H120JA01D</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=GRM1885C1H120JA01D</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM1885C1H120JA01D"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=GRM1885C1H120JA01D"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d85d4c8-6ed5-5bfd-a97e-1a7dd5cdb518</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3afb1a6-2d90-5cf0-9b71-61a2234eca71</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>4.7 uF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R61A475KE15D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C71633.html</field>
+        <field name="LCSC_Part">C71633</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R61A475KE15D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C71633.html"/>
+      <property name="LCSC_Part" value="C71633"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0baf7ac6-41a9-59a8-9d20-47bcc2646366</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>4.7 uF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R61A475KE15D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C71633.html</field>
+        <field name="LCSC_Part">C71633</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R61A475KE15D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C71633.html"/>
+      <property name="LCSC_Part" value="C71633"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>904b32b3-ffaf-5801-81dc-a6b68ba37285</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>245a62f0-a318-5dae-bcf4-fae448bf778c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2c602339-b2dc-5948-91b5-0c0bc5ed71a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8af5cff4-eefe-536a-b139-2fce269adc89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>4.7 uF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R61A475KE15D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C71633.html</field>
+        <field name="LCSC_Part">C71633</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R61A475KE15D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C71633.html"/>
+      <property name="LCSC_Part" value="C71633"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d9c2c7c-7fb5-5e27-88bb-09ca1b1d76c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>965505fe-f963-5566-862f-66bc56360a43</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d640fcb-0764-59d6-8066-02ebc3320a23</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>100 nF</value>
+      <footprint>Drone_RevB:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C77055.html</field>
+        <field name="LCSC_Part">C77055</field>
+        <field name="Footprint">Drone_RevB:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C77055.html"/>
+      <property name="LCSC_Part" value="C77055"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD__C_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>880b93d1-90a3-56f0-88d7-15b8d08d289d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>LED</value>
+      <footprint>Drone_RevB:LED_SMD__LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Lite-On</field>
+        <field name="MPN">LTST-C190KGKT</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=LTST-C190KGKT</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:LED_SMD__LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__LED" description="Light emitting diode"/>
+      <property name="Manufacturer" value="Lite-On"/>
+      <property name="MPN" value="LTST-C190KGKT"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=LTST-C190KGKT"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED_SMD__LED_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>653781b1-221a-5dbb-af45-f764483ef5bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>M2 2.2 mm</value>
+      <footprint>Drone_RevB:MountingHole__MountingHole_2.2mm_M2</footprint>
+      <fields>
+        <field name="Footprint">Drone_RevB:MountingHole__MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Mechanical__MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole__MountingHole_2.2mm_M2"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08cdf1fe-128f-5b26-b033-864d54d48454</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M2 2.2 mm</value>
+      <footprint>Drone_RevB:MountingHole__MountingHole_2.2mm_M2</footprint>
+      <fields>
+        <field name="Footprint">Drone_RevB:MountingHole__MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Mechanical__MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole__MountingHole_2.2mm_M2"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>431da002-97ff-5f52-8506-16a13d26caab</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>M2 2.2 mm</value>
+      <footprint>Drone_RevB:MountingHole__MountingHole_2.2mm_M2</footprint>
+      <fields>
+        <field name="Footprint">Drone_RevB:MountingHole__MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Mechanical__MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole__MountingHole_2.2mm_M2"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f1335dc3-000a-5fad-a856-6387b9101945</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M2 2.2 mm</value>
+      <footprint>Drone_RevB:MountingHole__MountingHole_2.2mm_M2</footprint>
+      <fields>
+        <field name="Footprint">Drone_RevB:MountingHole__MountingHole_2.2mm_M2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Mechanical__MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole__MountingHole_2.2mm_M2"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d99da197-a6b8-5458-8ebe-9bf0a2f8837e</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_ARM_JTAG_SWD_10</value>
+      <footprint>Drone_RevB:Connector_PinHeader_1.27mm__PinHeader_2x05_P1.27mm_Vertical_SMD</footprint>
+      <fields>
+        <field name="Manufacturer">Harwin</field>
+        <field name="MPN">M50-3600542</field>
+        <field name="Supplier_URL">https://www.harwin.com/products/M50-3600542</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Connector_PinHeader_1.27mm__PinHeader_2x05_P1.27mm_Vertical_SMD</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Connector__Conn_ARM_JTAG_SWD_10" description="Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"/>
+      <property name="Manufacturer" value="Harwin"/>
+      <property name="MPN" value="M50-3600542"/>
+      <property name="Supplier_URL" value="https://www.harwin.com/products/M50-3600542"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="Cortex Debug Connector ARM SWD JTAG"/>
+      <property name="ki_fp_filters" value="Connector_PinHeader_1.27mm__PinHeader_2x05_P1.27mm_Vertical_SMD"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>32063e37-cf4f-5ca0-adea-2de097e82373</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="10"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Conn_01x05</value>
+      <footprint>Drone_RevB:Connector_JST__JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical</footprint>
+      <fields>
+        <field name="Manufacturer">JST</field>
+        <field name="MPN">BM05B-GHS-TBT(LF)(SN)</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=BM05B-GHS-TBT%28LF%29%28SN%29</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Connector_JST__JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Connector_Generic__Conn_01x05" description="Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="MPN" value="BM05B-GHS-TBT(LF)(SN)"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=BM05B-GHS-TBT%28LF%29%28SN%29"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector_JST__JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a3bbdc4-24fb-5123-90e2-c3ac02807075</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>Conn_01x04</value>
+      <footprint>Drone_RevB:Connector_JST__JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical</footprint>
+      <fields>
+        <field name="Manufacturer">JST</field>
+        <field name="MPN">BM04B-GHS-TBT(LF)(SN)</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=BM04B-GHS-TBT%28LF%29%28SN%29</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Connector_JST__JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Connector_Generic__Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="MPN" value="BM04B-GHS-TBT(LF)(SN)"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=BM04B-GHS-TBT%28LF%29%28SN%29"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector_JST__JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c2c77b3-3c6a-5cfe-929d-65d07fc06f63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>Conn_01x02</value>
+      <footprint>Drone_RevB:Connector_JST__JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</footprint>
+      <fields>
+        <field name="Manufacturer">JST</field>
+        <field name="MPN">BM02B-GHS-TBT(LF)(SN)</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=BM02B-GHS-TBT%28LF%29%28SN%29</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Connector_JST__JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Connector_Generic__Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="MPN" value="BM02B-GHS-TBT(LF)(SN)"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=BM02B-GHS-TBT%28LF%29%28SN%29"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector_JST__JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5ce4a123-aaf6-5d0f-be90-49361ea35042</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>Conn_01x03</value>
+      <footprint>Drone_RevB:Connector_JST__JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical</footprint>
+      <fields>
+        <field name="Manufacturer">JST</field>
+        <field name="MPN">BM03B-GHS-TBT(LF)(SN)</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=BM03B-GHS-TBT%28LF%29%28SN%29</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Connector_JST__JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Connector_Generic__Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="MPN" value="BM03B-GHS-TBT(LF)(SN)"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=BM03B-GHS-TBT%28LF%29%28SN%29"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector_JST__JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d6150c8c-301c-51f6-817e-5b7493e4cdb7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>USB_B_Micro</value>
+      <footprint>Drone_RevB:Connector_USB__USB_Micro-B_Amphenol_10103594-0001LF_Horizontal</footprint>
+      <fields>
+        <field name="Manufacturer">Amphenol ICC</field>
+        <field name="MPN">10103594-0001LF</field>
+        <field name="Supplier_URL">https://www.amphenol-cs.com/product/101035940001lf.html</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Connector_USB__USB_Micro-B_Amphenol_10103594-0001LF_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Connector__USB_B_Micro" description="USB Micro Type B connector"/>
+      <property name="Manufacturer" value="Amphenol ICC"/>
+      <property name="MPN" value="10103594-0001LF"/>
+      <property name="Supplier_URL" value="https://www.amphenol-cs.com/product/101035940001lf.html"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="connector USB micro"/>
+      <property name="ki_fp_filters" value="Connector_USB__USB_Micro-B_Amphenol_10103594-0001LF_Horizontal"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9874913d-8caa-5041-b197-9a339bc6e992</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="SH"/>
+            <pin num="5"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>RECEIVER_UART3</value>
+      <footprint>Drone_RevB:Connector_JST__JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical</footprint>
+      <fields>
+        <field name="Manufacturer">JST</field>
+        <field name="MPN">BM04B-GHS-TBT(LF)(SN)</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=BM04B-GHS-TBT%28LF%29%28SN%29</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Connector_JST__JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Connector_Generic__Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="MPN" value="BM04B-GHS-TBT(LF)(SN)"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=BM04B-GHS-TBT%28LF%29%28SN%29"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector_JST__JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b82a3445-591b-58b7-a3e7-f282d94ab0e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>MAG_I2C1</value>
+      <footprint>Drone_RevB:Connector_JST__JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical</footprint>
+      <fields>
+        <field name="Manufacturer">JST</field>
+        <field name="MPN">BM04B-GHS-TBT(LF)(SN)</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=BM04B-GHS-TBT%28LF%29%28SN%29</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Connector_JST__JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Connector_Generic__Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="MPN" value="BM04B-GHS-TBT(LF)(SN)"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=BM04B-GHS-TBT%28LF%29%28SN%29"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector_JST__JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f105e745-f85a-5ceb-8c65-a01d2fe64bf5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Drone_RevB:Resistor_SMD__R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="Resistor_SMD__R_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2881b0e3-731a-5583-a122-a8b7112deac7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>47k</value>
+      <footprint>Drone_RevB:Resistor_SMD__R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0747KL</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=RC0603FR-0747KL</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0747KL"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=RC0603FR-0747KL"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="Resistor_SMD__R_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>39bd65fa-76d4-5426-9966-69fe774394ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>Drone_RevB:Resistor_SMD__R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="Resistor_SMD__R_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fbca84e2-ac90-5ff6-ad16-106cd490f6e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1 kOhm</value>
+      <footprint>Drone_RevB:Resistor_SMD__R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-071KL</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=RC0603FR-071KL</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-071KL"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=RC0603FR-071KL"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="Resistor_SMD__R_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>404c4d73-c414-57d6-b852-f705779d0888</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10 kOhm</value>
+      <footprint>Drone_RevB:Resistor_SMD__R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="Resistor_SMD__R_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>66bf48f7-5e70-51aa-b13e-f90cee9907c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>4.7 kOhm</value>
+      <footprint>Drone_RevB:Resistor_SMD__R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-074K7L</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=RC0603FR-074K7L</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-074K7L"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=RC0603FR-074K7L"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="Resistor_SMD__R_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8efe3c51-9e25-54db-9d69-6a5673c63fd4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>4.7 kOhm</value>
+      <footprint>Drone_RevB:Resistor_SMD__R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-074K7L</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=RC0603FR-074K7L</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-074K7L"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=RC0603FR-074K7L"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="Resistor_SMD__R_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bc92434c-202e-5b5d-bae5-6aeaaf004cda</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>22 Ohm</value>
+      <footprint>Drone_RevB:Resistor_SMD__R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0722RL</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=RC0603FR-0722RL</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0722RL"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=RC0603FR-0722RL"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="Resistor_SMD__R_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e31f9441-f91e-553e-a01d-b91db8a0c93a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>22 Ohm</value>
+      <footprint>Drone_RevB:Resistor_SMD__R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0722RL</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=RC0603FR-0722RL</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0722RL"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=RC0603FR-0722RL"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="Resistor_SMD__R_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6317eda0-b8a9-535e-9679-1df52bbe215d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>10 kOhm</value>
+      <footprint>Drone_RevB:Resistor_SMD__R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-0710KL</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__R" description="Resistor"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-0710KL"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="Resistor_SMD__R_0603_1608Metric"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69cb0fff-3cb4-5ad1-8924-e66380935f00</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>SW_Push</value>
+      <footprint>Drone_RevB:Button_Switch_SMD__SW_Push_1P1T_NO_CK_KMR2</footprint>
+      <fields>
+        <field name="Manufacturer">C&amp;K</field>
+        <field name="MPN">KMR211GLFS</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=KMR211GLFS</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Button_Switch_SMD__SW_Push_1P1T_NO_CK_KMR2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Switch__SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Manufacturer" value="C&amp;K"/>
+      <property name="MPN" value="KMR211GLFS"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=KMR211GLFS"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>caa4a324-a4dd-579d-97e7-3b6e2a1494c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>STM32F405RGT6</value>
+      <footprint>Drone_RevB:Package_QFP__LQFP-64_10x10mm_P0.5mm</footprint>
+      <fields>
+        <field name="Manufacturer">STMicroelectronics</field>
+        <field name="MPN">STM32F405RGT6</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C15742.html</field>
+        <field name="LCSC_Part">C15742</field>
+        <field name="Footprint">Drone_RevB:Package_QFP__LQFP-64_10x10mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="MCU_ST_STM32F4__STM32F405RGTx" description="STMicroelectronics Arm Cortex-M4 MCU, 1024KB flash, 192KB RAM, 168 MHz, 1.8-3.6V, 51 GPIO, LQFP64"/>
+      <property name="Manufacturer" value="STMicroelectronics"/>
+      <property name="MPN" value="STM32F405RGT6"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C15742.html"/>
+      <property name="LCSC_Part" value="C15742"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="Arm Cortex-M4 STM32F4 STM32F405/415"/>
+      <property name="ki_fp_filters" value="Package_QFP__LQFP-64_10x10mm_P0.5mm"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b0dbe300-cd8a-5eac-935a-58d6e5604f51</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="7"/>
+            <pin num="60"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="54"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="51"/>
+            <pin num="52"/>
+            <pin num="53"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="31"/>
+            <pin num="47"/>
+            <pin num="1"/>
+            <pin num="19"/>
+            <pin num="32"/>
+            <pin num="63"/>
+            <pin num="18"/>
+            <pin num="48"/>
+            <pin num="12"/>
+            <pin num="64"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="49"/>
+            <pin num="50"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="55"/>
+            <pin num="56"/>
+            <pin num="57"/>
+            <pin num="58"/>
+            <pin num="59"/>
+            <pin num="61"/>
+            <pin num="62"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>ICM-20602</value>
+      <footprint>Drone_RevB:Package_LGA__LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y</footprint>
+      <fields>
+        <field name="Manufacturer">TDK InvenSense</field>
+        <field name="MPN">ICM-20602</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C97633.html</field>
+        <field name="LCSC_Part">C97633</field>
+        <field name="Footprint">Drone_RevB:Package_LGA__LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Sensor_Motion__ICM-20602" description="High performance 6-Axis MEMS motion tracking, SPI/I2C interface, LGA-16"/>
+      <property name="Manufacturer" value="TDK InvenSense"/>
+      <property name="MPN" value="ICM-20602"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C97633.html"/>
+      <property name="LCSC_Part" value="C97633"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="accelerometer gyro mems motion"/>
+      <property name="ki_fp_filters" value="Package_LGA__LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>494ed531-7138-56bb-9c29-8152ca227f0b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="16"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>TPS7A2033PDBVR</value>
+      <footprint>Drone_RevB:Package_TO_SOT_SMD__SOT-23-5</footprint>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">TPS7A2033PDBVR</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C2862740.html</field>
+        <field name="LCSC_Part">C2862740</field>
+        <field name="Footprint">Drone_RevB:Package_TO_SOT_SMD__SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Regulator_Linear__TPS7A20xxxDBV" description="300 mA Low Dropout Voltage Regulator, Fixed Output, 1.6..6.0Vin, Low-Noise (7μV RMS), 6.5μA IQ LDO, SOT-23"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="TPS7A2033PDBVR"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C2862740.html"/>
+      <property name="LCSC_Part" value="C2862740"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="Single Output LDO Low-Iq Texas-Instruments"/>
+      <property name="ki_fp_filters" value="Package_TO_SOT_SMD__SOT-23-5"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>028db476-7b4c-59b7-a229-f1bbbbe59d50</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>USBLC6-2SC6</value>
+      <footprint>Drone_RevB:Package_TO_SOT_SMD__SOT-23-6</footprint>
+      <fields>
+        <field name="Manufacturer">STMicroelectronics</field>
+        <field name="MPN">USBLC6-2SC6</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C7519.html</field>
+        <field name="LCSC_Part">C7519</field>
+        <field name="Footprint">Drone_RevB:Package_TO_SOT_SMD__SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Power_Protection__USBLC6-2SC6" description="Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"/>
+      <property name="Manufacturer" value="STMicroelectronics"/>
+      <property name="MPN" value="USBLC6-2SC6"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C7519.html"/>
+      <property name="LCSC_Part" value="C7519"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="usb ethernet video"/>
+      <property name="ki_fp_filters" value="Package_TO_SOT_SMD__SOT-23-6"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>351abcee-531e-5da6-9b87-887e17326f81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>BME280</value>
+      <footprint>Drone_RevB:Package_LGA__Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering</footprint>
+      <fields>
+        <field name="Manufacturer">Bosch Sensortec</field>
+        <field name="MPN">BME280</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C92489.html</field>
+        <field name="LCSC_Part">C92489</field>
+        <field name="Footprint">Drone_RevB:Package_LGA__Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Sensor_Pressure__BME280" description="Absolute Barometric Pressure Sensor, LGA-8"/>
+      <property name="Manufacturer" value="Bosch Sensortec"/>
+      <property name="MPN" value="BME280"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C92489.html"/>
+      <property name="LCSC_Part" value="C92489"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="I2C, SPI, pressure, temperature, sensor"/>
+      <property name="ki_fp_filters" value="Package_LGA__Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2807c269-cfbf-582c-8cec-1c557fe63636</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="1"/>
+            <pin num="8"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>SN74LVC1G17DBVR</value>
+      <footprint>Drone_RevB:Package_TO_SOT_SMD__SOT-23-5</footprint>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">SN74LVC1G17DBVR</field>
+        <field name="Supplier_URL">https://www.lcsc.com/product-detail/C7836.html</field>
+        <field name="LCSC_Part">C7836</field>
+        <field name="Footprint">Drone_RevB:Package_TO_SOT_SMD__SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="74xGxx__74LVC1G17" description="Single Schmitt Buffer Gate, Low-Voltage CMOS"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="SN74LVC1G17DBVR"/>
+      <property name="Supplier_URL" value="https://www.lcsc.com/product-detail/C7836.html"/>
+      <property name="LCSC_Part" value="C7836"/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="Single Gate Buff Schmitt LVC CMOS"/>
+      <property name="ki_fp_filters" value="Package_TO_SOT_SMD__SOT-23-5"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>107a35c5-4558-5e09-8eb9-ef0b1f3b65b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y2">
+      <value>ABM8W-12.0000MHZ-8-D1X-T3</value>
+      <footprint>Drone_RevB:Crystal__Crystal_SMD_3225-4Pin_3.2x2.5mm</footprint>
+      <fields>
+        <field name="Manufacturer">Abracon</field>
+        <field name="MPN">ABM8W-12.0000MHZ-8-D1X-T3</field>
+        <field name="Supplier_URL">https://www.digikey.com/en/products/result?keywords=ABM8W-12.0000MHZ-8-D1X-T3</field>
+        <field name="LCSC_Part"/>
+        <field name="Footprint">Drone_RevB:Crystal__Crystal_SMD_3225-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Drone_RevB" part="Device__Crystal_GND24" description="Four pin crystal, GND on pins 2 and 4"/>
+      <property name="Manufacturer" value="Abracon"/>
+      <property name="MPN" value="ABM8W-12.0000MHZ-8-D1X-T3"/>
+      <property name="Supplier_URL" value="https://www.digikey.com/en/products/result?keywords=ABM8W-12.0000MHZ-8-D1X-T3"/>
+      <property name="LCSC_Part" value=""/>
+      <property name="Sheetname" value="Finished Autonomous Drone PCB"/>
+      <property name="Sheetfile" value="Finished Autonomous Drone PCB.kicad_sch"/>
+      <property name="ki_keywords" value="quartz ceramic resonator oscillator"/>
+      <property name="ki_fp_filters" value="Crystal__Crystal_SMD_3225-4Pin_3.2x2.5mm"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72b4e077-7399-536a-832c-7bb1be8d4f77</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Drone_RevB" part="74xGxx__74LVC1G17">
+      <description>Single Schmitt Buffer Gate, Low-Voltage CMOS</description>
+      <docs>https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf</docs>
+      <footprints>
+        <fp>Package_TO_SOT_SMD__SOT-23-5</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LVC1G17</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf</field>
+        <field name="Description">Single Schmitt Buffer Gate, Low-Voltage CMOS</field>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Connector_Generic__Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector_JST__JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Connector_Generic__Conn_01x03">
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector_JST__JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x03</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Connector_Generic__Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector_JST__JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Connector_Generic__Conn_01x05">
+      <description>Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector_JST__JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x05</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Connector__Conn_ARM_JTAG_SWD_10">
+      <description>Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface</description>
+      <docs>http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf</docs>
+      <footprints>
+        <fp>Connector_PinHeader_1.27mm__PinHeader_2x05_P1.27mm_Vertical_SMD</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_ARM_JTAG_SWD_10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf</field>
+        <field name="Description">Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VTref" type="power_in"/>
+        <pin num="2" name="SWDIO/TMS" type="bidirectional"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="SWCLK/TCK" type="output"/>
+        <pin num="5" name="GND" type="passive"/>
+        <pin num="6" name="SWO/TDO" type="input"/>
+        <pin num="7" name="KEY" type="no_connect"/>
+        <pin num="8" name="NC/TDI" type="output"/>
+        <pin num="9" name="GNDDetect" type="passive"/>
+        <pin num="10" name="~{RESET}" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Connector__USB_B_Micro">
+      <description>USB Micro Type B connector</description>
+      <footprints>
+        <fp>Connector_USB__USB_Micro-B_Amphenol_10103594-0001LF_Horizontal</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_B_Micro</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">USB Micro Type B connector</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="power_out"/>
+        <pin num="2" name="D-" type="bidirectional"/>
+        <pin num="3" name="D+" type="bidirectional"/>
+        <pin num="4" name="ID" type="passive"/>
+        <pin num="5" name="GND" type="passive"/>
+        <pin num="SH" name="Shield" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Device__C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>Capacitor_SMD__C_0603_1608Metric</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Device__Crystal_GND24">
+      <description>Four pin crystal, GND on pins 2 and 4</description>
+      <footprints>
+        <fp>Crystal__Crystal_SMD_3225-4Pin_3.2x2.5mm</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">Crystal_GND24</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Four pin crystal, GND on pins 2 and 4</field>
+        <field name="KLC_S3.3">The rectangle is not a symbol body but a graphical element</field>
+        <field name="KLC_S4.1">Some pins are on 50mil grid to make the symbol small</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="G" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="G" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Device__LED">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED_SMD__LED_0603_1608Metric</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Device__R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>Resistor_SMD__R_0603_1608Metric</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="MCU_ST_STM32F4__STM32F405RGTx">
+      <description>STMicroelectronics Arm Cortex-M4 MCU, 1024KB flash, 192KB RAM, 168 MHz, 1.8-3.6V, 51 GPIO, LQFP64</description>
+      <docs>https://www.st.com/resource/en/datasheet/stm32f405rg.pdf</docs>
+      <footprints>
+        <fp>Package_QFP__LQFP-64_10x10mm_P0.5mm</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">STM32F405RGTx</field>
+        <field name="Footprint">Package_QFP:LQFP-64_10x10mm_P0.5mm</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/stm32f405rg.pdf</field>
+        <field name="Description">STMicroelectronics Arm Cortex-M4 MCU, 1024KB flash, 192KB RAM, 168 MHz, 1.8-3.6V, 51 GPIO, LQFP64</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBAT" type="power_in"/>
+        <pin num="2" name="PC13" type="bidirectional"/>
+        <pin num="3" name="PC14" type="bidirectional"/>
+        <pin num="4" name="PC15" type="bidirectional"/>
+        <pin num="5" name="PH0" type="bidirectional"/>
+        <pin num="6" name="PH1" type="bidirectional"/>
+        <pin num="7" name="NRST" type="input"/>
+        <pin num="8" name="PC0" type="bidirectional"/>
+        <pin num="9" name="PC1" type="bidirectional"/>
+        <pin num="10" name="PC2" type="bidirectional"/>
+        <pin num="11" name="PC3" type="bidirectional"/>
+        <pin num="12" name="VSSA" type="power_in"/>
+        <pin num="13" name="VDDA" type="power_in"/>
+        <pin num="14" name="PA0" type="bidirectional"/>
+        <pin num="15" name="PA1" type="bidirectional"/>
+        <pin num="16" name="PA2" type="bidirectional"/>
+        <pin num="17" name="PA3" type="bidirectional"/>
+        <pin num="18" name="VSS" type="power_in"/>
+        <pin num="19" name="VDD" type="power_in"/>
+        <pin num="20" name="PA4" type="bidirectional"/>
+        <pin num="21" name="PA5" type="bidirectional"/>
+        <pin num="22" name="PA6" type="bidirectional"/>
+        <pin num="23" name="PA7" type="bidirectional"/>
+        <pin num="24" name="PC4" type="bidirectional"/>
+        <pin num="25" name="PC5" type="bidirectional"/>
+        <pin num="26" name="PB0" type="bidirectional"/>
+        <pin num="27" name="PB1" type="bidirectional"/>
+        <pin num="28" name="PB2" type="bidirectional"/>
+        <pin num="29" name="PB10" type="bidirectional"/>
+        <pin num="30" name="PB11" type="bidirectional"/>
+        <pin num="31" name="VCAP_1" type="power_out"/>
+        <pin num="32" name="VDD" type="power_in"/>
+        <pin num="33" name="PB12" type="bidirectional"/>
+        <pin num="34" name="PB13" type="bidirectional"/>
+        <pin num="35" name="PB14" type="bidirectional"/>
+        <pin num="36" name="PB15" type="bidirectional"/>
+        <pin num="37" name="PC6" type="bidirectional"/>
+        <pin num="38" name="PC7" type="bidirectional"/>
+        <pin num="39" name="PC8" type="bidirectional"/>
+        <pin num="40" name="PC9" type="bidirectional"/>
+        <pin num="41" name="PA8" type="bidirectional"/>
+        <pin num="42" name="PA9" type="bidirectional"/>
+        <pin num="43" name="PA10" type="bidirectional"/>
+        <pin num="44" name="PA11" type="bidirectional"/>
+        <pin num="45" name="PA12" type="bidirectional"/>
+        <pin num="46" name="PA13" type="bidirectional"/>
+        <pin num="47" name="VCAP_2" type="power_out"/>
+        <pin num="48" name="VDD" type="power_in"/>
+        <pin num="49" name="PA14" type="bidirectional"/>
+        <pin num="50" name="PA15" type="bidirectional"/>
+        <pin num="51" name="PC10" type="bidirectional"/>
+        <pin num="52" name="PC11" type="bidirectional"/>
+        <pin num="53" name="PC12" type="bidirectional"/>
+        <pin num="54" name="PD2" type="bidirectional"/>
+        <pin num="55" name="PB3" type="bidirectional"/>
+        <pin num="56" name="PB4" type="bidirectional"/>
+        <pin num="57" name="PB5" type="bidirectional"/>
+        <pin num="58" name="PB6" type="bidirectional"/>
+        <pin num="59" name="PB7" type="bidirectional"/>
+        <pin num="60" name="BOOT0" type="input"/>
+        <pin num="61" name="PB8" type="bidirectional"/>
+        <pin num="62" name="PB9" type="bidirectional"/>
+        <pin num="63" name="VSS" type="passive"/>
+        <pin num="64" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Mechanical__MountingHole">
+      <description>Mounting Hole without connection</description>
+      <footprints>
+        <fp>MountingHole__MountingHole_2.2mm_M2</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Power_Protection__USBLC6-2SC6">
+      <description>Very low capacitance ESD protection diode, 2 data-line, SOT-23-6</description>
+      <docs>https://www.st.com/resource/en/datasheet/usblc6-2.pdf</docs>
+      <footprints>
+        <fp>Package_TO_SOT_SMD__SOT-23-6</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">USBLC6-2SC6</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/usblc6-2.pdf</field>
+        <field name="Description">Very low capacitance ESD protection diode, 2 data-line, SOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="I/O1" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="I/O2" type="passive"/>
+        <pin num="4" name="I/O2" type="passive"/>
+        <pin num="5" name="VBUS" type="passive"/>
+        <pin num="6" name="I/O1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Regulator_Linear__TPS7A20xxxDBV">
+      <description>300 mA Low Dropout Voltage Regulator, Fixed Output, 1.6..6.0Vin, Low-Noise (7μV RMS), 6.5μA IQ LDO, SOT-23</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tps7a20.pdf</docs>
+      <footprints>
+        <fp>Package_TO_SOT_SMD__SOT-23-5</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS7A20xxxDBV</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps7a20.pdf</field>
+        <field name="Description">300 mA Low Dropout Voltage Regulator, Fixed Output, 1.6..6.0Vin, Low-Noise (7μV RMS), 6.5μA IQ LDO, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Sensor_Motion__ICM-20602">
+      <description>High performance 6-Axis MEMS motion tracking, SPI/I2C interface, LGA-16</description>
+      <docs>http://www.invensense.com/wp-content/uploads/2016/10/DS-000176-ICM-20602-v1.0.pdf</docs>
+      <footprints>
+        <fp>Package_LGA__LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ICM-20602</field>
+        <field name="Footprint">Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y</field>
+        <field name="Datasheet">http://www.invensense.com/wp-content/uploads/2016/10/DS-000176-ICM-20602-v1.0.pdf</field>
+        <field name="Description">High performance 6-Axis MEMS motion tracking, SPI/I2C interface, LGA-16</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDDIO" type="power_in"/>
+        <pin num="2" name="SCL/SPC" type="input"/>
+        <pin num="3" name="SDA/SDI" type="bidirectional"/>
+        <pin num="4" name="SAO/SD0" type="bidirectional"/>
+        <pin num="5" name="~{CS}" type="input"/>
+        <pin num="6" name="INT" type="output"/>
+        <pin num="7" name="RESV" type="no_connect"/>
+        <pin num="8" name="FSYNC" type="input"/>
+        <pin num="9" name="GND" type="power_in"/>
+        <pin num="10" name="GND" type="passive"/>
+        <pin num="11" name="GND" type="passive"/>
+        <pin num="12" name="GND" type="passive"/>
+        <pin num="13" name="GND" type="passive"/>
+        <pin num="14" name="REGOUT" type="passive"/>
+        <pin num="15" name="GND" type="passive"/>
+        <pin num="16" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Sensor_Pressure__BME280">
+      <description>Absolute Barometric Pressure Sensor, LGA-8</description>
+      <docs>https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf</docs>
+      <footprints>
+        <fp>Package_LGA__Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BME280</field>
+        <field name="Footprint">Drone_RevB:Package_LGA__Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering</field>
+        <field name="Datasheet">https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf</field>
+        <field name="Description">Absolute Barometric Pressure Sensor, LGA-8</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="CSB" type="input"/>
+        <pin num="3" name="SDI" type="bidirectional"/>
+        <pin num="4" name="SCK" type="input"/>
+        <pin num="5" name="SDO" type="bidirectional"/>
+        <pin num="6" name="VDDIO" type="power_in"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Drone_RevB" part="Switch__SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Drone_RevB">
+      <uri>${KIPRJMOD}/Drone_RevB.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="VTref_1" pintype="power_in"/>
+      <node ref="J9" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VBAT_1" pintype="power_in"/>
+      <node ref="U1" pin="13" pinfunction="VDDA_13" pintype="power_in"/>
+      <node ref="U1" pin="19" pinfunction="VDD_19" pintype="power_in"/>
+      <node ref="U1" pin="32" pinfunction="VDD_32" pintype="power_in"/>
+      <node ref="U1" pin="48" pinfunction="VDD_48" pintype="power_in"/>
+      <node ref="U1" pin="64" pinfunction="VDD_64" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="VDDIO_1" pintype="power_in"/>
+      <node ref="U2" pin="16" pinfunction="VDD_16" pintype="power_in"/>
+      <node ref="U3" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+      <node ref="U5" pin="2" pinfunction="CSB_2" pintype="input"/>
+      <node ref="U5" pin="6" pinfunction="VDDIO_6" pintype="power_in"/>
+      <node ref="U5" pin="8" pinfunction="VDD_8" pintype="power_in"/>
+      <node ref="U6" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+    </net>
+    <net code="2" name="/5V_IN" class="Default">
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="3" name="/BARO_ADDR0" class="Default">
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="SDO_5" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="/BAT_RAW" class="Default">
+      <node ref="J6" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/BOOT0" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="60" pinfunction="BOOT0_60" pintype="input"/>
+    </net>
+    <net code="6" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="J1" pin="5" pinfunction="GND_5" pintype="passive"/>
+      <node ref="J1" pin="9" pinfunction="GNDDetect_9" pintype="passive"/>
+      <node ref="J3" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J7" pin="5" pinfunction="GND_5" pintype="passive"/>
+      <node ref="J7" pin="SH" pinfunction="Shield_SH" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J9" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="VSSA_12" pintype="power_in"/>
+      <node ref="U1" pin="18" pinfunction="VSS_18" pintype="power_in"/>
+      <node ref="U1" pin="63" pinfunction="VSS_63" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="GND_10" pintype="passive"/>
+      <node ref="U2" pin="11" pinfunction="GND_11" pintype="passive"/>
+      <node ref="U2" pin="12" pinfunction="GND_12" pintype="passive"/>
+      <node ref="U2" pin="13" pinfunction="GND_13" pintype="passive"/>
+      <node ref="U2" pin="15" pinfunction="GND_15" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="FSYNC_8" pintype="input"/>
+      <node ref="U2" pin="9" pinfunction="GND_9" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U5" pin="7" pinfunction="GND_7" pintype="power_in"/>
+      <node ref="U6" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="Y2" pin="2" pinfunction="G_2" pintype="passive"/>
+      <node ref="Y2" pin="4" pinfunction="G_4" pintype="passive"/>
+    </net>
+    <net code="7" name="/GPS_RX" class="Default">
+      <node ref="J4" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="PA2_16" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="/GPS_TX" class="Default">
+      <node ref="J4" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="PA3_17" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="/HSE_IN" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="PH0_5" pintype="bidirectional"/>
+      <node ref="Y2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="10" name="/HSE_OUT" class="Default">
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="PH1_6" pintype="bidirectional"/>
+      <node ref="Y2" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="11" name="/I2C_SCL" class="Default">
+      <node ref="J9" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="58" pinfunction="PB6_58" pintype="bidirectional"/>
+      <node ref="U5" pin="4" pinfunction="SCK_4" pintype="input"/>
+    </net>
+    <net code="12" name="/I2C_SDA" class="Default">
+      <node ref="J9" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="59" pinfunction="PB7_59" pintype="bidirectional"/>
+      <node ref="U5" pin="3" pinfunction="SDI_3" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/IMU_CS" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="PA4_20" pintype="bidirectional"/>
+      <node ref="U2" pin="5" pinfunction="~{CS}_5" pintype="input"/>
+    </net>
+    <net code="14" name="/IMU_INT" class="Default">
+      <node ref="U1" pin="24" pinfunction="PC4_24" pintype="bidirectional"/>
+      <node ref="U2" pin="6" pinfunction="INT_6" pintype="output"/>
+    </net>
+    <net code="15" name="/IMU_MISO" class="Default">
+      <node ref="U1" pin="22" pinfunction="PA6_22" pintype="bidirectional"/>
+      <node ref="U2" pin="4" pinfunction="SAO/SD0_4" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/IMU_MOSI" class="Default">
+      <node ref="U1" pin="23" pinfunction="PA7_23" pintype="bidirectional"/>
+      <node ref="U2" pin="3" pinfunction="SDA/SDI_3" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/IMU_REGOUT" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="REGOUT_14" pintype="passive"/>
+    </net>
+    <net code="18" name="/IMU_SCK" class="Default">
+      <node ref="U1" pin="21" pinfunction="PA5_21" pintype="bidirectional"/>
+      <node ref="U2" pin="2" pinfunction="SCL/SPC_2" pintype="input"/>
+    </net>
+    <net code="19" name="/LED_A" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="20" name="/LED_GPIO" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="61" pinfunction="PB8_61" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/MOTOR1" class="Default">
+      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="56" pinfunction="PB4_56" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/MOTOR2" class="Default">
+      <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="57" pinfunction="PB5_57" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/MOTOR3" class="Default">
+      <node ref="J3" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="PB0_26" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/MOTOR4" class="Default">
+      <node ref="J3" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="PB1_27" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/NRST" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="J1" pin="10" pinfunction="~{RESET}_10" pintype="open_collector"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="NRST_7" pintype="input"/>
+    </net>
+    <net code="26" name="/RX_UART_RX" class="Default">
+      <node ref="J8" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="PB11_30" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/RX_UART_TX" class="Default">
+      <node ref="J8" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="PB10_29" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/SWCLK" class="Default">
+      <node ref="J1" pin="4" pinfunction="SWCLK/TCK_4" pintype="output"/>
+      <node ref="U1" pin="49" pinfunction="PA14_49" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/SWDIO" class="Default">
+      <node ref="J1" pin="2" pinfunction="SWDIO/TMS_2" pintype="bidirectional"/>
+      <node ref="U1" pin="46" pinfunction="PA13_46" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/USB_DETECT" class="Default">
+      <node ref="U1" pin="42" pinfunction="PA9_42" pintype="bidirectional"/>
+      <node ref="U6" pin="4" pintype="output"/>
+    </net>
+    <net code="31" name="/USB_DM_CONN" class="Default">
+      <node ref="J7" pin="2" pinfunction="D-_2" pintype="bidirectional"/>
+      <node ref="U4" pin="1" pinfunction="I/O1_1" pintype="passive"/>
+    </net>
+    <net code="32" name="/USB_DM_ESD" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="I/O1_6" pintype="passive"/>
+    </net>
+    <net code="33" name="/USB_DM_MCU" class="Default">
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="U1" pin="44" pinfunction="PA11_44" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="/USB_DP_CONN" class="Default">
+      <node ref="J7" pin="3" pinfunction="D+_3" pintype="bidirectional"/>
+      <node ref="U4" pin="3" pinfunction="I/O2_3" pintype="passive"/>
+    </net>
+    <net code="35" name="/USB_DP_ESD" class="Default">
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="I/O2_4" pintype="passive"/>
+    </net>
+    <net code="36" name="/USB_DP_MCU" class="Default">
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="U1" pin="45" pinfunction="PA12_45" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="/USB_VBUS" class="Default">
+      <node ref="J7" pin="1" pinfunction="VBUS_1" pintype="power_out"/>
+      <node ref="U4" pin="5" pinfunction="VBUS_5" pintype="passive"/>
+      <node ref="U6" pin="2" pintype="input"/>
+    </net>
+    <net code="38" name="/VBAT_SENSE" class="Default">
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="PC0_8" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="/VCAP1" class="Default">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="VCAP_1_31" pintype="power_out"/>
+    </net>
+    <net code="40" name="/VCAP2" class="Default">
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="47" pinfunction="VCAP_2_47" pintype="power_out"/>
+    </net>
+    <net code="41" name="unconnected-(J1-KEY-Pad7)" class="Default">
+      <node ref="J1" pin="7" pinfunction="KEY_7" pintype="no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(J1-NC/TDI-Pad8)" class="Default">
+      <node ref="J1" pin="8" pinfunction="NC/TDI_8" pintype="output+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(J1-SWO/TDO-Pad6)" class="Default">
+      <node ref="J1" pin="6" pinfunction="SWO/TDO_6" pintype="input+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(J7-ID-Pad4)" class="Default">
+      <node ref="J7" pin="4" pinfunction="ID_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(U1-PA0-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="PA0_14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(U1-PA1-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="PA1_15" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(U1-PA8-Pad41)" class="Default">
+      <node ref="U1" pin="41" pinfunction="PA8_41" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U1-PA10-Pad43)" class="Default">
+      <node ref="U1" pin="43" pinfunction="PA10_43" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U1-PA15-Pad50)" class="Default">
+      <node ref="U1" pin="50" pinfunction="PA15_50" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U1-PB2-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="PB2_28" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U1-PB3-Pad55)" class="Default">
+      <node ref="U1" pin="55" pinfunction="PB3_55" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U1-PB9-Pad62)" class="Default">
+      <node ref="U1" pin="62" pinfunction="PB9_62" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U1-PB12-Pad33)" class="Default">
+      <node ref="U1" pin="33" pinfunction="PB12_33" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U1-PB13-Pad34)" class="Default">
+      <node ref="U1" pin="34" pinfunction="PB13_34" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U1-PB14-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="PB14_35" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(U1-PB15-Pad36)" class="Default">
+      <node ref="U1" pin="36" pinfunction="PB15_36" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(U1-PC1-Pad9)" class="Default">
+      <node ref="U1" pin="9" pinfunction="PC1_9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(U1-PC2-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="PC2_10" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(U1-PC3-Pad11)" class="Default">
+      <node ref="U1" pin="11" pinfunction="PC3_11" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U1-PC5-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="PC5_25" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U1-PC6-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="PC6_37" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U1-PC7-Pad38)" class="Default">
+      <node ref="U1" pin="38" pinfunction="PC7_38" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U1-PC8-Pad39)" class="Default">
+      <node ref="U1" pin="39" pinfunction="PC8_39" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U1-PC9-Pad40)" class="Default">
+      <node ref="U1" pin="40" pinfunction="PC9_40" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U1-PC10-Pad51)" class="Default">
+      <node ref="U1" pin="51" pinfunction="PC10_51" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U1-PC11-Pad52)" class="Default">
+      <node ref="U1" pin="52" pinfunction="PC11_52" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U1-PC12-Pad53)" class="Default">
+      <node ref="U1" pin="53" pinfunction="PC12_53" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(U1-PC13-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="PC13_2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U1-PC14-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="PC14_3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U1-PC15-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="PC15_4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U1-PD2-Pad54)" class="Default">
+      <node ref="U1" pin="54" pinfunction="PD2_54" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U2-RESV-Pad7)" class="Default">
+      <node ref="U2" pin="7" pinfunction="RESV_7" pintype="no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U3-NC-Pad4)" class="Default">
+      <node ref="U3" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U6-NC-Pad1)" class="Default">
+      <node ref="U6" pin="1" pinfunction="NC_1" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

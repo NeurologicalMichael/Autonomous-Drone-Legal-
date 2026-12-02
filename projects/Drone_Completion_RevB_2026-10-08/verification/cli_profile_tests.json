@@ -1,0 +1,261 @@
+{
+  "result": "PASS",
+  "commands": [
+    {
+      "command": "set platform_type = MULTIROTOR",
+      "accepted": true,
+      "response": "set platform_type = MULTIROTOR\r\nplatform_type set to MULTIROTOR\r\n# "
+    },
+    {
+      "command": "set motor_pwm_protocol = DSHOT300",
+      "accepted": true,
+      "response": "set motor_pwm_protocol = DSHOT300\r\nmotor_pwm_protocol set to DSHOT300\r\n# "
+    },
+    {
+      "command": "set motor_direction_inverted = OFF",
+      "accepted": true,
+      "response": "set motor_direction_inverted = OFF\r\nmotor_direction_inverted set to OFF\r\n# "
+    },
+    {
+      "command": "feature -REVERSIBLE_MOTORS",
+      "accepted": true,
+      "response": "feature -REVERSIBLE_MOTORS\r\nDisabled REVERSIBLE_MOTORS\r\n\r\n# "
+    },
+    {
+      "command": "set motorstop_on_low = OFF",
+      "accepted": true,
+      "response": "set motorstop_on_low = OFF\r\nmotorstop_on_low set to OFF\r\n# "
+    },
+    {
+      "command": "feature GPS",
+      "accepted": true,
+      "response": "feature GPS\r\nEnabled GPS\r\n\r\n# "
+    },
+    {
+      "command": "feature VBAT",
+      "accepted": true,
+      "response": "feature VBAT\r\nEnabled VBAT\r\n\r\n# "
+    },
+    {
+      "command": "set receiver_type = SERIAL",
+      "accepted": true,
+      "response": "set receiver_type = SERIAL\r\nreceiver_type set to SERIAL\r\n# "
+    },
+    {
+      "command": "set serialrx_provider = IBUS",
+      "accepted": true,
+      "response": "set serialrx_provider = IBUS\r\nserialrx_provider set to IBUS\r\n# "
+    },
+    {
+      "command": "map AETR",
+      "accepted": true,
+      "response": "map AETR\r\nMap: AETR\r\n\r\n# "
+    },
+    {
+      "command": "set gps_provider = UBLOX",
+      "accepted": true,
+      "response": "set gps_provider = UBLOX\r\ngps_provider set to UBLOX\r\n# "
+    },
+    {
+      "command": "set gps_auto_config = ON",
+      "accepted": true,
+      "response": "set gps_auto_config = ON\r\ngps_auto_config set to ON\r\n# "
+    },
+    {
+      "command": "set gps_auto_baud = ON",
+      "accepted": true,
+      "response": "set gps_auto_baud = ON\r\ngps_auto_baud set to ON\r\n# "
+    },
+    {
+      "command": "set gps_min_sats = 8",
+      "accepted": true,
+      "response": "set gps_min_sats = 8\r\ngps_min_sats set to 8\r\n# "
+    },
+    {
+      "command": "set acc_hardware = AUTO",
+      "accepted": true,
+      "response": "set acc_hardware = AUTO\r\nacc_hardware set to AUTO\r\n# "
+    },
+    {
+      "command": "set baro_hardware = BMP280",
+      "accepted": true,
+      "response": "set baro_hardware = BMP280\r\nbaro_hardware set to BMP280\r\n# "
+    },
+    {
+      "command": "set mag_hardware = AUTO",
+      "accepted": true,
+      "response": "set mag_hardware = AUTO\r\nmag_hardware set to AUTO\r\n# "
+    },
+    {
+      "command": "set nav_extra_arming_safety = ON",
+      "accepted": true,
+      "response": "set nav_extra_arming_safety = ON\r\nnav_extra_arming_safety set to ON\r\n# "
+    },
+    {
+      "command": "set small_angle = 25",
+      "accepted": true,
+      "response": "set small_angle = 25\r\nsmall_angle set to 25\r\n# "
+    },
+    {
+      "command": "set vbat_meter_type = ADC",
+      "accepted": true,
+      "response": "set vbat_meter_type = ADC\r\nvbat_meter_type set to ADC\r\n# "
+    },
+    {
+      "command": "set vbat_scale = 570",
+      "accepted": true,
+      "response": "set vbat_scale = 570\r\nvbat_scale set to 570\r\n# "
+    },
+    {
+      "command": "set vbat_warning_cell_voltage = 360",
+      "accepted": true,
+      "response": "set vbat_warning_cell_voltage = 360\r\nvbat_warning_cell_voltage set to 360\r\n# "
+    },
+    {
+      "command": "set vbat_min_cell_voltage = 340",
+      "accepted": true,
+      "response": "set vbat_min_cell_voltage = 340\r\nvbat_min_cell_voltage set to 340\r\n# "
+    },
+    {
+      "command": "set failsafe_procedure = RTH",
+      "accepted": true,
+      "response": "set failsafe_procedure = RTH\r\nfailsafe_procedure set to RTH\r\n# "
+    },
+    {
+      "command": "set failsafe_delay = 5",
+      "accepted": true,
+      "response": "set failsafe_delay = 5\r\nfailsafe_delay set to 5\r\n# "
+    },
+    {
+      "command": "set failsafe_mission_delay = 0",
+      "accepted": true,
+      "response": "set failsafe_mission_delay = 0\r\nfailsafe_mission_delay set to 0\r\n# "
+    },
+    {
+      "command": "set failsafe_min_distance = 0",
+      "accepted": true,
+      "response": "set failsafe_min_distance = 0\r\nfailsafe_min_distance set to 0\r\n# "
+    },
+    {
+      "command": "set nav_wp_load_on_boot = OFF",
+      "accepted": true,
+      "response": "set nav_wp_load_on_boot = OFF\r\nnav_wp_load_on_boot set to OFF\r\n# "
+    },
+    {
+      "command": "set nav_wp_max_safe_distance = 100",
+      "accepted": true,
+      "response": "set nav_wp_max_safe_distance = 100\r\nnav_wp_max_safe_distance set to 100\r\n# "
+    },
+    {
+      "command": "set nav_wp_radius = 100",
+      "accepted": true,
+      "response": "set nav_wp_radius = 100\r\nnav_wp_radius set to 100\r\n# "
+    },
+    {
+      "command": "set nav_wp_enforce_altitude = 100",
+      "accepted": true,
+      "response": "set nav_wp_enforce_altitude = 100\r\nnav_wp_enforce_altitude set to 100\r\n# "
+    },
+    {
+      "command": "set nav_wp_mission_restart = START",
+      "accepted": true,
+      "response": "set nav_wp_mission_restart = START\r\nnav_wp_mission_restart set to START\r\n# "
+    },
+    {
+      "command": "set nav_auto_speed = 100",
+      "accepted": true,
+      "response": "set nav_auto_speed = 100\r\nnav_auto_speed set to 100\r\n# "
+    },
+    {
+      "command": "set nav_rth_alt_mode = AT_LEAST",
+      "accepted": true,
+      "response": "set nav_rth_alt_mode = AT_LEAST\r\nnav_rth_alt_mode set to AT_LEAST\r\n# "
+    },
+    {
+      "command": "set nav_rth_altitude = 1500",
+      "accepted": true,
+      "response": "set nav_rth_altitude = 1500\r\nnav_rth_altitude set to 1500\r\n# "
+    },
+    {
+      "command": "set nav_rth_climb_first = ON",
+      "accepted": true,
+      "response": "set nav_rth_climb_first = ON\r\nnav_rth_climb_first set to ON\r\n# "
+    },
+    {
+      "command": "set nav_rth_climb_ignore_emerg = OFF",
+      "accepted": true,
+      "response": "set nav_rth_climb_ignore_emerg = OFF\r\nnav_rth_climb_ignore_emerg set to OFF\r\n# "
+    },
+    {
+      "command": "set nav_rth_allow_landing = ALWAYS",
+      "accepted": true,
+      "response": "set nav_rth_allow_landing = ALWAYS\r\nnav_rth_allow_landing set to ALWAYS\r\n# "
+    },
+    {
+      "command": "set nav_rth_fs_landing_delay = 0",
+      "accepted": true,
+      "response": "set nav_rth_fs_landing_delay = 0\r\nnav_rth_fs_landing_delay set to 0\r\n# "
+    },
+    {
+      "command": "set nav_rth_abort_threshold = 1000",
+      "accepted": true,
+      "response": "set nav_rth_abort_threshold = 1000\r\nnav_rth_abort_threshold set to 1000\r\n# "
+    },
+    {
+      "command": "mmix reset",
+      "accepted": true,
+      "response": "mmix reset\r\n\r\n# "
+    },
+    {
+      "command": "mmix 0 1 -1 0.96590909 -1",
+      "accepted": true,
+      "response": "mmix 0 1 -1 0.96590909 -1\r\nmmix 0  1.000 -1.000  0.966 -1.000\r\n\r\n# "
+    },
+    {
+      "command": "mmix 1 1 -1 -0.96590909 1",
+      "accepted": true,
+      "response": "mmix 1 1 -1 -0.96590909 1\r\nmmix 0  1.000 -1.000  0.966 -1.000\r\nmmix 1  1.000 -1.000 -0.966  1.000\r\n\r\n# "
+    },
+    {
+      "command": "mmix 2 1 1 0.96590909 1",
+      "accepted": true,
+      "response": "mmix 2 1 1 0.96590909 1\r\nmmix 0  1.000 -1.000  0.966 -1.000\r\nmmix 1  1.000 -1.000 -0.966  1.000\r\nmmix 2  1.000  1.000  0.966  1.000\r\n\r\n# "
+    },
+    {
+      "command": "mmix 3 1 1 -0.96590909 -1",
+      "accepted": true,
+      "response": "mmix 3 1 1 -0.96590909 -1\r\nmmix 0  1.000 -1.000  0.966 -1.000\r\nmmix 1  1.000 -1.000 -0.966  1.000\r\nmmix 2  1.000  1.000  0.966  1.000\r\nmmix 3  1.000  1.000 -0.966 -1.000\r\n\r\n# "
+    },
+    {
+      "command": "aux 0 0 0 1800 2100",
+      "accepted": true,
+      "response": "aux 0 0 0 1800 2100\r\n\r\n# "
+    },
+    {
+      "command": "aux 1 1 1 900 1300",
+      "accepted": true,
+      "response": "aux 1 1 1 900 1300\r\n\r\n# "
+    },
+    {
+      "command": "aux 2 3 1 1300 1700",
+      "accepted": true,
+      "response": "aux 2 3 1 1300 1700\r\n\r\n# "
+    },
+    {
+      "command": "aux 3 10 1 1700 2100",
+      "accepted": true,
+      "response": "aux 3 10 1 1700 2100\r\n\r\n# "
+    },
+    {
+      "command": "aux 2 28 1 1300 1700",
+      "accepted": true,
+      "response": "aux 2 28 1 1300 1700\r\n\r\n# "
+    },
+    {
+      "command": "set nav_wp_load_on_boot = OFF",
+      "accepted": true,
+      "response": "set nav_wp_load_on_boot = OFF\r\nnav_wp_load_on_boot set to OFF\r\n# "
+    }
+  ],
+  "scope": "Syntax accepted by real INAV 9.1 SITL. No physical sensor orientation, control gains, ESC waveforms or flight behavior established."
+}

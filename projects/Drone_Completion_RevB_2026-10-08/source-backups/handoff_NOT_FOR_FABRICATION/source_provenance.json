@@ -1,0 +1,37 @@
+{
+  "upstream_commit": "e7076fa87132b95e27914777fc982f5a91720f64",
+  "sources": [
+    {
+      "file": "Finished Autonomous Drone PCB.kicad_pcb",
+      "source": "C:\\Users\\micha\\Downloads\\Larger_Drone_Desktop_Handoff_2026-10-08\\Larger_Drone_Desktop_Handoff\\electronics\\source_snapshot\\Finished Autonomous Drone PCB.kicad_pcb",
+      "sha256": "482bd95a890f2155b3441850ac9696ec788e2c46ea1b538a9099882a6ba29a4a",
+      "upstream_sha256": "482bd95a890f2155b3441850ac9696ec788e2c46ea1b538a9099882a6ba29a4a",
+      "matches_upstream": true
+    },
+    {
+      "file": "Finished Autonomous Drone PCB.kicad_sch",
+      "source": "C:\\Users\\micha\\Downloads\\Larger_Drone_Desktop_Handoff_2026-10-08\\Larger_Drone_Desktop_Handoff\\electronics\\source_snapshot\\Finished Autonomous Drone PCB.kicad_sch",
+      "sha256": "43e54589c869fc56ae50fed5fc2da0f08f21c32ac04c69faf98cf47936100acc",
+      "upstream_sha256": "43e54589c869fc56ae50fed5fc2da0f08f21c32ac04c69faf98cf47936100acc",
+      "matches_upstream": true
+    },
+    {
+      "file": "Finished Autonomous Drone PCB.kicad_pro",
+      "source": "upstream:e7076fa87132b95e27914777fc982f5a91720f64",
+      "sha256": "3407d126549bab21deea04cf57e2e49e18473f08876eac256f13d13f3d444025",
+      "upstream_sha256": "3407d126549bab21deea04cf57e2e49e18473f08876eac256f13d13f3d444025",
+      "matches_upstream": true
+    },
+    {
+      "file": "Locked_Interfaces.json",
+      "source": "C:\\Users\\micha\\Downloads\\Larger_Drone_Desktop_Handoff_2026-10-08\\Larger_Drone_Desktop_Handoff\\mechanical\\Locked_Interfaces.json",
+      "sha256": "f7bd5a076650f7ccc3c01ede675cd5f11d6a82ed8044d1ba3983403ffb487c91"
+    },
+    {
+      "file": "Drone_Modular_175x_Printable_Joints_MASTER.step",
+      "source": "C:\\Users\\micha\\Downloads\\Larger_Drone_Desktop_Handoff_2026-10-08\\Larger_Drone_Desktop_Handoff\\mechanical\\Drone_Modular_175x_Printable_Joints_MASTER.step",
+      "sha256": "f5ef8269dbacbb92db4d10d1c20f1bdedec48e68cd7129693cb7b9f042f0f45c"
+    }
+  ],
+  "status": "UNRELEASED BASELINE"
+}

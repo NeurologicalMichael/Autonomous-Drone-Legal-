@@ -1,0 +1,183 @@
+[
+  {
+    "id": "motors",
+    "url": "https://speedyfpv.com/products/4x-happymodel-ex1404-3-4s-brushless-motor-1-5mm-shaft-2750kv-3500-4800kv",
+    "checked": "2026-10-14",
+    "currency": "USD",
+    "variants": [
+      {
+        "title": "2750KV",
+        "price_usd": 38.99,
+        "available": true,
+        "sku": "BUNDLE.B077 (4 PACK EX1404 2750KV MOTORS)"
+      },
+      {
+        "title": "3500KV",
+        "price_usd": 38.99,
+        "available": false,
+        "sku": "BUNDLE.B006 (4 PACK EX1404 3500KV MOTORS)"
+      },
+      {
+        "title": "4800KV",
+        "price_usd": 38.99,
+        "available": false,
+        "sku": "BUNDLE.TR12 (4 PACK EX1404 4800KV MOTORS)"
+      }
+    ]
+  },
+  {
+    "id": "esc",
+    "url": "https://speedyfpv.com/products/jhemcu-em-40a-40a-4-in-1-brushless-esc-2-6s-20x20mm",
+    "checked": "2026-10-14",
+    "currency": "USD",
+    "variants": [
+      {
+        "title": "Default Title",
+        "price_usd": 31.99,
+        "available": true,
+        "sku": "B027 (JHEMCU EM-40)"
+      }
+    ]
+  },
+  {
+    "id": "gps",
+    "url": "https://flywoo.net/products/goku-gm10-nano-v3-gps-w-compass",
+    "checked": "2026-10-14",
+    "currency": "USD",
+    "error": "403 Client Error: Forbidden for url: https://flywoo.net/products/goku-gm10-nano-v3-gps-w-compass.js"
+  },
+  {
+    "id": "battery",
+    "url": "https://www.racedayquads.com/products/rdq-series-850mah-4s-75c-fpv-drone-battery-xt30-or-xt60",
+    "checked": "2026-10-14",
+    "currency": "USD",
+    "variants": [
+      {
+        "title": "XT30",
+        "price_usd": 26.49,
+        "available": false,
+        "sku": "G25010CN1Z"
+      },
+      {
+        "title": "XT60",
+        "price_usd": 26.49,
+        "available": true,
+        "sku": "RDQ850-14.8-75-XT60"
+      }
+    ]
+  },
+  {
+    "id": "camera_bec",
+    "url": "https://rushfpv.net/products/5v2a-step-down-module",
+    "checked": "2026-10-14",
+    "currency": "USD",
+    "variants": [
+      {
+        "title": "Default Title",
+        "price_usd": 3.99,
+        "available": true,
+        "sku": null
+      }
+    ]
+  },
+  {
+    "id": "props",
+    "url": "https://www.getfpv.com/gemfan-hurricane-4024-durable-2-blade-propeller-1-5mm-shaft-set-of-8.html",
+    "checked": "2026-10-14",
+    "currency": "USD",
+    "price_evidence_snippets": [
+      "m Shaft - Set of 8)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"9874\",\"price\":5.49,\"item_category\":\"Propellers\",\"item_list_name\":\"Propellers\",\"item_list_id\":\"40\",\"item_stock_status\":\"In stock\",\"item_sale_product\":\"No\",\"",
+      "m Shaft - Set of 8)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"7446\",\"price\":5.49,\"item_category\":\"Propellers\",\"category\":\"Propellers\",\"item_list_name\":\"Related Products From Gemfan Hurricane 4024 Durable 2-Blade Prope",
+      "m Shaft - Set of 4)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"9145\",\"price\":1.96,\"item_category\":\"- Discontinued\",\"category\":\"- Discontinued\",\"item_list_name\":\"Related Products From Gemfan Hurricane 4024 Durable 2-Bla",
+      "m Shaft - Set of 4)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"7277\",\"price\":2.99,\"item_category\":\"Propellers\",\"category\":\"Propellers\",\"item_list_name\":\"Related Products From Gemfan Hurricane 4024 Durable 2-Blade Prope",
+      "m Shaft - Set of 4)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"9144\",\"price\":0.75,\"item_category\":\"- Discontinued\",\"category\":\"- Discontinued\",\"item_list_name\":\"Related Products From Gemfan Hurricane 4024 Durable 2-Bla",
+      " Shaft - Set of 10)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"8120\",\"price\":3.99,\"item_category\":\"Propellers\",\"category\":\"Propellers\",\"item_list_name\":\"Related Products From Gemfan Hurricane 4024 Durable 2-Blade Prope",
+      " Shaft - Set of 8) \",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"9324\",\"price\":3.99,\"item_category\":\"Propellers\",\"category\":\"Propellers\",\"item_list_name\":\"Related Products From Gemfan Hurricane 4024 Durable 2-Blade Prope",
+      "5mm Shaft - T-Mount\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"7449\",\"price\":5.49,\"item_category\":\"Propellers\",\"category\":\"Propellers\",\"item_list_name\":\"Related Products From Gemfan Hurricane 4024 Durable 2-Blade Prope",
+      " Shaft - Set of 4) \",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"9318\",\"price\":3.99,\"item_category\":\"Propellers\",\"category\":\"Propellers\",\"item_list_name\":\"Related Products From Gemfan Hurricane 4024 Durable 2-Blade Prope",
+      "extGen Motor (1pcs)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"9498\",\"price\":0,\"item_category\":\"Motors\",\"item_list_name\":\"Upsell Products From Gemfan Hurricane 4024 Durable 2-Blade Propeller (1.5mm Shaft - Set of 8)\",\"",
+      "tor 8000KV\\/10000KV\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"9287\",\"price\":0,\"item_category\":\"Motors\",\"item_list_name\":\"Upsell Products From Gemfan Hurricane 4024 Durable 2-Blade Propeller (1.5mm Shaft - Set of 8)\",\"",
+      "00KV\\/11000KV Motor\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"9013\",\"price\":0,\"item_category\":\"- Discontinued\",\"item_list_name\":\"Upsell Products From Gemfan Hurricane 4024 Durable 2-Blade Propeller (1.5mm Shaft - Set ",
+      " Micro Motor (4pcs)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"9821\",\"price\":0,\"item_category\":\"Motors\",\"item_list_name\":\"Upsell Products From Gemfan Hurricane 4024 Durable 2-Blade Propeller (1.5mm Shaft - Set of 8)\",\"",
+      "    <meta property=\"product:price:amount\" content=\"5.49\"/>",
+      "        \"price\": \"5.49\",",
+      "                    \"subtotal\": \"<span class='price'>$0.00</span>\",",
+      "                    \"subtotal_incl_tax\": \"<span class='price'>$0.00</span>\",",
+      "                    \"subtotal_excl_tax\": \"<span class='price'>$0.00</span>\","
+    ]
+  },
+  {
+    "id": "radio",
+    "url": "https://www.getfpv.com/flysky-fs-i6-afhds-6ch-transmitter-and-6ch-fs-ia6b-receiver.html",
+    "checked": "2026-10-14",
+    "currency": "USD",
+    "price_evidence_snippets": [
+      "CH FS-iA6B Receiver\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"2660\",\"price\":70.49,\"item_category\":\"Radios\",\"item_list_name\":\"Radios\",\"item_list_id\":\"100\",\"item_stock_status\":\"In stock\",\"item_sale_product\":\"No\",\"item_r",
+      "H Receiver - Silver\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"1477\",\"price\":213.99,\"item_category\":\"- Discontinued\",\"category\":\"- Discontinued\",\"item_list_name\":\"Related Products From FlySky FS-i6 AFHDS 6CH Transmitte",
+      "o w\\/ case (Mode 2)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"1320\",\"price\":244.99,\"item_category\":\"- Discontinued\",\"category\":\"- Discontinued\",\"item_list_name\":\"Related Products From FlySky FS-i6 AFHDS 6CH Transmitte",
+      "k Strap and Lanyard\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"2640\",\"price\":7.99,\"item_category\":\"- Discontinued\",\"item_list_name\":\"Upsell Products From FlySky FS-i6 AFHDS 6CH Transmitter and 6CH FS-iA6B Receiver\",\"it",
+      " Telemetry Receiver\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"2659\",\"price\":19.99,\"item_category\":\"- Discontinued\",\"item_list_name\":\"Upsell Products From FlySky FS-i6 AFHDS 6CH Transmitter and 6CH FS-iA6B Receiver\",\"i",
+      " Telemetry Receiver\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"2658\",\"price\":19.49,\"item_category\":\"Radios\",\"item_list_name\":\"Upsell Products From FlySky FS-i6 AFHDS 6CH Transmitter and 6CH FS-iA6B Receiver\",\"item_list",
+      "G AFHDS 2A Receiver\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"2657\",\"price\":18.49,\"item_category\":\"Radios\",\"item_list_name\":\"Upsell Products From FlySky FS-i6 AFHDS 6CH Transmitter and 6CH FS-iA6B Receiver\",\"item_list",
+      "    <meta property=\"product:price:amount\" content=\"70.49\"/>",
+      "        \"price\": \"70.49\",",
+      "                    \"subtotal\": \"<span class='price'>$0.00</span>\",",
+      "                    \"subtotal_incl_tax\": \"<span class='price'>$0.00</span>\",",
+      "                    \"subtotal_excl_tax\": \"<span class='price'>$0.00</span>\",",
+      "                        <span class=\"price\">$70.49</span>                    </span>",
+      "                                    <meta itemprop=\"price\" content=\"{{price.USD.default}}\" />",
+      "                                    <meta itemprop=\"priceCurrency\" content=\"USD\" />"
+    ]
+  },
+  {
+    "id": "charger",
+    "url": "https://www.getfpv.com/toolkitrc-m4ac-30w-2-5a-compact-ac-balance-charger-xt60.html",
+    "checked": "2026-10-14",
+    "currency": "USD",
+    "price_evidence_snippets": [
+      "nce Charger - XT60\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"11068\",\"price\":38.99,\"item_category\":\"Batteries \\/ Chargers\",\"item_list_name\":\"Batteries \\/ Chargers\",\"item_list_id\":\"75\",\"item_stock_status\":\"In stock\",\"it",
+      "ll Battery Charger\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"10625\",\"price\":8.99,\"item_category\":\"Batteries \\/ Chargers\",\"category\":\"Batteries \\/ Chargers\",\"item_list_name\":\"Related Products From ToolKitRC M4AC 30W 2.",
+      "Mode Smart Charger\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"10958\",\"price\":116.99,\"item_category\":\"Batteries \\/ Chargers\",\"category\":\"Batteries \\/ Chargers\",\"item_list_name\":\"Related Products From ToolKitRC M4AC 30W ",
+      "Dual Smart Charger\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"10071\",\"price\":90.99,\"item_category\":\"Batteries \\/ Chargers\",\"category\":\"Batteries \\/ Chargers\",\"item_list_name\":\"Related Products From ToolKitRC M4AC 30W 2",
+      "rger \\/ Discharger\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"10844\",\"price\":69.99,\"item_category\":\"- Discontinued\",\"category\":\"- Discontinued\",\"item_list_name\":\"Related Products From ToolKitRC M4AC 30W 2.5A Compact AC",
+      "ster, Signal Tester\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"9007\",\"price\":0,\"item_category\":\"Root Catalog\",\"category\":\"Root Catalog\",\"item_list_name\":\"Related Products From ToolKitRC M4AC 30W 2.5A Compact AC Balance",
+      "rger \\/ Discharger\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"10843\",\"price\":128.99,\"item_category\":\"Batteries \\/ Chargers\",\"category\":\"Batteries \\/ Chargers\",\"item_list_name\":\"Related Products From ToolKitRC M4AC 30W ",
+      "ecker, Servo Tester\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"8183\",\"price\":0,\"item_category\":\"Batteries \\/ Chargers\",\"category\":\"Batteries \\/ Chargers\",\"item_list_name\":\"Related Products From ToolKitRC M4AC 30W 2.5A ",
+      "ry Charger - XT-60\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"10839\",\"price\":11.99,\"item_category\":\"- Discontinued\",\"category\":\"- Discontinued\",\"item_list_name\":\"Related Products From ToolKitRC M4AC 30W 2.5A Compact AC",
+      "Lipo Battery (XT60)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"4339\",\"price\":40.49,\"item_category\":\"Batteries \\/ Chargers\",\"item_list_name\":\"Upsell Products From ToolKitRC M4AC 30W 2.5A Compact AC Balance Charger - XT6",
+      "4s 75c Lipo Battery\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"1725\",\"price\":39.49,\"item_category\":\"Batteries \\/ Chargers\",\"item_list_name\":\"Upsell Products From ToolKitRC M4AC 30W 2.5A Compact AC Balance Charger - XT6",
+      "Lipo Battery (XT60)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"1724\",\"price\":26.99,\"item_category\":\"Black Friday Sale\",\"item_list_name\":\"Upsell Products From ToolKitRC M4AC 30W 2.5A Compact AC Balance Charger - XT60\",\"",
+      " Lipo Battery (XT60)\",\"affiliation\":\"Main Website - Main Store - English\",\"item_id\":\"755\",\"price\":26.99,\"item_category\":\"Batteries \\/ Chargers\",\"item_list_name\":\"Upsell Products From ToolKitRC M4AC 30W 2.5A Compact AC Balance Charger - XT6",
+      "    <meta property=\"product:price:amount\" content=\"38.99\"/>",
+      "        \"price\": \"38.99\",",
+      "                    \"subtotal\": \"<span class='price'>$0.00</span>\",",
+      "                    \"subtotal_incl_tax\": \"<span class='price'>$0.00</span>\",",
+      "                    \"subtotal_excl_tax\": \"<span class='price'>$0.00</span>\","
+    ]
+  },
+  {
+    "id": "flight_bec",
+    "url": "https://www.pololu.com/product/2843",
+    "checked": "2026-10-14",
+    "currency": "USD",
+    "price_evidence_snippets": [
+      "roduct pages for more information.\",\"sku\":2843,\"brand\":\"Pololu\",\"offers\":{\"@type\":\"Offer\",\"price\":\"8.95\",\"priceCurrency\":\"USD\",\"URL\":\"https://www.pololu.com/product/2843\",\"availability\":\"InStock\"}}"
+    ]
+  },
+  {
+    "id": "camera",
+    "url": "https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html",
+    "checked": "2026-10-14",
+    "currency": "USD",
+    "price_evidence_snippets": [
+      "    <meta property=\"product:price:amount\" content=\"13.99\"/>",
+      "    ><span class=\"price\">$13.99</span></span>",
+      "    ><span class=\"price\">$13.99</span></span>",
+      "                            $0.00                        </span>",
+      "ecommerce\":{\"detail\":{\"products\":[{\"name\":\"Seeed Studio XIAO ESP32-S3 Sense \",\"id\":\"5639\",\"price\":\"13.99\",\"brand\":\"\",\"category\":\"Bazaar\",\"dimension4\":\"In stock\",\"dimension7\":\"No\",\"dimension5\":\"205\",\"dimension6\":\"4.8\"}]},\"currencyCode\":\"USD",
+      "             \"price\": \"13.99\"",
+      "l\":\".\",\"groupSymbol\":\",\",\"groupLength\":3,\"integerRequired\":false},\"tierPrices\":[{\"qty\":10,\"price\":13.99,\"basePrice\":13.99}]}});",
+      "product-data\">{\"id\":\"5639\",\"productId\":\"5639\",\"title\":\"Seeed Studio XIAO ESP32-S3 Sense \",\"price\":13.9,\"currency\":\"USD\",\"sku\":\"113991115\",\"imageUrl\":\"https:\\/\\/media-cdn.seeedstudio.com\\/media\\/catalog\\/product\\/2\\/-\\/2-113991115-xiao-esp3"
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "name": "getfpv_radio",
+    "url": "https://www.getfpv.com/flysky-fs-i6-afhds-6ch-transmitter-and-6ch-fs-ia6b-receiver.html",
+    "http": 200,
+    "bytes": 911459
+  },
+  {
+    "name": "speedy_esc",
+    "url": "https://speedyfpv.com/collections/all-products/voltage-4s",
+    "http": 200,
+    "bytes": 350746
+  },
+  {
+    "name": "motors",
+    "url": "https://speedyfpv.com/products/4x-happymodel-ex1404-3-4s-brushless-motor-1-5mm-shaft-2750kv-3500-4800kv.js",
+    "http": 200,
+    "bytes": 8490
+  },
+  {
+    "name": "tdk_icm20602",
+    "url": "https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000176-icm-20602-v1.1.pdf",
+    "error": "403 Client Error: Forbidden for url: https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000176-icm-20602-v1.1.pdf"
+  },
+  {
+    "name": "ti_tps7a20",
+    "url": "https://www.ti.com/lit/ds/symlink/tps7a20.pdf",
+    "http": 200,
+    "bytes": 8989493
+  },
+  {
+    "name": "st_stm32f405",
+    "url": "https://www.st.com/resource/en/datasheet/stm32f405rg.pdf",
+    "error": "HTTPSConnectionPool(host='www.st.com', port=443): Read timed out. (read timeout=90)"
+  },
+  {
+    "name": "st_usblc6",
+    "url": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+    "error": "HTTPSConnectionPool(host='www.st.com', port=443): Read timed out. (read timeout=90)"
+  },
+  {
+    "name": "ti_lvc1g17",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+    "http": 200,
+    "bytes": 3015318
+  },
+  {
+    "name": "bosch_bmp280",
+    "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp280-ds001.pdf",
+    "http": 200,
+    "bytes": 1162932
+  },
+  {
+    "name": "flywoo_manual",
+    "url": "https://cdn-files.myshopline.com/file/store/1673593876355/GOKU-GM10-NANO-V3.pdf",
+    "http": 200,
+    "bytes": 54640
+  }
+]

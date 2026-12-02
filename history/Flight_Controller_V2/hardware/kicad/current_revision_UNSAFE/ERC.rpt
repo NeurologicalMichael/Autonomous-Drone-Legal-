@@ -1,0 +1,40 @@
+ERC report (2026-09-13T18:00:51, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(7600 mils, 1150 mils): Symbol #FLG02 Pin 1 [Power output, Line]
+    @(5450 mils, 3750 mils): Symbol U3 Pin 1 [OUT, Power output, Line]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(7500 mils, 1300 mils): Vertical Wire, length 50 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(7800 mils, 1300 mils): Vertical Wire, length 250 mils
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(7800 mils, 1300 mils): Symbol #PWR059 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(7800 mils, 1300 mils): Vertical Wire, length 3.937e-03 mils
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(8400 mils, 850 mils): Horizontal Wire, length 50 mils
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(8400 mils, 950 mils): Horizontal Wire, length 50 mils
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(8400 mils, 1050 mils): Horizontal Wire, length 50 mils
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(8400 mils, 1150 mils): Horizontal Wire, length 50 mils
+
+ ** ERC messages: 9  Errors 1  Warnings 8
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

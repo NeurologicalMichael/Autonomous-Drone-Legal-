@@ -1,0 +1,62 @@
+[
+  {
+    "name": "abracon_abm8w",
+    "url": "https://abracon.com/datasheets/ABM8W.pdf",
+    "bytes": 682306,
+    "result": "PASS"
+  },
+  {
+    "name": "harwin_swd",
+    "url": "https://content.harwin.com/m/4c910fda83b492b9/original/DRG-00656-Technical-Drawing-Datasheet-M50-360-pdf.pdf",
+    "bytes": 598290,
+    "result": "PASS"
+  },
+  {
+    "name": "amphenol_usb",
+    "url": "https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/10103594.pdf",
+    "result": "UNAVAILABLE",
+    "error": "403 Client Error: Forbidden for url: https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/10103594.pdf"
+  },
+  {
+    "name": "amphenol_page",
+    "url": "https://www.amphenol-cs.com/product/101035940001lf.html",
+    "result": "UNAVAILABLE",
+    "error": "403 Client Error: Forbidden for url: https://www.amphenol-cs.com/product/101035940001lf.html"
+  },
+  {
+    "name": "charger",
+    "url": "https://www.getfpv.com/toolkitrc-m4ac-30w-2-5a-compact-ac-balance-charger-xt60.html",
+    "bytes": 940448,
+    "result": "PASS"
+  },
+  {
+    "name": "tiny2040",
+    "url": "https://shop.pimoroni.com/products/tiny-2040",
+    "bytes": 349684,
+    "result": "PASS"
+  },
+  {
+    "name": "picoprobe_pins",
+    "url": "https://raw.githubusercontent.com/raspberrypi/debugprobe/master/include/board_pico_config.h",
+    "bytes": 1722,
+    "result": "PASS"
+  },
+  {
+    "name": "debugprobe_cmake",
+    "url": "https://raw.githubusercontent.com/raspberrypi/debugprobe/master/CMakeLists.txt",
+    "bytes": 2376,
+    "result": "PASS"
+  },
+  {
+    "name": "st_stm32f405",
+    "url": "https://www.st.com/resource/en/datasheet/stm32f405rg.pdf",
+    "result": "UNAVAILABLE",
+    "error": "HTTPSConnectionPool(host='www.st.com', port=443): Read timed out. (read timeout=30)"
+  },
+  {
+    "name": "st_usblc6",
+    "url": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+    "result": "UNAVAILABLE",
+    "error": "HTTPSConnectionPool(host='www.st.com', port=443): Read timed out. (read timeout=30)"
+  }
+]

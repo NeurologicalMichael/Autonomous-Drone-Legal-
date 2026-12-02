@@ -1,0 +1,65 @@
+[
+  {
+    "file": "XIAO_ESP32S3_Sense_manufacturer.zip",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/seeed-studio-xiao-esp32s3-sense-3d_model.zip",
+    "bytes": 8832441,
+    "sha256": "773c16cb7518a3a18df926979f24c7e224f19309aad69962ec8a54454e288c59",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  },
+  {
+    "file": "XIAO_Sense_expansion_top.dxf",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_ExpBoard_v1.0_top.dxf",
+    "bytes": 160474,
+    "sha256": "4039bf565f6bece5209c60877c804c1f0bd2507173ec9905d5eb8c7ec79949cc",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  },
+  {
+    "file": "OV5640_module_dimensions.pdf",
+    "url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/OV5640_Camera_Module_Specification.pdf",
+    "bytes": 567209,
+    "sha256": "0a6e6120a71eb0d1bb323f76679a50e7f2c3c584db522e4c97ece9cafca84b43",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  },
+  {
+    "file": "RUSH_BEC_dimensions.jpg",
+    "url": "https://cdn.shopify.com/s/files/1/0628/1320/8746/files/2_d0fd5a82-5933-48f7-ac87-05eeb1abbb5d.jpg?v=1765878058",
+    "bytes": 59797,
+    "sha256": "fedd2f2f78ac2a38a1b65a252c6a33006bea8b11823ff57c582ca3617f2ce81b",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  },
+  {
+    "file": "RUSH_BEC_reference.jpg",
+    "url": "https://cdn.shopify.com/s/files/1/0628/1320/8746/files/01_0ceba937-2e44-4dbd-a3cf-9e07ca69dff9.jpg?v=1766118933",
+    "bytes": 402482,
+    "sha256": "863436e5a6f2a1df65d445be3c8b8a940c08489d3fdab6b1961b012a89564f45",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  },
+  {
+    "file": "XIAO_specifications.html",
+    "url": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+    "bytes": 150880,
+    "sha256": "064c55edac41974a1ae1d7dcf3b4eedb263938d18394821b5a9966078548603f",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  },
+  {
+    "file": "RUSH_BEC_listing.json",
+    "url": "https://rushfpv.net/products/5v2a-step-down-module.json",
+    "bytes": 2763,
+    "sha256": "335a21a7f6790280566ac184ed1d0d0974c6e0cd1ea63b319cac79dae7ddc086",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  }
+]

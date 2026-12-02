@@ -1,0 +1,152 @@
+[
+  {
+    "args": [
+      "sch",
+      "export",
+      "netlist",
+      "--format",
+      "kicadxml",
+      "-o",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\verification\\final_netlist.xml",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\hardware\\revision_B_working\\Finished Autonomous Drone PCB.kicad_sch"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "sch",
+      "erc",
+      "--format",
+      "json",
+      "-o",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\verification\\final_erc.json",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\hardware\\revision_B_working\\Finished Autonomous Drone PCB.kicad_sch"
+    ],
+    "exit": 0,
+    "stdout": "Found 0 violations\nSaved ERC Report to C:/Users/micha/Documents/Codex/drone_completion_build_20261008/verification/final_erc.json\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "pcb",
+      "drc",
+      "--schematic-parity",
+      "--format",
+      "json",
+      "-o",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\verification\\final_drc.json",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\hardware\\revision_B_working\\Finished Autonomous Drone PCB.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to C:/Users/micha/Documents/Codex/drone_completion_build_20261008/verification/final_drc.json\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "pcb",
+      "export",
+      "gerbers",
+      "--layers",
+      "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Paste,B.Paste,F.SilkS,B.SilkS,F.Mask,B.Mask,Edge.Cuts",
+      "-o",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers/",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\hardware\\revision_B_working\\Finished Autonomous Drone PCB.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Plotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-F_Cu.gtl'.\nPlotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-In1_Cu.g1'.\nPlotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-In2_Cu.g2'.\nPlotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-B_Cu.gbl'.\nPlotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-F_Paste.gtp'.\nPlotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-B_Paste.gbp'.\nPlotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-F_Silkscreen.gto'.\nPlotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-B_Silkscreen.gbo'.\nPlotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-F_Mask.gts'.\nPlotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-B_Mask.gbs'.\nPlotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\gerbers\\Finished Autonomous Drone PCB-Edge_Cuts.gm1'.\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--excellon-units",
+      "mm",
+      "--generate-map",
+      "--map-format",
+      "svg",
+      "-o",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\drills/",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\hardware\\revision_B_working\\Finished Autonomous Drone PCB.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Created file 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\drills\\Finished Autonomous Drone PCB.drl'\nCreated file 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\drills\\Finished Autonomous Drone PCB-drl_map.svg'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "front",
+      "--smd-only",
+      "-o",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\pick_and_place.csv",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\hardware\\revision_B_working\\Finished Autonomous Drone PCB.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Wrote position data to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\pick_and_place.csv'.\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "pcb",
+      "export",
+      "svg",
+      "--layers",
+      "F.Fab,F.SilkS,Edge.Cuts",
+      "--sketch-pads-on-fab-layers",
+      "--page-size-mode",
+      "2",
+      "--mode-single",
+      "--exclude-drawing-sheet",
+      "-o",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\assembly.svg",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\hardware\\revision_B_working\\Finished Autonomous Drone PCB.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Plotted to 'C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\manufacturing\\assembly.svg'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "pcb",
+      "export",
+      "step",
+      "--force",
+      "--subst-models",
+      "--user-origin",
+      "127.5x101mm",
+      "-o",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\mechanical\\Controller_RevB.step",
+      "C:\\Users\\micha\\Documents\\Codex\\drone_completion_build_20261008\\hardware\\revision_B_working\\Finished Autonomous Drone PCB.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "STEP file 'C:/Users/micha/Documents/Codex/drone_completion_build_20261008/mechanical/Controller_RevB.step' created.\n\nExport time 4.622 s\n",
+    "stderr": ""
+  },
+  {
+    "final_drill_revision": "separate plated/non-plated, generated 2026-10-08",
+    "exit": 0,
+    "files": [
+      "Finished Autonomous Drone PCB-PTH.drl",
+      "Finished Autonomous Drone PCB-NPTH.drl",
+      "drill_report.txt"
+    ],
+    "observed_counts": {
+      "via_0p2_mm": 84,
+      "plated_slots": 4,
+      "npth_2p2_mm": 4
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "scope": "Nominal CAD checks only; wire endpoint regions intentionally excluded within 4mm. Wire-to-wire contact and flexible tightening remain illustrative.",
+  "guard_absent": true,
+  "wire_count": 44,
+  "exact_wire_solid_pairs": 174,
+  "wire_internal_interferences": [],
+  "intentional_connections": [
+    {
+      "wire": "Camera_5V_5V",
+      "component": "Camera_SS14",
+      "volume_mm3": 5.068433232885996,
+      "reason": "Intentional positive-feed connection inside insulated diode allocation"
+    }
+  ],
+  "prop_swept_disk_interferences": [],
+  "retention_print_interferences": [],
+  "minimum_centerline_bend_radius_mm": 1.2900000000000003,
+  "all_STLs_watertight_single_component": true
+}

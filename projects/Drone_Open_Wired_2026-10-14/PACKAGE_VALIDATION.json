@@ -1,0 +1,84 @@
+{
+  "release": "OPEN WIRED 2026-10-14",
+  "scope": "Digital geometry and export checks; physical fit/thermal/RF/flight qualification remains outstanding",
+  "original_baseline_hashes": "PASS",
+  "print_files": 10,
+  "print_piece_count": 13,
+  "upper_guard": "REMOVED",
+  "wire_routes": 44,
+  "nominal_clearance_checks": "PASS with documented4mm endpoint exclusions and intentional diode connection",
+  "STEP": {
+    "valid": true,
+    "solid_count": 433,
+    "bbox_mm": [
+      -211.31387255663043,
+      -254.49704576900444,
+      -7.500914194904443,
+      211.31387255663736,
+      193.25247468402446,
+      66.00091419490444
+    ],
+    "bbox_max_error_mm": 0.0009140949044423863,
+    "volume_error_mm3": -2.7461210959008895,
+    "volume_relative_error_ppm": 9.143265657143921,
+    "volume_tolerance_ppm": 10,
+    "color_definitions": 23,
+    "bytes": 46579602
+  },
+  "GLB": {
+    "version": 2,
+    "bytes": 20435544,
+    "component_groups": 106,
+    "materials": 33,
+    "distinct_colors": 33,
+    "world_bbox_m": [
+      -0.2113129678004988,
+      -0.007500000356230885,
+      -0.19325156557544076,
+      0.2113129678004988,
+      0.06600000313483179,
+      0.19325156557544076
+    ],
+    "world_bbox_error_m": 3.4924596548080444e-09,
+    "unit_conversion_check": "PASS composed node transforms versus source meshes",
+    "fit_scaling": "NONE"
+  },
+  "Blender_reopen": {
+    "reopen": "PASS",
+    "logical_component_groups": 106,
+    "wire_groups": 44,
+    "guard_removed": true,
+    "assembly_state": "unexploded",
+    "materials_connected": "PASS"
+  },
+  "viewer_local_QA": {
+    "ready": true,
+    "groups": 106,
+    "wires": 44,
+    "guardPresent": false,
+    "gps_wire_search_count": 6,
+    "wire_inspection": "PASS",
+    "wire_visibility_control": "PASS",
+    "exploded_and_reset_controls": "PASS",
+    "page_errors": [],
+    "external_network_requests": [],
+    "local_file_loading": "PASS"
+  },
+  "exploded_render_framing": {
+    "all_component_corners_in_frame": true,
+    "normalized_camera_bounds": {
+      "x": [
+        0.18363669514656067,
+        0.8163631558418274
+      ],
+      "y": [
+        0.08104097098112106,
+        0.9189848899841309
+      ]
+    },
+    "underside_lighting_added": true
+  },
+  "purchases_made": false,
+  "published_online": false,
+  "new_native_F3D_generated": false
+}

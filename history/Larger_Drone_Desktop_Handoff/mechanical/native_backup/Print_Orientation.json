@@ -1,0 +1,137 @@
+[
+  {
+    "component": "Center_Body",
+    "file": "Center_Body_175x_Clean.stl",
+    "rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    ],
+    "translation_mm": [
+      57.59806442260742,
+      104.0,
+      4.0
+    ],
+    "orientation": "Original electronics deck top down; local supports required under forks and rounded edges where flagged by slicer"
+  },
+  {
+    "component": "Arm_NE",
+    "file": "Front_Right_Arm_175x_Clean.stl",
+    "rotation": [
+      [
+        0.6947403634620791,
+        0.7192606115842701,
+        0.0
+      ],
+      [
+        -0.7192606115842701,
+        0.6947403634620791,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "translation_mm": [
+      -55.59999816662653,
+      18.533260282748333,
+      5.0
+    ],
+    "orientation": "Original flat underside down; length along printer X; no support in keys or transverse holes"
+  },
+  {
+    "component": "Arm_NW",
+    "file": "Front_Left_Arm_175x_Clean.stl",
+    "rotation": [
+      [
+        -0.6947403634620791,
+        0.7192606115842701,
+        0.0
+      ],
+      [
+        -0.7192606115842701,
+        -0.6947403634620791,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "translation_mm": [
+      -55.59999816662653,
+      15.040707950998438,
+      5.0
+    ],
+    "orientation": "Original flat underside down; length along printer X; no support in keys or transverse holes"
+  },
+  {
+    "component": "Arm_SW",
+    "file": "Rear_Left_Arm_175x_Clean.stl",
+    "rotation": [
+      [
+        -0.6947403634620791,
+        -0.7192606115842701,
+        0.0
+      ],
+      [
+        0.7192606115842701,
+        -0.6947403634620791,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "translation_mm": [
+      -55.59999816662653,
+      18.533260282748333,
+      5.0
+    ],
+    "orientation": "Original flat underside down; length along printer X; no support in keys or transverse holes"
+  },
+  {
+    "component": "Arm_SE",
+    "file": "Rear_Right_Arm_175x_Clean.stl",
+    "rotation": [
+      [
+        0.6947403634620791,
+        -0.7192606115842701,
+        0.0
+      ],
+      [
+        0.7192606115842701,
+        0.6947403634620791,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "translation_mm": [
+      -55.59999816662653,
+      15.040707950998438,
+      5.0
+    ],
+    "orientation": "Original flat underside down; length along printer X; no support in keys or transverse holes"
+  }
+]

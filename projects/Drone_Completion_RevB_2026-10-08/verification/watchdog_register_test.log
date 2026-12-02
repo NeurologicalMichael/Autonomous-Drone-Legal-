@@ -1,0 +1,1 @@
+PASS: actual watchdog target code, bounded startup failures, register configuration, cadence, frozen-tick refusal and unsigned time wrap.

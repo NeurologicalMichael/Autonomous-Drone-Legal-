@@ -1,0 +1,30 @@
+{
+  "result": "PASS",
+  "tests": [
+    "MSP API handshake",
+    "boot stays disarmed with zero motor commands",
+    "malformed mission rejected",
+    "waypoint coordinates/altitude/flags round-trip",
+    "mission validity and waypoint count",
+    "mission saved to nonvolatile simulated EEPROM",
+    "bad-checksum packet has no side effect",
+    "missing GPS reports no fix",
+    "mission upload never automatically arms",
+    "saved mission reload restores coordinates after RAM changes"
+  ],
+  "scope": "Real INAV SITL command/mission startup tests. No simulated airframe motion, closed-loop flight, physical sensors, or flight readiness established."
+}
+PASS: 51 CLI commands
+test_encoding_and_terminal_rth (__main__.MissionTests) ... ok
+test_excess_path (__main__.MissionTests) ... ok
+test_excess_speed (__main__.MissionTests) ... ok
+test_low_altitude (__main__.MissionTests) ... ok
+test_missing_coordinates (__main__.MissionTests) ... ok
+test_nan (__main__.MissionTests) ... ok
+test_radius (__main__.MissionTests) ... ok
+test_rth_floor (__main__.MissionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

@@ -1,0 +1,12 @@
+-- found arm-none-eabi-gcc 13.2.1 at C:/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/tools/arm-gnu-toolchain-13.2.rel1/bin/arm-none-eabi-gcc.exe
+-- toolchain: arm-none-eabi, WARNINGS_AS_ERRORS: OFF
+-- Could not find openocd, debugging won't be available
+-- DEBUG_HARDFAULTS: OFF, SEMIHOSTING: OFF
+-- DEBUG_HARDFAULTS: OFF, SEMIHOSTING: OFF
+-- 305 targets (243 for release) found for toolchain arm-none-eabi
+-- Build type: RelWithDebInfo
+-- Configuring done (24.0s)
+-- Generating done (107.5s)
+-- Build files have been written to: C:/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/build-arm
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\micha\Documents\Codex\drone_completion_build_20261008\firmware\build-arm\src\main\target\LARGERDRONEF405 && C:\Users\micha\Documents\Codex\drone_completion_build_20261008\firmware\inav\cmake\..\tools\arm-gnu-toolchain-13.2.rel1\bin\arm-none-eabi-objcopy.exe -Oihex --set-start 0x08000000 C:/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/build-arm/bin/LARGERDRONEF405.elf C:/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/build-arm/inav_9.1.0_LARGERDRONEF405.hex"
+BENCH build exported. Never arms or flashes. Regenerate hashes/provenance for changed source/artifacts.

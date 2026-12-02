@@ -1,0 +1,14 @@
+[
+  {
+    "name": "three",
+    "version": "0.186.1",
+    "integrity": "sha512-blFeqb49wRCSGUGj7gtpfnSGHy2lwDk94RhUmS1c/hTby70kvChbWpkJ4Pm1390LqzzvTmzgXKHPEafJwCb8jA==",
+    "tarball": "https://registry.npmjs.org/three/-/three-0.186.1.tgz"
+  },
+  {
+    "name": "@esbuild/win32-x64",
+    "version": "0.28.2",
+    "integrity": "sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g==",
+    "tarball": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz"
+  }
+]

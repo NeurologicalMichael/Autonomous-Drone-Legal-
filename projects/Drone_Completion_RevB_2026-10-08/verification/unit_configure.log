@@ -1,0 +1,45 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (2.7s)
+-- Generating done (0.7s)
+-- Build files have been written to: /mnt/c/Users/micha/Documents/Codex/2026-08-28/files-pasted-by-the-user-you/outputs/Autonomous-Drone-Flight-Controller/working/drone_completion_2026-10-08/firmware/build-tests/src/test/googletest-download
+[ 11%] Creating directories for 'googletest'
+[ 22%] Performing download step (git clone) for 'googletest'
+Cloning into 'googletest-src'...
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+[ 33%] Performing update step for 'googletest'
+-- Fetching latest from the remote origin
+[ 44%] No patch step for 'googletest'
+[ 55%] No configure step for 'googletest'
+[ 66%] No build step for 'googletest'
+[ 77%] No install step for 'googletest'
+[ 88%] No test step for 'googletest'
+[100%] Completed 'googletest'
+[100%] Built target googletest
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/cc
+-- toolchain: none, WARNINGS_AS_ERRORS: OFF
+-- Could not find openocd, debugging won't be available
+-- DEBUG_HARDFAULTS: OFF, SEMIHOSTING: OFF
+-- DEBUG_HARDFAULTS: OFF, SEMIHOSTING: OFF
+-- Performing Test LINKER_SUPPORTS_NO_RWX_WARNING
+-- Performing Test LINKER_SUPPORTS_NO_RWX_WARNING - Failed
+-- 0 targets (0 for release) found for toolchain none
+-- Build type: 
+-- Configuring done (142.8s)
+-- Generating done (120.8s)
+-- Build files have been written to: /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/build-tests

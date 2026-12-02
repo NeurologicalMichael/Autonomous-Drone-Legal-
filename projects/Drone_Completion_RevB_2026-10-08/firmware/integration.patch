@@ -1,0 +1,400 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 24a0fe8..8ed00a9 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -33,7 +33,18 @@ endif()
+ option(COMPILER_VERSION_CHECK "Ensure the compiler matches the expected version" ON)
+ 
+ include(GetGitRevisionDescription)
+-get_git_head_revision(GIT_REFSPEC GIT_SHA1)
++if(EXISTS "${MAIN_DIR}/.git")
++    get_git_head_revision(GIT_REFSPEC GIT_SHA1)
++elseif(EXISTS "${MAIN_DIR}/SOURCE_REVISION")
++    # Exported completion archives must not inherit an unrelated parent Git
++    # repository's revision. This is the pinned upstream base of the local patch.
++    file(READ "${MAIN_DIR}/SOURCE_REVISION" GIT_SHA1)
++    string(STRIP "${GIT_SHA1}" GIT_SHA1)
++    set(GIT_REFSPEC "source-archive")
++else()
++    set(GIT_SHA1 "00000000")
++    set(GIT_REFSPEC "unversioned-source-archive")
++endif()
+ string(SUBSTRING ${GIT_SHA1} 0 8 GIT_REV)
+ 
+ # Load settings related functions, so the tests can use them
+diff --git a/cmake/arm-none-eabi-checks.cmake b/cmake/arm-none-eabi-checks.cmake
+index a379f55..421e490 100644
+--- a/cmake/arm-none-eabi-checks.cmake
++++ b/cmake/arm-none-eabi-checks.cmake
+@@ -109,7 +109,7 @@ endfunction()
+ function(arm_none_eabi_gcc_add_path)
+     set(gcc_path "${TOOLS_DIR}/${base_dir_name}/bin")
+     if(CMAKE_HOST_SYSTEM MATCHES ".*Windows.*")
+-        set(sep "\\;")
++        set(sep ";")
+     else()
+         set(sep ":")
+     endif()
+diff --git a/cmake/arm-none-eabi.cmake b/cmake/arm-none-eabi.cmake
+index eb7ddeb..2a4953d 100644
+--- a/cmake/arm-none-eabi.cmake
++++ b/cmake/arm-none-eabi.cmake
+@@ -9,13 +9,27 @@ set(TARGET_TRIPLET "arm-none-eabi")
+ 
+ set(CMAKE_TRY_COMPILE_TARGET_TYPE STATIC_LIBRARY)
+ set(CMAKE_ASM_COMPILER "${TARGET_TRIPLET}-gcc${TOOL_EXECUTABLE_SUFFIX}" CACHE INTERNAL "asm compiler")
+-set(CMAKE_C_COMPILER "${TARGET_TRIPLET}-gcc${TOOL_EXECUTABLE_SUFFIX}" CACHE INTERNAL "c compiler")
+-set(CMAKE_CXX_COMPILER "${TARGET_TRIPLET}-g++${TOOL_EXECUTABLE_SUFFIX}" CACHE INTERNAL "c++ compiler")
++if(CMAKE_HOST_SYSTEM_NAME STREQUAL "Windows")
++    set(CMAKE_C_COMPILER "${CMAKE_CURRENT_LIST_DIR}/../tools/arm-gnu-toolchain-13.2.rel1/bin/${TARGET_TRIPLET}-gcc.exe" CACHE INTERNAL "c compiler" FORCE)
++    set(CMAKE_CXX_COMPILER "${CMAKE_CURRENT_LIST_DIR}/../tools/arm-gnu-toolchain-13.2.rel1/bin/${TARGET_TRIPLET}-g++.exe" CACHE INTERNAL "c++ compiler" FORCE)
++    set(CMAKE_ASM_COMPILER "${CMAKE_CURRENT_LIST_DIR}/../tools/arm-gnu-toolchain-13.2.rel1/bin/${TARGET_TRIPLET}-gcc.exe" CACHE INTERNAL "asm compiler" FORCE)
++else()
++    set(CMAKE_C_COMPILER "${TARGET_TRIPLET}-gcc${TOOL_EXECUTABLE_SUFFIX}" CACHE INTERNAL "c compiler")
++    set(CMAKE_CXX_COMPILER "${TARGET_TRIPLET}-g++${TOOL_EXECUTABLE_SUFFIX}" CACHE INTERNAL "c++ compiler")
++endif()
+ set(CMAKE_OBJCOPY "${TARGET_TRIPLET}-objcopy${TOOL_EXECUTABLE_SUFFIX}" CACHE INTERNAL "objcopy tool")
+ set(CMAKE_OBJDUMP "${TARGET_TRIPLET}-objdump${TOOL_EXECUTABLE_SUFFIX}" CACHE INTERNAL "objdump tool")
+ set(CMAKE_SIZE "${TARGET_TRIPLET}-size${TOOL_EXECUTABLE_SUFFIX}" CACHE INTERNAL "size tool")
+ set(CMAKE_DEBUGGER "${TARGET_TRIPLET}-gdb${TOOL_EXECUTABLE_SUFFIX}" CACHE INTERNAL "debugger")
+ set(CMAKE_CPPFILT "${TARGET_TRIPLET}-c++filt${TOOL_EXECUTABLE_SUFFIX}" CACHE INTERNAL "c++filt")
++if(CMAKE_HOST_SYSTEM_NAME STREQUAL "Windows")
++    foreach(pair OBJCOPY:objcopy OBJDUMP:objdump SIZE:size DEBUGGER:gdb CPPFILT:c++filt)
++        string(REPLACE ":" ";" parts "${pair}")
++        list(GET parts 0 key)
++        list(GET parts 1 program)
++        set(CMAKE_${key} "${CMAKE_CURRENT_LIST_DIR}/../tools/arm-gnu-toolchain-13.2.rel1/bin/arm-none-eabi-${program}.exe" CACHE INTERNAL "ARM tool" FORCE)
++    endforeach()
++endif()
+ set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+ set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+ set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+diff --git a/cmake/at32.cmake b/cmake/at32.cmake
+index bd6f1e2..30f09a1 100644
+--- a/cmake/at32.cmake
++++ b/cmake/at32.cmake
+@@ -186,21 +186,21 @@ endfunction()
+ 
+ function(add_hex_target name exe hex)
+     add_custom_target(${name} ALL
+-        cmake -E env PATH="$ENV{PATH}"
+         # TODO: Overriding the start address with --set-start 0x08000000
+         # seems to be required due to some incorrect assumptions about .hex
+         # files in the configurator. Verify wether that's the case and fix
+         # the bug in configurator or delete this comment.
+         ${CMAKE_OBJCOPY} -Oihex --set-start 0x08000000 $<TARGET_FILE:${exe}> ${hex}
+         BYPRODUCTS ${hex}
++        VERBATIM
+     )
+ endfunction()
+ 
+ function(add_bin_target name exe bin)
+     add_custom_target(${name}
+-        cmake -E env PATH="$ENV{PATH}"
+         ${CMAKE_OBJCOPY} -Obinary $<TARGET_FILE:${exe}> ${bin}
+         BYPRODUCTS ${bin}
++        VERBATIM
+     )
+ endfunction()
+ 
+diff --git a/cmake/settings.cmake b/cmake/settings.cmake
+index 979b5e1..2ef741f 100644
+--- a/cmake/settings.cmake
++++ b/cmake/settings.cmake
+@@ -16,6 +16,7 @@ function(enable_settings exe name)
+     list(APPEND cflags ${options})
+     list(APPEND cflags ${includes})
+     list(APPEND cflags ${defs})
++    list(JOIN cflags " " cflags_string)
+ 
+     cmake_parse_arguments(
+         args
+@@ -41,9 +42,10 @@ function(enable_settings exe name)
+     add_custom_command(
+         OUTPUT ${output}
+         COMMAND
+-            ${CMAKE_COMMAND} -E env CFLAGS="${cflags}" TARGET=${name} PATH="$ENV{PATH}" SETTINGS_CXX=${args_SETTINGS_CXX}
++            ${CMAKE_COMMAND} -E env "CFLAGS=${cflags_string}" "TARGET=${name}" "SETTINGS_CXX=${args_SETTINGS_CXX}"
+             ${RUBY_EXECUTABLE} ${SETTINGS_GENERATOR} ${MAIN_DIR} ${SETTINGS_FILE} -o "${dir}" ${USE_HOST_GCC} 
+         DEPENDS ${SETTINGS_GENERATOR} ${SETTINGS_FILE}
++        VERBATIM
+     )
+     set(${args_OUTPUTS} ${output} PARENT_SCOPE)
+ endfunction()
+diff --git a/cmake/stm32.cmake b/cmake/stm32.cmake
+index 1954093..0697e00 100644
+--- a/cmake/stm32.cmake
++++ b/cmake/stm32.cmake
+@@ -194,21 +194,21 @@ endfunction()
+ 
+ function(add_hex_target name exe hex)
+     add_custom_target(${name} ALL
+-        cmake -E env PATH="$ENV{PATH}"
+         # TODO: Overriding the start address with --set-start 0x08000000
+         # seems to be required due to some incorrect assumptions about .hex
+         # files in the configurator. Verify wether that's the case and fix
+         # the bug in configurator or delete this comment.
+         ${CMAKE_OBJCOPY} -Oihex --set-start 0x08000000 $<TARGET_FILE:${exe}> ${hex}
+         BYPRODUCTS ${hex}
++        VERBATIM
+     )
+ endfunction()
+ 
+ function(add_bin_target name exe bin)
+     add_custom_target(${name}
+-        cmake -E env PATH="$ENV{PATH}"
+         ${CMAKE_OBJCOPY} -Obinary $<TARGET_FILE:${exe}> ${bin}
+         BYPRODUCTS ${bin}
++        VERBATIM
+     )
+ endfunction()
+ 
+diff --git a/src/main/drivers/pwm_output.c b/src/main/drivers/pwm_output.c
+index a4efb9e..bba088a 100644
+--- a/src/main/drivers/pwm_output.c
++++ b/src/main/drivers/pwm_output.c
+@@ -218,6 +218,15 @@ void pwmWriteMotor(uint8_t index, uint16_t value)
+     }
+ }
+ 
++#ifdef LARGERDRONEF405
++#include "largerdrone_motor_codec.h"
++void pwmWriteMotorNormalized(uint8_t index, float command, bool armed)
++{
++    /* The protocol driver owns conversion to PWM or DShot units. */
++    pwmWriteMotor(index, largerdroneMotorEncode(command, armed, isMotorProtocolDigital()));
++}
++#endif
++
+ void pwmShutdownPulsesForAllMotors(uint8_t motorCount)
+ {
+     for (int index = 0; index < motorCount; index++) {
+diff --git a/src/main/drivers/pwm_output.h b/src/main/drivers/pwm_output.h
+index 1dc644f..2c95bac 100644
+--- a/src/main/drivers/pwm_output.h
++++ b/src/main/drivers/pwm_output.h
+@@ -41,6 +41,7 @@ void pwmRequestMotorTelemetry(int motorIndex);
+ ioTag_t pwmGetMotorPinTag(int motorIndex);
+ 
+ void pwmWriteMotor(uint8_t index, uint16_t value);
++void pwmWriteMotorNormalized(uint8_t index, float command, bool armed);
+ void pwmShutdownPulsesForAllMotors(uint8_t motorCount);
+ void pwmCompleteMotorUpdate(void);
+ bool isMotorProtocolDigital(void);
+@@ -64,4 +65,4 @@ void beeperPwmInit(ioTag_t tag, uint16_t frequency);
+ void sendDShotCommand(dshotCommands_e cmd);
+ void initDShotCommands(void);
+ 
+-uint32_t getEscUpdateFrequency(void);
+\ No newline at end of file
++uint32_t getEscUpdateFrequency(void);
+diff --git a/src/main/drivers/serial_usb_vcp.c b/src/main/drivers/serial_usb_vcp.c
+index 950cc39..fb2d771 100644
+--- a/src/main/drivers/serial_usb_vcp.c
++++ b/src/main/drivers/serial_usb_vcp.c
+@@ -55,6 +55,42 @@ static vcpPort_t vcpPort;
+ // Default to true - assume connected until host explicitly clears DTR
+ static volatile bool cdcPortOpened = true;
+ 
++#ifdef LARGERDRONEF405
++#include "drivers/largerdrone_bench_link.h"
++#include "usb_dcd.h"
++static bool largerdroneVbusPresent;
++static bool largerdronePollUsbPower(void)
++{
++    /* INAV's F4 USB core disables hardware VBUS sensing. U6 supplies a safe
++     * 3.3 V GPIO indication; explicitly gate the pull-up for self-powered USB. */
++    const bool present = IORead(IOGetByTag(IO_TAG(VBUS_SENSING_PIN)));
++    if (present != largerdroneVbusPresent) {
++        largerdroneVbusPresent = present;
++        if (present) {
++            DCD_DevConnect(&USB_OTG_dev);
++        } else {
++            DCD_DevDisconnect(&USB_OTG_dev);
++            bDeviceState = UNCONNECTED;
++            cdcPortOpened = false;
++            vcpPort.txAt = 0;
++            uint8_t discard[32];
++            uint32_t pending = CDC_Receive_BytesAvailable();
++            while (pending) {
++                const uint32_t received = CDC_Receive_DATA(discard, pending > sizeof(discard) ? sizeof(discard) : pending);
++                if (!received) break;
++                pending -= received;
++            }
++        }
++    }
++    return present;
++}
++
++bool largerdroneUsbCommandLinkHealthy(void)
++{
++    return largerdronePollUsbPower() && usbIsConnected() && usbIsConfigured() && cdcPortOpened;
++}
++#endif
++
+ static void cdcCtrlLineStateCallback(void *context, uint16_t ctrlLineState)
+ {
+     UNUSED(context);
+@@ -95,6 +131,9 @@ static bool isUsbVcpTransmitBufferEmpty(const serialPort_t *instance)
+ static uint32_t usbVcpAvailable(const serialPort_t *instance)
+ {
+     UNUSED(instance);
++#ifdef LARGERDRONEF405
++    if (!largerdronePollUsbPower()) return 0;
++#endif
+ 
+     return CDC_Receive_BytesAvailable();
+ }
+@@ -114,6 +153,9 @@ static uint8_t usbVcpRead(serialPort_t *instance)
+ static bool usbVcpIsConnected(const serialPort_t *instance)
+ {
+     (void)instance;
++#ifdef LARGERDRONEF405
++    if (!largerdronePollUsbPower()) return false;
++#endif
+     // Check USB hardware state AND whether host has opened the COM port (DTR)
+     return usbIsConnected() && usbIsConfigured() && cdcPortOpened;
+ }
+@@ -221,6 +263,13 @@ void usbVcpInitHardware(void)
+     IOInit(IOGetByTag(IO_TAG(PA11)), OWNER_USB, RESOURCE_INPUT, 0);
+     IOInit(IOGetByTag(IO_TAG(PA12)), OWNER_USB, RESOURCE_OUTPUT, 0);
+     USBD_Init(&USB_OTG_dev, USB_OTG_FS_CORE_ID, &USR_desc, &USBD_CDC_cb, &USR_cb);
++#ifdef LARGERDRONEF405
++    /* Start detached and attach only when buffered VBUS is present. */
++    DCD_DevDisconnect(&USB_OTG_dev);
++    bDeviceState = UNCONNECTED;
++    largerdroneVbusPresent = false;
++    largerdronePollUsbPower();
++#endif
+ 
+     // Register callback for DTR state changes
+     CDC_SetCtrlLineStateCb(cdcCtrlLineStateCallback, NULL);
+diff --git a/src/main/fc/fc_core.c b/src/main/fc/fc_core.c
+index 3223aca..e43bbac 100644
+--- a/src/main/fc/fc_core.c
++++ b/src/main/fc/fc_core.c
+@@ -37,6 +37,9 @@
+ #include "drivers/time.h"
+ #include "drivers/system.h"
+ #include "drivers/pwm_output.h"
++#ifdef LARGERDRONEF405
++#include "target/LARGERDRONEF405/watchdog.h"
++#endif
+ 
+ #include "sensors/sensors.h"
+ #include "sensors/diagnostics.h"
+@@ -544,8 +547,21 @@ bool emergInflightRearmEnabled(void)
+ 
+ void tryArm(void)
+ {
++#ifdef LARGERDRONE_BENCH_BUILD
++    /* Physical orientation, power, timing and output acceptance is outstanding.
++     * Block every arming path, including emergency-arming overrides. */
++    ENABLE_ARMING_FLAG(ARMING_DISABLED_HARDWARE_FAILURE);
++    return;
++#endif
+     updateArmingStatus();
+ 
++#ifdef LARGERDRONEF405
++    /* This airframe never bypasses sensor, timing, navigation or link checks,
++     * including turtle/emergency rearm/programming-framework requests. */
++    if (!largerdroneWatchdogHealthy() || isArmingDisabled()) {
++        return;
++    }
++#endif
+     if (ARMING_FLAG(ARMED)) {
+         return;
+     }
+diff --git a/src/main/flight/mixer.c b/src/main/flight/mixer.c
+index a80992b..fb13de3 100644
+--- a/src/main/flight/mixer.c
++++ b/src/main/flight/mixer.c
+@@ -37,6 +37,9 @@
+ #include "drivers/pwm_output.h"
+ #include "drivers/pwm_mapping.h"
+ #include "drivers/time.h"
++#ifdef LARGERDRONEF405
++#include "drivers/largerdrone_bench_link.h"
++#endif
+ 
+ #include "fc/config.h"
+ #include "fc/rc_controls.h"
+@@ -369,6 +372,25 @@ static void applyTurtleModeToMotors(void) {
+ void FAST_CODE writeMotors(void)
+ {
+ #if !defined(SITL_BUILD)
++#ifdef LARGERDRONEF405
++    /* This target supports only ordinary one-direction quad ESC operation. */
++    if (feature(FEATURE_REVERSIBLE_MOTORS) || getMaxThrottle() <= motorConfig()->mincommand) {
++        pwmDisableMotors();
++        return;
++    }
++      for (int i = 0; i < motorCount; i++) {
++        const float unit = (float)(motor[i] - motorConfig()->mincommand) /
++                           (getMaxThrottle() - motorConfig()->mincommand);
++        if (!ARMING_FLAG(ARMED) && !largerdroneUsbCommandLinkHealthy()) {
++            /* USB disconnect/host close must not leave a bench motor command
++             * latched, nor resume it automatically when USB reconnects. */
++            motor_disarmed[i] = motorConfig()->mincommand;
++        }
++        const bool explicitBenchTest = !ARMING_FLAG(ARMED) && motor_disarmed[i] > motorConfig()->mincommand;
++        pwmWriteMotorNormalized(i, unit, ARMING_FLAG(ARMED) || explicitBenchTest);
++    }
++    return;
++#endif
+     for (int i = 0; i < motorCount; i++) {
+         uint16_t motorValue;
+ #ifdef USE_DSHOT
+@@ -737,4 +759,4 @@ uint16_t getMaxThrottle(void) {
+     }
+ 
+     return throttle;
+-}
+\ No newline at end of file
++}
+diff --git a/src/main/main.c b/src/main/main.c
+index c303602..e4c4ceb 100644
+--- a/src/main/main.c
++++ b/src/main/main.c
+@@ -26,6 +26,9 @@
+ #include "fc/fc_init.h"
+ 
+ #include "scheduler/scheduler.h"
++#ifdef LARGERDRONEF405
++#include "target/LARGERDRONEF405/watchdog.h"
++#endif
+ 
+ #if defined(SITL_BUILD)
+ #include "target/SITL/serial_proxy.h"
+@@ -68,6 +71,9 @@ int main(void)
+ #endif
+     init();
+     loopbackInit();
++#ifdef LARGERDRONEF405
++    largerdroneWatchdogStart();
++#endif
+ 
+     while (true) {
+ #if defined(SITL_BUILD)
+@@ -75,5 +81,8 @@ int main(void)
+ #endif
+         scheduler();
+         processLoopback();
++#ifdef LARGERDRONEF405
++        largerdroneWatchdogPoll();
++#endif
+     }
+ }
+diff --git a/src/main/target/system_stm32f4xx.c b/src/main/target/system_stm32f4xx.c
+index 8e59fa1..e0255b7 100644
+--- a/src/main/target/system_stm32f4xx.c
++++ b/src/main/target/system_stm32f4xx.c
+@@ -378,6 +378,8 @@ uint32_t hse_value = HSE_VALUE;
+         #define PLL_M   24
+     #elif HSE_VALUE == 16000000
+         #define PLL_M   16
++    #elif HSE_VALUE == 12000000
++        #define PLL_M   12
+     #elif HSE_VALUE == 8000000
+         #define PLL_M   8
+     #else

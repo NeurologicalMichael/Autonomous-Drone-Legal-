@@ -1,0 +1,19 @@
+part,quantity_if_known,specification_or_open_item,compatibility_requirement,owned,unit_price_usd,minimum_order_cash_usd,source_url,status
+Brushless motors,4,model/KV/current/voltage/shaft unknown,"Must match preserved 9 mm opposing cardinal pitch, four 2.2 mm holes; thrust verified with selected prop/battery",unknown,,,,UNVERIFIED PROCUREMENT SEED
+Propellers,4,two CW and two CCW; exact size/pitch/bore unknown,Match motor shaft and adequate clearances; price spares separately,unknown,,,,UNVERIFIED PROCUREMENT SEED
+External ESCs,TBD,four channels: one 4-in-1 or four individual ESCs,Match battery/current/firmware protocol; connector and BEC functionality verified,unknown,,,,UNVERIFIED PROCUREMENT SEED
+Battery,1,chemistry/cell count/capacity/connector unknown,Select only after propulsion current/thrust budget and CG check,unknown,,,,UNVERIFIED PROCUREMENT SEED
+Regulated FC power supply,1,5 V nominal claimed; input/rating unknown,Verify regulator limits and USB/BEC backfeed; may be integrated in selected ESC,unknown,,,,UNVERIFIED PROCUREMENT SEED
+RC receiver,1,protocol/voltage unknown,Match PCB interface and owned transmitter; failsafe essential,unknown,,,,UNVERIFIED PROCUREMENT SEED
+RC transmitter,1,ownership unknown,Include cost unless already owned,unknown,,,,UNVERIFIED PROCUREMENT SEED
+Battery charger,1,ownership and battery compatibility unknown,Include cost unless already owned,unknown,,,,UNVERIFIED PROCUREMENT SEED
+M3 joint screws,8,"M3 x 0.5 x 20 mm under head, button-head socket",Head <=5.7 mm diameter and <=1.65 mm high,unknown,,,,UNVERIFIED PROCUREMENT SEED
+M3 joint nyloc nuts,8,M3 x 0.5; 5.5 mm across flats; height <=4 mm,Must match screw thread and provide full locking engagement,unknown,,,,UNVERIFIED PROCUREMENT SEED
+M3 joint washers,8,3.2 mm ID x 7 mm OD x 0.5 mm thick,One per preserved nominal joint stack,unknown,,,,UNVERIFIED PROCUREMENT SEED
+PCB mounting screws/standoffs,TBD,M2 candidates for 2.2 mm NPTH; lengths unknown,"Choose after populated clearance, support height, soft-mount and stack review",unknown,,,,UNVERIFIED PROCUREMENT SEED
+Motor mounting screws,TBD,thread and length determined by actual motor,Do not infer M2 length solely from 2.2 mm CAD holes; avoid winding contact,unknown,,,,UNVERIFIED PROCUREMENT SEED
+Harnesses/connectors/wire,TBD,JST-GH mating assemblies and power connectors; counts/gauges unknown,"Verify pin order, crimp parts, cable exits and electrical load",unknown,,,,UNVERIFIED PROCUREMENT SEED
+Battery retention/insulation,TBD,strap/pad/heatshrink quantities unknown,Include mass and access in assembly checks,unknown,,,,UNVERIFIED PROCUREMENT SEED
+SWD programmer/USB cable,TBD,ownership unknown,Match 1.27 mm SWD connector and firmware flashing path,unknown,,,,UNVERIFIED PROCUREMENT SEED
+Navigation/altitude sensors,TBD,not selected,Only choose sensors required by agreed autonomy mode and supported firmware,unknown,,,,UNVERIFIED PROCUREMENT SEED
+PCB population,29,see electronics/Part_Inventory_Seed.csv,"Exact MPNs, units and footprints require audit; assembly service/tool cost separately",unknown,,,,UNVERIFIED PROCUREMENT SEED

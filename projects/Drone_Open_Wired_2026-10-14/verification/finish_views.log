@@ -1,0 +1,8 @@
+00:03.406  blend            | Read blend: "C:\Users\micha\Documents\Codex\Drone_Open_Wired_2026-10-14\presentation\Drone_Open_Wired.blend"
+00:17.485  render           | Saved: 'C:\Users\micha\Documents\Codex\Drone_Open_Wired_2026-10-14\presentation\05_Bottom.png'
+00:29.235  render           | Saved: 'C:\Users\micha\Documents\Codex\Drone_Open_Wired_2026-10-14\presentation\07_Exploded_Uncropped.png'
+Info: Saved as "Drone_Open_Wired.blend"
+Uncropped explosion verified and bottom inspection lighting saved. {'x': [0.18363669514656067, 0.8163631558418274], 'y': [0.08104097098112106, 0.9189848899841309]}
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

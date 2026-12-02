@@ -1,0 +1,159 @@
+[
+  {
+    "file": "Center_Body_175x_Print_Fix.stl",
+    "triangles": 147226,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "degenerate_faces": 0,
+    "connected_meshes": 1,
+    "volume_mm3": 64695.591282858,
+    "bounds_mm": [
+      [
+        -57.59806442260742,
+        -104.0,
+        0.0
+      ],
+      [
+        57.59806442260742,
+        104.0,
+        9.0
+      ]
+    ],
+    "print_dimensions_mm": [
+      115.19612884521484,
+      208.0,
+      9.0
+    ],
+    "horizontal_downward_face_areas_by_print_Z_mm": {
+      "0.0": 9254.769917382493,
+      "0.004": 1.4024527845427005e-06,
+      "0.404": 2.1929597317319707e-05
+    },
+    "sha256": "a4485d3944db89d185bf95973bbaf276e85a814c5bbc01c40054709aced39361"
+  },
+  {
+    "file": "Front_Left_Arm_175x_Clean.stl",
+    "triangles": 28310,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "degenerate_faces": 0,
+    "connected_meshes": 1,
+    "volume_mm3": 21007.874701365312,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        198.80435180664062,
+        33.57396697998047,
+        8.0
+      ]
+    ],
+    "print_dimensions_mm": [
+      198.80435180664062,
+      33.57396697998047,
+      8.0
+    ],
+    "horizontal_downward_face_areas_by_print_Z_mm": {
+      "0.0": 3292.235594384796
+    },
+    "sha256": "a5578b82c36ee75aa07eac090d22134013ca58d9790d20835d22408970f4394d"
+  },
+  {
+    "file": "Front_Right_Arm_175x_Clean.stl",
+    "triangles": 28302,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "degenerate_faces": 0,
+    "connected_meshes": 1,
+    "volume_mm3": 21007.87195392428,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        198.80435180664062,
+        33.57396697998047,
+        8.0
+      ]
+    ],
+    "print_dimensions_mm": [
+      198.80435180664062,
+      33.57396697998047,
+      8.0
+    ],
+    "horizontal_downward_face_areas_by_print_Z_mm": {
+      "0.0": 3292.23560498445
+    },
+    "sha256": "8867de099b023fdf46aed6e0d603e75a67861c18b98336d234453d2ab888a1b5"
+  },
+  {
+    "file": "Rear_Left_Arm_175x_Clean.stl",
+    "triangles": 28322,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "degenerate_faces": 0,
+    "connected_meshes": 1,
+    "volume_mm3": 21007.87195392428,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        198.80435180664062,
+        33.57396697998047,
+        8.0
+      ]
+    ],
+    "print_dimensions_mm": [
+      198.80435180664062,
+      33.57396697998047,
+      8.0
+    ],
+    "horizontal_downward_face_areas_by_print_Z_mm": {
+      "0.0": 3292.23560498445
+    },
+    "sha256": "50ee1c3b4cc0ba73afe0928b499db7bafc1ba14a4ee8acb12c1c1a85f11a7701"
+  },
+  {
+    "file": "Rear_Right_Arm_175x_Clean.stl",
+    "triangles": 28322,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "degenerate_faces": 0,
+    "connected_meshes": 1,
+    "volume_mm3": 21007.87470136532,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        198.80435180664062,
+        33.57396697998047,
+        8.0
+      ]
+    ],
+    "print_dimensions_mm": [
+      198.80435180664062,
+      33.57396697998047,
+      8.0
+    ],
+    "horizontal_downward_face_areas_by_print_Z_mm": {
+      "0.0": 3292.235594384796
+    },
+    "sha256": "efd38f53ca884746fba7980d70b4b716248bdf55f1c9ff9c03ba841af577ef97"
+  }
+]

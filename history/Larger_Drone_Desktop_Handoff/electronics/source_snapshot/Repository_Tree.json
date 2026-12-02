@@ -1,0 +1,87 @@
+{
+  "repository": "NeurologicalMichael/Autonomous-Drone-Legal-",
+  "tree_sha": "e7076fa87132b95e27914777fc982f5a91720f64",
+  "truncated": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "50c02a1e860973b6d3c1d83be33f850d9535d4ec",
+      "size": 53
+    },
+    {
+      "path": ".mailmap",
+      "sha": "0477fb2c6c3ee5c3acef2d8ea2fa996ef6e5d9f6",
+      "size": 95
+    },
+    {
+      "path": "DRC.rpt",
+      "sha": "73b6e38afc365679bdef61cc1774a174230b6bc6",
+      "size": 4794
+    },
+    {
+      "path": "Drone Practice_autoroute_complete.rules",
+      "sha": "6d021c66860ba46423cf86b531c83fcf6d28523d",
+      "size": 2477
+    },
+    {
+      "path": "Drone Practice_autoroute_complete.ses",
+      "sha": "80d39bac61e8dd9240f3a75d76d4db98a810a7db",
+      "size": 35969
+    },
+    {
+      "path": "Drone_Flight_Controller_Manufacturing_Handoff.pdf",
+      "sha": "9069f4257e23fcc4d8980c0d88f42851b13d1912",
+      "size": 26662
+    },
+    {
+      "path": "Drone_Practice Clean Build.stl",
+      "sha": "21c568995c556297e30cae2f27013780895562e0",
+      "size": 298684
+    },
+    {
+      "path": "ERC.rpt",
+      "sha": "2355c7c4fda2185a6ef50d01e739b4c93a8b4b46",
+      "size": 1421
+    },
+    {
+      "path": "Finished Autonomous Drone PCB-all.pos",
+      "sha": "93489fbcee1a8f8694df3e37bf94b60ae95b6bdd",
+      "size": 3659
+    },
+    {
+      "path": "Finished Autonomous Drone PCB.dsn",
+      "sha": "2523f5203b5df55a93f27afd128186abc6e6b303",
+      "size": 48141
+    },
+    {
+      "path": "Finished Autonomous Drone PCB.kicad_pcb",
+      "sha": "7df7b5bde60d67c5c76a9cb5f2e7c3065b219cb9",
+      "size": 330329
+    },
+    {
+      "path": "Finished Autonomous Drone PCB.kicad_pro",
+      "sha": "9e359160e8e75d351225bbda7f0c0f52f11ef953",
+      "size": 16830
+    },
+    {
+      "path": "Finished Autonomous Drone PCB.kicad_sch",
+      "sha": "ad3a1fc7a7ba4b19937eb5a870852d3da48ec4ad",
+      "size": 267466
+    },
+    {
+      "path": "Finished_Autonomous_Drone_PCB_Fab.zip",
+      "sha": "e68e12928477ee46723de53fbf5440b730bb7550",
+      "size": 44196
+    },
+    {
+      "path": "README.md",
+      "sha": "c7283cec7f0db420c970ce79abf08685a9af2b21",
+      "size": 25
+    },
+    {
+      "path": "Sf075e33a5f654c38a569ff08e518d822D.webp",
+      "sha": "8b71e8d9a9e0d72d1511e09ce64db0ca5a78fe91",
+      "size": 82098
+    }
+  ]
+}

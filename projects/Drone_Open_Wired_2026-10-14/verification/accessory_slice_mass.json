@@ -1,0 +1,44 @@
+{
+  "slicer": "PrusaSlicer2.8.1",
+  "scope": "Mass estimate only; printer-specific safe G-code is not delivered",
+  "settings": {
+    "nozzle_mm": 0.4,
+    "layer_mm": 0.2,
+    "walls": 4,
+    "top_bottom_layers": 6,
+    "infill": "15% gyroid; rings100%",
+    "density_g_cm3": 1.27,
+    "supports": false,
+    "bed_mm": [
+      220,
+      220
+    ]
+  },
+  "parts": [
+    {
+      "file": "NEW_PRINT_Camera_Edge_Retainer.stl",
+      "quantity": 1,
+      "mass_g": 0.55,
+      "filament_mm": 180.28
+    },
+    {
+      "file": "NEW_PRINT_Camera_Rigid_Cradle.stl",
+      "quantity": 1,
+      "mass_g": 2.71,
+      "filament_mm": 886.82
+    },
+    {
+      "file": "NEW_PRINT_Electronics_Carrier.stl",
+      "quantity": 1,
+      "mass_g": 16.08,
+      "filament_mm": 5264.96
+    },
+    {
+      "file": "NEW_PRINT_QTY4_Motor_Pilot_Clearance_Ring.stl",
+      "quantity": 4,
+      "mass_g": 1.08,
+      "filament_mm": 353.0
+    }
+  ],
+  "set_mass_g": 23.66
+}

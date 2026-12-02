@@ -1,0 +1,36 @@
+﻿Item,Quantity,Specification,Fit / purchasing condition
+Frame joints,8,M3×20 button-head; head Ø5.7×1.65mm,Reuse matching existing hardware if present; original grip14.5mm + washer0.5 + nyloc4 leaves1mm tip.
+Frame joint nuts,8,"M3 nyloc, AF5.5mm ×4mm high",Original frame interface; do not replace with oversized nuts.
+Frame joint washers,8,ID3.2 × OD7 ×0.5mm,Fits original head side.
+FC stack bolts,4,M2×40 socket-head; head Ø3.8×2mm,Through actual 35×38mm pattern. No drilling the PCB.
+FC upper / camera foot nuts,6,"M2 hex, AF4 ×1.6mm high",4 stack +2 camera foot.
+FC upper / camera foot washers,6,ID2.2 × OD5 ×0.3mm,4 stack +2 camera foot.
+FC lower insulating spacers,4,6mm long; OD4 / ID2.2mm,Changed from the old bare-frame stack because the carrier adds2mm.
+FC upper insulating spacers,4,15mm long; OD4 / ID2.2mm,Preserves connector height below the existing ESC adapter.
+ESC screws,4,M3×10 button-head; head Ø5.7×1.65mm,Conditional on received M3-hole EM40A revision.
+ESC insulating spacers,4,3mm long; OD5 / ID3.2mm,Actual component/copper keepouts must be checked on the received ESC.
+ESC washers / nuts,4 each,ID3.2 × OD7 ×0.5mm washers; M3 AF5.5×2.4mm nuts,Washer-to-component clearance is unverified on actual commercial ESC layout.
+Motor screws,16,M2×10 socket-head; head Ø3.8×2mm,5mm frame +3mm printed ring +0.5mm washer → nominal1.5mm insertion. Measure maximum safe motor thread depth.
+Motor screw washers,16,ID2.2 × OD5 ×0.5mm,Do not omit without recalculating insertion depth.
+Prop screws — conditional,8,"M2×7; low head Ø≤3.8mm, height≤1.5mm",Only after actual prop hub and motor top-thread depth check. Nominal1.5mm thread with 5.5mm hub. Supplied compatible screws preferred. Socket-head2mm versions require updating the head envelope.
+Camera foot screws,2,M2×8 socket-head; head Ø3.8×2mm,"Mount x±12,y110mm in new plastic only; nut below carrier outside original frame."
+Battery retention,2 cut pieces,9.5–10mm wide ×250mm long self-gripping hook-and-loop,Approximately200mm path plus≥30mm overlap. Wrap outside deck per model; old10mm tray slots are not used for this outer route. Physical pull test required.
+"Nylon ties, short",22 fitted; buy25+,"2.5×100mm, band thickness≤0.8mm","8 arm bundles,2 camera retainer,4 power-board retention,4 harness strain relief,2 antenna support,2 capacitor/branch retention. Locations beyond the modeled12 ties require choosing on actual components clear of hot parts."
+"Nylon ties, receiver",2 fitted; buy5+,"2.5×150mm, band thickness≤0.8mm",Use underside channels at y±16mm; bottom band above original deck. Do not pull through solid frame.
+Battery anti-slip foam,2,5×60×3mm closed-cell foam strips,Under battery; compression and pack fit require physical check.
+GPS foam,1,12×17×0.5mm adhesive pad,Full underside on GPS shelf; antenna exposed. Verify adhesion and vibration retention.
+Receiver / buck foam,1 small sheet,"1mm insulating adhesive foam, cut around component keepouts","Keep barometer vent, buck hot surfaces and pads uncovered."
+Motor phase extensions,4m total,"20AWG stranded silicone, black; approximately Ø1.8mm allocation",12 leads; cut each on actual frame with service allowance. Confirm supplied motor lead gauge and solder-joint strain relief.
+Main battery leads,0.5m red +0.5m black,16AWG stranded silicone; approximately Ø3mm,Reuse supplied ESC pigtail if suitable. Keep power branches insulated.
+Power branch leads,0.5m red +0.5m black,22AWG stranded silicone,"Dedicated flight buck and camera buck inputs, never raw4S to a5V pad."
+Camera5V leads,0.5m red +0.5m black,26AWG stranded flexible wire,SS14 inline on positive camera5V feed; common ground.
+Signal / FC5V leads,3m total assorted colors,28AWG stranded wire compatible with GH crimp contacts,Model is a routing guide; measure harnesses and continuity-test every pin.
+FC GH pigtails — preferred,"1×5-pin,3×4-pin,1×3-pin","JST GH1.25mm precrimped tails, verified mating type","J3, J4, J8, J9, J6. J8 uses3 contacts; J9 uses2. Commercial module ends are verified separately."
+GH alternative — do not buy both methods,"1×GHR-05V-S,3×GHR-04V-S,1×GHR-03V-S +25contacts",SSHL-002T-P0.2 contacts; 26–30AWG per JST data,Use genuine matching crimp tooling or precrimp leads. Optional bench J5: GHR-02V-S +2contacts.
+Receiver mating socket,1,0.1in /2.54mm 3-position servo socket,"Connect actual iBUS servo output, not iBUS SENS."
+Aircraft XT60 connector,1,Genuine AMASS XT60 with exposed male contacts to mate protected battery socket,Confirm battery/ESC supplied connectors first; do not buy duplicate pigtails unnecessarily.
+Camera isolation diode,1 fitted; buy2+,"SS14-13-F or equivalent1A/40V Schottky, SMA","Anode from camera BEC5V, cathode stripe to XIAO5V. Verify forward drop and peak load; no raw battery feed to this diode/camera."
+ESC capacitor,1,Use correctly rated supplied ESC capacitor,Included with selected ESC listing. Value/rating/size must be read on supplied part; do not infer from allocation model. Replace only if rating inadequate.
+Insulation / strain relief,1 small kit,"Heat-shrink2,3,6mm; silicone sleeving; small adhesive tie anchors; solder/flux",Insulate diode and branches; retain receiver antennas with nonconductive supports. Keep free from prop disks and camera view.
+USB / SWD service access,As needed,Micro-USB data cable for FC; USB-C data cable for XIAO;1.27mm10pin SWD adapter/leads,Existing Tiny2040 is a reported-owned candidate debug probe only after compatible firmware/interface validation.
+Transmitter AA cells,"4, if not supplied/owned",Match FS-i6 manufacturer battery requirements,Not part of airborne model; verify rechargeable cell policy/voltage in transmitter manual.

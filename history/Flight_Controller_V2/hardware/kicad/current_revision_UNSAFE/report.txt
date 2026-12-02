@@ -1,0 +1,108 @@
+Info: Processing symbol 'C1:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'R7:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'C2:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C18:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C3:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'R1:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'C4:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C19:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C5:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'J6:Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical'.
+Info: Processing symbol 'C6:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'D1:LED_SMD:LED_0603_1608Metric'.
+Info: Processing symbol 'C7:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'R5:'.
+Info: Processing symbol 'C8:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'J1:Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD'.
+Info: Processing symbol 'J7:Connector_USB:USB_Micro-B_Amphenol_10103594-0001LF_Horizontal'.
+Info: Processing symbol 'C9:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'J3:Connector_JST:JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical'.
+Info: Processing symbol 'R6:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'C10:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'R4:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'J4:Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical'.
+Info: Processing symbol 'C11:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C12:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C13:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'R3:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R2:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'C14:'.
+Info: Processing symbol 'U1:Package_QFP:LQFP-64_10x10mm_P0.5mm'.
+Info: Processing symbol 'C15:'.
+Info: Processing symbol 'SW1:Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2'.
+Info: Processing symbol 'C16:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'J5:Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical'.
+Info: Processing symbol 'C17:'.
+Info: Processing symbol 'U3:Package_SON:Texas_X2SON-4_1x1mm_P0.65mm'.
+Info: Processing symbol 'U2:Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y'.
+Info: Processing symbol 'U4:Package_TO_SOT_SMD:SOT-23-6'.
+Info: Processing symbol 'Y2:Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm'.
+Reconnect C5 pin 2 from +3.3V to +3V3.
+Reconnect C6 pin 2 from +3.3V to +3V3.
+Add net /NRST.
+Reconnect C8 pin 1 from /NSRT to /NRST.
+Change C9 value from 8.2 to 8 pF.
+Reconnect C9 pin 2 from Net-(U1-PH0) to Net-(U1-PH1).
+Change C10 value from 8.2 to 8 pF.
+Reconnect C10 pin 1 from Net-(U1-PH1) to Net-(U1-PH0).
+Add net Net-(U3-OUT).
+Reconnect C13 pin 1 from +3.3V to Net-(U3-OUT).
+Add C16 (footprint 'Capacitor_SMD:C_0603_1608Metric').
+Add C18 (footprint 'Capacitor_SMD:C_0603_1608Metric').
+Reconnect J1 pin 10 from /NSRT to /NRST.
+Reconnect C7 pin 2 from +3.3V to +3V3.
+Add net /USB_VBUS.
+Reconnect J7 pin 1 from +5V to /USB_VBUS.
+Change R4 value from 1 to 1k.
+Add C19 (footprint 'Capacitor_SMD:C_0603_1608Metric').
+Add R6 (footprint 'Resistor_SMD:R_0603_1608Metric').
+Add R7 (footprint 'Resistor_SMD:R_0603_1608Metric').
+Reconnect SW1 pin 2 from /NSRT to /NRST.
+Reconnect SW1 pin 2 from /NSRT to /NRST.
+Add net Net-(U1-PA9).
+Reconnect U1 pin 42 from unconnected-(U1-PA9-Pad42) to Net-(U1-PA9).
+Reconnect U1 pin 64 from +3.3V to +3V3.
+Change C1 value from 0.1uF to 100 nF.
+Reconnect U1 pin 7 from /NSRT to /NRST.
+Reconnect U1 pin 32 from +3.3V to +3V3.
+Reconnect U1 pin 17 from unconnected-(U1-PA3-Pad17) to /GPS_TX.
+Reconnect U1 pin 16 from unconnected-(U1-PA2-Pad16) to /GPS_RX.
+Add net Net-(U1-PA11).
+Reconnect U1 pin 44 from Net-(J7-D-) to Net-(U1-PA11).
+Reconnect U1 pin 19 from +3.3V to +3V3.
+Add net Net-(U1-PA12).
+Reconnect U1 pin 45 from Net-(J7-D+) to Net-(U1-PA12).
+Reconnect U1 pin 48 from +3.3V to +3V3.
+Change C2 value from 2.2 to 2.2 µF.
+Reconnect U2 pin 8 from unconnected-(U2-FSYNC-Pad8) to GND.
+Reconnect U1 pin 13 from +3.3V to +3V3.
+Change U3 value from TPS7A20xxxDQN to TPS7A2033PDQNR.
+Reconnect U3 pin 1 from +3V3 to Net-(U3-OUT).
+Change C3 value from 2.2 to 2.2 µF.
+Add U4 (footprint 'Package_TO_SOT_SMD:SOT-23-6').
+Reconnect C4 pin 2 from +3.3V to +3V3.
+Add Y2 (footprint 'Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm').
+Reconnect via from +3.3V to +3V3.
+Reconnect via from +3.3V to +3V3.
+Reconnect via from +3.3V to +3V3.
+Reconnect via from +3.3V to +3V3.
+Reconnect via from /NSRT to /NRST.
+Reconnect via from /NSRT to /NRST.
+Reconnect via from /NSRT to /NRST.
+Warning: No net found for component J3 pad MP (no pin MP in symbol).
+Warning: No net found for component J5 pad MP (no pin MP in symbol).
+Warning: No net found for component J6 pad MP (no pin MP in symbol).
+Warning: No net found for component J3 pad MP (no pin MP in symbol).
+Warning: No net found for component J6 pad MP (no pin MP in symbol).
+Warning: No net found for component J7 pad 6 (no pin 6 in symbol).
+Warning: No net found for component J7 pad 6 (no pin 6 in symbol).
+Warning: No net found for component J5 pad MP (no pin MP in symbol).
+Warning: No net found for component J4 pad MP (no pin MP in symbol).
+Warning: No net found for component J4 pad MP (no pin MP in symbol).
+Error: Cannot add R5 (no footprint assigned).
+Error: Cannot add C17 (no footprint assigned).
+Error: Cannot add C15 (no footprint assigned).
+Error: Cannot add C14 (no footprint assigned).
+
+
+Info: Total warnings: 10, errors: 4.

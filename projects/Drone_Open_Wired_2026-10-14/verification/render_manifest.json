@@ -1,0 +1,9 @@
+{
+  "views": 7,
+  "component_groups": 106,
+  "display_meshes": 255,
+  "guard_removed": true,
+  "wire_routes": 44,
+  "standard_colors": "sRGB palette, explicit Principled\u2192Material Output links",
+  "scale": "mm to m unit conversion only"
+}

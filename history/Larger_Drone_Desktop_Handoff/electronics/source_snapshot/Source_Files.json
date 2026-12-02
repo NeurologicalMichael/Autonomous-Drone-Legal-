@@ -1,0 +1,44 @@
+[
+  {
+    "path": "README.md",
+    "blob_sha": "c7283cec7f0db420c970ce79abf08685a9af2b21",
+    "url": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/blob/main/README.md",
+    "downloaded_bytes": 25
+  },
+  {
+    "path": "Finished Autonomous Drone PCB.kicad_pcb",
+    "blob_sha": "7df7b5bde60d67c5c76a9cb5f2e7c3065b219cb9",
+    "url": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/blob/main/Finished%20Autonomous%20Drone%20PCB.kicad_pcb",
+    "downloaded_bytes": 330329
+  },
+  {
+    "path": "Finished Autonomous Drone PCB.kicad_sch",
+    "blob_sha": "ad3a1fc7a7ba4b19937eb5a870852d3da48ec4ad",
+    "url": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/blob/main/Finished%20Autonomous%20Drone%20PCB.kicad_sch",
+    "downloaded_bytes": 267466
+  },
+  {
+    "path": "Finished Autonomous Drone PCB-all.pos",
+    "blob_sha": "93489fbcee1a8f8694df3e37bf94b60ae95b6bdd",
+    "url": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/blob/main/Finished%20Autonomous%20Drone%20PCB-all.pos",
+    "downloaded_bytes": 3659
+  },
+  {
+    "path": "Drone_Flight_Controller_Manufacturing_Handoff.pdf",
+    "blob_sha": "9069f4257e23fcc4d8980c0d88f42851b13d1912",
+    "url": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/blob/main/Drone_Flight_Controller_Manufacturing_Handoff.pdf",
+    "downloaded_bytes": 26662
+  },
+  {
+    "path": "DRC.rpt",
+    "blob_sha": "73b6e38afc365679bdef61cc1774a174230b6bc6",
+    "url": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/blob/main/DRC.rpt",
+    "downloaded_bytes": 4794
+  },
+  {
+    "path": "ERC.rpt",
+    "blob_sha": "2355c7c4fda2185a6ef50d01e739b4c93a8b4b46",
+    "url": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/blob/main/ERC.rpt",
+    "downloaded_bytes": 1421
+  }
+]

@@ -1,0 +1,23 @@
+model:
+  weights: yolo11n.pt
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+  classes: [person, car, truck, bicycle, motorcycle]
+  input_size: 640
+tracking:
+  tracker: botsort.yaml
+  trajectory_length: 40
+  target_lost_frames: 20
+video:
+  webcam_index: 0
+  output_fps: null
+visualization:
+  box_color_bgr: [0, 0, 255]
+  line_thickness: 2
+  show_trajectory: false
+recording:
+  enabled: false
+  output_path: output/annotated.mp4
+telemetry:
+  enabled: true
+  emit_json: false

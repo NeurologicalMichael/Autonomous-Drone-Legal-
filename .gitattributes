@@ -1,0 +1,13 @@
+# Preserve the recovered snapshots byte for byte, including mixed line endings.
+projects/** -text
+history/** -text
+learning/** -text
+recovery/** -text
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+*.step binary
+*.stl binary
+*.blend binary

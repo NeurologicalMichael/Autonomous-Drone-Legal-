@@ -1,0 +1,1522 @@
+[
+  {
+    "name": "Flight_Controller__0",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__0.stl",
+    "srgb": [
+      0.055,
+      0.055,
+      0.06
+    ]
+  },
+  {
+    "name": "Flight_Controller__1",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__1.stl",
+    "srgb": [
+      0.64,
+      0.48,
+      0.29
+    ]
+  },
+  {
+    "name": "Flight_Controller__2",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__2.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__3",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__3.stl",
+    "srgb": [
+      0.055,
+      0.055,
+      0.06
+    ]
+  },
+  {
+    "name": "Flight_Controller__4",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__4.stl",
+    "srgb": [
+      0.055,
+      0.055,
+      0.06
+    ]
+  },
+  {
+    "name": "Flight_Controller__5",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__5.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__6",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__6.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__7",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__7.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__8",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__8.stl",
+    "srgb": [
+      0.64,
+      0.48,
+      0.29
+    ]
+  },
+  {
+    "name": "Flight_Controller__9",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__9.stl",
+    "srgb": [
+      0.055,
+      0.055,
+      0.06
+    ]
+  },
+  {
+    "name": "Flight_Controller__10",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__10.stl",
+    "srgb": [
+      0.64,
+      0.48,
+      0.29
+    ]
+  },
+  {
+    "name": "Flight_Controller__11",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__11.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__12",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__12.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__13",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__13.stl",
+    "srgb": [
+      0.055,
+      0.055,
+      0.06
+    ]
+  },
+  {
+    "name": "Flight_Controller__14",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__14.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__15",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__15.stl",
+    "srgb": [
+      0.87,
+      0.86,
+      0.81
+    ]
+  },
+  {
+    "name": "Flight_Controller__16",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__16.stl",
+    "srgb": [
+      0.64,
+      0.48,
+      0.29
+    ]
+  },
+  {
+    "name": "Flight_Controller__17",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__17.stl",
+    "srgb": [
+      0.87,
+      0.86,
+      0.81
+    ]
+  },
+  {
+    "name": "Flight_Controller__18",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__18.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__19",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__19.stl",
+    "srgb": [
+      0.64,
+      0.48,
+      0.29
+    ]
+  },
+  {
+    "name": "Flight_Controller__20",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__20.stl",
+    "srgb": [
+      0.64,
+      0.48,
+      0.29
+    ]
+  },
+  {
+    "name": "Flight_Controller__21",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__21.stl",
+    "srgb": [
+      0.055,
+      0.055,
+      0.06
+    ]
+  },
+  {
+    "name": "Flight_Controller__22",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__22.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__23",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__23.stl",
+    "srgb": [
+      0.055,
+      0.055,
+      0.06
+    ]
+  },
+  {
+    "name": "Flight_Controller__24",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__24.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__25",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__25.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__26",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__26.stl",
+    "srgb": [
+      0.055,
+      0.055,
+      0.06
+    ]
+  },
+  {
+    "name": "Flight_Controller__27",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__27.stl",
+    "srgb": [
+      0.87,
+      0.86,
+      0.81
+    ]
+  },
+  {
+    "name": "Flight_Controller__28",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__28.stl",
+    "srgb": [
+      0.87,
+      0.86,
+      0.81
+    ]
+  },
+  {
+    "name": "Flight_Controller__29",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__29.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__30",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__30.stl",
+    "srgb": [
+      0.87,
+      0.86,
+      0.81
+    ]
+  },
+  {
+    "name": "Flight_Controller__31",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__31.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__32",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__32.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__33",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__33.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__34",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__34.stl",
+    "srgb": [
+      0.87,
+      0.86,
+      0.81
+    ]
+  },
+  {
+    "name": "Flight_Controller__35",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__35.stl",
+    "srgb": [
+      0.87,
+      0.86,
+      0.81
+    ]
+  },
+  {
+    "name": "Flight_Controller__36",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__36.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__37",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__37.stl",
+    "srgb": [
+      0.64,
+      0.48,
+      0.29
+    ]
+  },
+  {
+    "name": "Flight_Controller__38",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__38.stl",
+    "srgb": [
+      0.64,
+      0.48,
+      0.29
+    ]
+  },
+  {
+    "name": "Flight_Controller__39",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__39.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__40",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__40.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__41",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__41.stl",
+    "srgb": [
+      0.64,
+      0.48,
+      0.29
+    ]
+  },
+  {
+    "name": "Flight_Controller__42",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__42.stl",
+    "srgb": [
+      0.055,
+      0.055,
+      0.06
+    ]
+  },
+  {
+    "name": "Flight_Controller__43",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__43.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__44",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__44.stl",
+    "srgb": [
+      0.87,
+      0.86,
+      0.81
+    ]
+  },
+  {
+    "name": "Flight_Controller__45",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__45.stl",
+    "srgb": [
+      0.64,
+      0.48,
+      0.29
+    ]
+  },
+  {
+    "name": "Flight_Controller__46",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__46.stl",
+    "srgb": [
+      0.38,
+      0.39,
+      0.4
+    ]
+  },
+  {
+    "name": "Flight_Controller__47",
+    "parent": "Flight_Controller",
+    "mesh": "models/display_meshes/Flight_Controller__47.stl",
+    "srgb": [
+      0.08,
+      0.34,
+      0.17
+    ]
+  },
+  {
+    "name": "Flight_5V_Buck__0",
+    "parent": "Flight_5V_Buck",
+    "mesh": "models/display_meshes/Flight_5V_Buck__0.stl",
+    "srgb": [
+      0.1,
+      0.1,
+      0.105
+    ]
+  },
+  {
+    "name": "Camera_Compute__0",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__0.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__1",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__1.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__2",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__2.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__3",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__3.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__4",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__4.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__5",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__5.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__6",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__6.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__7",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__7.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__8",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__8.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__9",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__9.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__10",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__10.stl",
+    "srgb": [
+      0.08,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "name": "Camera_Compute__11",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__11.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__12",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__12.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__13",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__13.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__14",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__14.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__15",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__15.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__16",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__16.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__17",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__17.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__18",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__18.stl",
+    "srgb": [
+      0.08,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "name": "Camera_Compute__19",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__19.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__20",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__20.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__21",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__21.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__22",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__22.stl",
+    "srgb": [
+      0.08,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "name": "Camera_Compute__23",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__23.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__24",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__24.stl",
+    "srgb": [
+      0.08,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "name": "Camera_Compute__25",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__25.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__26",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__26.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__27",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__27.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__28",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__28.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__29",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__29.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__30",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__30.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__31",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__31.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__32",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__32.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__33",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__33.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__34",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__34.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__35",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__35.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__36",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__36.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__37",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__37.stl",
+    "srgb": [
+      0.08,
+      0.34,
+      0.17
+    ]
+  },
+  {
+    "name": "Camera_Compute__38",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__38.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__39",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__39.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__40",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__40.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__41",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__41.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__42",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__42.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__43",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__43.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__44",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__44.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__45",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__45.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__46",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__46.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__47",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__47.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__48",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__48.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__49",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__49.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__50",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__50.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__51",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__51.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__52",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__52.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__53",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__53.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__54",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__54.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__55",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__55.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__56",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__56.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__57",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__57.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__58",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__58.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__59",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__59.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__60",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__60.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__61",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__61.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__62",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__62.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__63",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__63.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__64",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__64.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__65",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__65.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__66",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__66.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__67",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__67.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__68",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__68.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__69",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__69.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__70",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__70.stl",
+    "srgb": [
+      0.08,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "name": "Camera_Compute__71",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__71.stl",
+    "srgb": [
+      0.08,
+      0.34,
+      0.17
+    ]
+  },
+  {
+    "name": "Camera_Compute__72",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__72.stl",
+    "srgb": [
+      0.08,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "name": "Camera_Compute__73",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__73.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__74",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__74.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__75",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__75.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__76",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__76.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__77",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__77.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__78",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__78.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__79",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__79.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__80",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__80.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__81",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__81.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__82",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__82.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__83",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__83.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__84",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__84.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__85",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__85.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__86",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__86.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__87",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__87.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__88",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__88.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__89",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__89.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__90",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__90.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__91",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__91.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__92",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__92.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__93",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__93.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__94",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__94.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__95",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__95.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__96",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__96.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__97",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__97.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__98",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__98.stl",
+    "srgb": [
+      0.68,
+      0.7,
+      0.72
+    ]
+  },
+  {
+    "name": "Camera_Compute__99",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__99.stl",
+    "srgb": [
+      0.08,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "name": "Camera_Compute__100",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__100.stl",
+    "srgb": [
+      0.08,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "name": "Camera_Compute__101",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__101.stl",
+    "srgb": [
+      0.035,
+      0.055,
+      0.075
+    ]
+  },
+  {
+    "name": "Camera_Compute__102",
+    "parent": "Camera_Compute",
+    "mesh": "models/display_meshes/Camera_Compute__102.stl",
+    "srgb": [
+      0.08,
+      0.09,
+      0.1
+    ]
+  }
+]

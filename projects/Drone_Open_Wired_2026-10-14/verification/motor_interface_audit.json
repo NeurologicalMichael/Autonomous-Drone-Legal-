@@ -1,0 +1,305 @@
+{
+  "cylinders": [
+    {
+      "motor": "front_right",
+      "center_offset_mm": [
+        4.500000067051445,
+        -8.981260180007666e-12
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        168.32417390218,
+        169.64502703283,
+        -5.0000001,
+        170.52417410217998,
+        171.84502723282998,
+        1e-07
+      ]
+    },
+    {
+      "motor": "front_right",
+      "center_offset_mm": [
+        -8.554934538551606e-12,
+        4.500000067051019
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        163.82417383512,
+        174.14502709989,
+        -5.0000001,
+        166.02417403511998,
+        176.34502729988998,
+        1e-07
+      ]
+    },
+    {
+      "motor": "front_right",
+      "center_offset_mm": [
+        -8.554934538551606e-12,
+        -4.500000067058977
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        163.82417383512,
+        165.14502696578,
+        -5.0000001,
+        166.02417403511998,
+        167.34502716577998,
+        1e-07
+      ]
+    },
+    {
+      "motor": "front_right",
+      "center_offset_mm": [
+        -4.500000067058551,
+        -8.981260180007666e-12
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        159.32417376807,
+        169.64502703283,
+        -5.0000001,
+        161.52417396807,
+        171.84502723282998,
+        1e-07
+      ]
+    },
+    {
+      "motor": "front_left",
+      "center_offset_mm": [
+        4.500000067128553,
+        -8.981260180007666e-12
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        -161.52417396799999,
+        169.64502703283,
+        -5.0000001,
+        -159.324173768,
+        171.84502723282998,
+        1e-07
+      ]
+    },
+    {
+      "motor": "front_left",
+      "center_offset_mm": [
+        -4.500000066971438,
+        -8.981260180007666e-12
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        -170.52417410209998,
+        169.64502703283,
+        -5.0000001,
+        -168.3241739021,
+        171.84502723282998,
+        1e-07
+      ]
+    },
+    {
+      "motor": "front_left",
+      "center_offset_mm": [
+        2.8563817977556027e-11,
+        4.500000067051019
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        -166.02417403509997,
+        174.14502709989,
+        -5.0000001,
+        -163.8241738351,
+        176.34502729988998,
+        1e-07
+      ]
+    },
+    {
+      "motor": "front_left",
+      "center_offset_mm": [
+        2.8563817977556027e-11,
+        -4.500000067058977
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        -166.02417403509997,
+        165.14502696578,
+        -5.0000001,
+        -163.8241738351,
+        167.34502716577998,
+        1e-07
+      ]
+    },
+    {
+      "motor": "rear_left",
+      "center_offset_mm": [
+        4.500000067128553,
+        3.8966163629083894e-11
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        -161.52417396799999,
+        -171.8450272328,
+        -5.0000001,
+        -159.324173768,
+        -169.64502703280002,
+        1e-07
+      ]
+    },
+    {
+      "motor": "rear_left",
+      "center_offset_mm": [
+        2.8563817977556027e-11,
+        -4.500000066961036
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        -166.02417403509997,
+        -176.3450272998,
+        -5.0000001,
+        -163.8241738351,
+        -174.14502709980002,
+        1e-07
+      ]
+    },
+    {
+      "motor": "rear_left",
+      "center_offset_mm": [
+        2.8563817977556027e-11,
+        4.500000067138984
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        -166.02417403509997,
+        -167.34502716569997,
+        -5.0000001,
+        -163.8241738351,
+        -165.1450269657,
+        1e-07
+      ]
+    },
+    {
+      "motor": "rear_left",
+      "center_offset_mm": [
+        -4.500000066971438,
+        3.8966163629083894e-11
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        -170.52417410209998,
+        -171.8450272328,
+        -5.0000001,
+        -168.3241739021,
+        -169.64502703280002,
+        1e-07
+      ]
+    },
+    {
+      "motor": "rear_right",
+      "center_offset_mm": [
+        4.500000067051445,
+        3.8966163629083894e-11
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        168.32417390218,
+        -171.8450272328,
+        -5.0000001,
+        170.52417410217998,
+        -169.64502703280002,
+        1e-07
+      ]
+    },
+    {
+      "motor": "rear_right",
+      "center_offset_mm": [
+        -8.554934538551606e-12,
+        -4.500000066961036
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        163.82417383512,
+        -176.3450272998,
+        -5.0000001,
+        166.02417403511998,
+        -174.14502709980002,
+        1e-07
+      ]
+    },
+    {
+      "motor": "rear_right",
+      "center_offset_mm": [
+        -8.554934538551606e-12,
+        4.500000067138984
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        163.82417383512,
+        -167.34502716569997,
+        -5.0000001,
+        166.02417403511998,
+        -165.1450269657,
+        1e-07
+      ]
+    },
+    {
+      "motor": "rear_right",
+      "center_offset_mm": [
+        -4.500000067058551,
+        3.8966163629083894e-11
+      ],
+      "diameter_mm": 2.2,
+      "face_bbox_mm": [
+        159.32417376807,
+        -171.8450272328,
+        -5.0000001,
+        161.52417396807,
+        -169.64502703280002,
+        1e-07
+      ]
+    }
+  ],
+  "rear_pilot_checks": [
+    {
+      "motor": "front_right",
+      "pad_top_z_mm": 0,
+      "manufacturer_rear_pilot_mm": [
+        5,
+        1.2
+      ],
+      "pilot_interference_without_riser_mm3": 23.561944901923443,
+      "pilot_interference_with_3mm_riser_mm3": 0.0
+    },
+    {
+      "motor": "front_left",
+      "pad_top_z_mm": 0,
+      "manufacturer_rear_pilot_mm": [
+        5,
+        1.2
+      ],
+      "pilot_interference_without_riser_mm3": 23.561944901923447,
+      "pilot_interference_with_3mm_riser_mm3": 0.0
+    },
+    {
+      "motor": "rear_left",
+      "pad_top_z_mm": 0,
+      "manufacturer_rear_pilot_mm": [
+        5,
+        1.2
+      ],
+      "pilot_interference_without_riser_mm3": 23.561944901923443,
+      "pilot_interference_with_3mm_riser_mm3": 0.0
+    },
+    {
+      "motor": "rear_right",
+      "pad_top_z_mm": 0,
+      "manufacturer_rear_pilot_mm": [
+        5,
+        1.2
+      ],
+      "pilot_interference_without_riser_mm3": 23.561944901923447,
+      "pilot_interference_with_3mm_riser_mm3": 0.0
+    }
+  ],
+  "source_motor_dimension_drawing": "models/Happymodel_EX1404.jpg",
+  "mount_pattern": "Manufacturer drawing 4 x M2 on diameter 9 +/- 0.05 mm; frame opposing pitch 9 mm",
+  "assumptions": "Thread insertion and delivered motor revision require receiving check"
+}

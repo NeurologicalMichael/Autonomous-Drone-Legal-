@@ -1,0 +1,17 @@
+# Provenance and review scope
+
+Hardware source: extracted `Larger_Drone_Desktop_Handoff_2026-10-08/Larger_Drone_Desktop_Handoff`, whose manifest was checked before edits. Latest fetched `origin/main` of [Autonomous-Drone-Legal-](https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-) is `e7076fa87132b95e27914777fc982f5a91720f64` (2026-09-09). Original handoff PCB and schematic hashes match that revision. The separate review clone's checkout was not merged into the user's working files; the fetched branch was read explicitly. Root user working files and handoff originals were preserved.
+
+Original electrical sources and handoff/source provenance records are retained under `source-backups/handoff_NOT_FOR_FABRICATION/`. Pre-routing snapshots remain in the local working folder but are not mixed into the release manufacturing set. Historical `current_revision_UNSAFE` files and original assessment documents remain historical evidence only. Corrected sources are exclusively under `hardware/revision_B_working/` in this package.
+
+Mechanical sources: latest printable-joint master STEP, five clean/fixed 175x STLs and locked interface JSON from the handoff. Older pre-joint-repair F3D is not used as manufacturing geometry. Original frame hashes are recorded; only a separate accessory adapter was added.
+
+Firmware source: [INAV 9.1.0](https://github.com/iNavFlight/inav/tree/9.1.0), upstream commit `e519b69b02e27c8bdc03b4a0889f1baaae211a54`. Full corresponding source, original notices and licenses are packaged. Existing-file patches plus added target/codec/watchdog files constitute this local integration; no official INAV flight certification or upstream endorsement is claimed. Firmware source aggregate hashes and compiled artifact hashes are recorded in `firmware/builds/build_provenance.json`.
+
+Tool versions: KiCad 10.0.5, OCP/OpenCascade 7.7.2, PrusaSlicer 2.8.1, ARM GNU 13.2.Rel1, Windows CMake 4.4.4/Ninja 1.13.2/Ruby 3.2, Linux GCC/G++ 11.4/CMake 3.30.5/Ruby 3.0 for host builds. Freerouting 2.5.0 routed ordinary signals after critical routes were manually protected; final KiCad zone fill/DRC and independent net/geometry checks determine the delivered board state. Router intermediate connectivity counts were not substituted for final KiCad results.
+
+Manufacturer-authored PDFs available in this session are archived under `procurement/`, alongside listing/source observations. ST and Amphenol downloads returned timeouts/403 on some file requests; their primary web references were inspected where available. Detailed USB/SWD vendor 3D models required unavailable registration/authenticated access. Conservative declared clearance STEP envelopes were generated and are identified as such, not passed off as exact purchased-part geometry.
+
+KiCad library subsets retain attribution and license/exception texts under `licenses/`. The unmodified KiCad 10.0 coupled-microstrip calculation sources, GPL text and source hashes are included under `tools/impedance_kicad/`; the nominal bare-conductor USB model is 86.367 Ω and is not vendor stack approval. The package's own source/design hashes, all-file manifest and archive integrity verification provide artifact traceability.
+
+The pasted handoff document was treated as project history/instructions contained in an attachment; the user's current explicit request, $100 correction, no-purchase direction and supplied AGENTS.md governed execution. No attached text authorized spending or overwrote confirmed ownership. There were no external messages, orders or repository pushes.

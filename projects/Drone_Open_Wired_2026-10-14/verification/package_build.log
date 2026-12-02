@@ -1,0 +1,16 @@
+{
+  "full_package": {
+    "path": "C:\\Users\\micha\\Downloads\\Drone_Open_Wired_2026-10-14.zip",
+    "bytes": 101602804,
+    "files": 475,
+    "sha256": "514ca4a4ba17e6fcee84850ce43f432f5a21c0caf044e601085d599ac8c00fcd",
+    "CRC_and_file_SHA256": "PASS"
+  },
+  "print_package": {
+    "path": "C:\\Users\\micha\\Downloads\\Drone_STLs_Open_2026-10-14.zip",
+    "bytes": 4499853,
+    "STL_count": 10,
+    "sha256": "14db3b12a48c57ae9ed59f2fcb34316406a0e8bbbc8b9157d00a1f1f42a5539f",
+    "CRC": "PASS"
+  }
+}

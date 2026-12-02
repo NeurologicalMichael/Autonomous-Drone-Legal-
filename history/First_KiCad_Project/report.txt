@@ -1,0 +1,77 @@
+Info: Processing symbol 'A1:Module:Arduino_Nano'.
+Info: Processing symbol 'D1:'.
+Info: Processing symbol 'U1:'.
+Changed A1 value from Arduino_Nano to Arduino_Nano_v3.x.
+Updated A1 symbol association from  to /2df92f4e-7344-4e9c-8f05-4d2814ba7494.
+Updated A1 fields.
+Updated A1 sheetname to '/'.
+Updated A1 sheetfile to '1st_Project.kicad_sch'.
+Updated A1 footprint filters to 'Arduino*Nano*'.
+Add net unconnected-(A1-A7-Pad26).
+Connected A1 pin 26 to unconnected-(A1-A7-Pad26).
+Add net Net-(U1-GND).
+Connected A1 pin 29 to Net-(U1-GND).
+Add net unconnected-(A1-D11-Pad14).
+Connected A1 pin 14 to unconnected-(A1-D11-Pad14).
+Add net unconnected-(A1-A3-Pad22).
+Connected A1 pin 22 to unconnected-(A1-A3-Pad22).
+Add net unconnected-(A1-A2-Pad21).
+Connected A1 pin 21 to unconnected-(A1-A2-Pad21).
+Add net unconnected-(A1-A4-Pad23).
+Connected A1 pin 23 to unconnected-(A1-A4-Pad23).
+Add net unconnected-(A1-AREF-Pad18).
+Connected A1 pin 18 to unconnected-(A1-AREF-Pad18).
+Add net Net-(A1-D6).
+Connected A1 pin 9 to Net-(A1-D6).
+Add net unconnected-(A1-D9-Pad12).
+Connected A1 pin 12 to unconnected-(A1-D9-Pad12).
+Add net unconnected-(A1-A6-Pad25).
+Connected A1 pin 25 to unconnected-(A1-A6-Pad25).
+Add net unconnected-(A1-A0-Pad19).
+Connected A1 pin 19 to unconnected-(A1-A0-Pad19).
+Add net unconnected-(A1-D12-Pad15).
+Connected A1 pin 15 to unconnected-(A1-D12-Pad15).
+Add net unconnected-(A1-A5-Pad24).
+Connected A1 pin 24 to unconnected-(A1-A5-Pad24).
+Add net unconnected-(A1-D13-Pad16).
+Connected A1 pin 16 to unconnected-(A1-D13-Pad16).
+Add net unconnected-(A1-~{RESET}-Pad3).
+Connected A1 pin 3 to unconnected-(A1-~{RESET}-Pad3).
+Add net Net-(A1-D5).
+Connected A1 pin 8 to Net-(A1-D5).
+Add net Net-(A1-+5V).
+Connected A1 pin 27 to Net-(A1-+5V).
+Add net unconnected-(A1-D3-Pad6).
+Connected A1 pin 6 to unconnected-(A1-D3-Pad6).
+Add net Net-(D1-K).
+Connected A1 pin 4 to Net-(D1-K).
+Add net unconnected-(A1-3V3-Pad17).
+Connected A1 pin 17 to unconnected-(A1-3V3-Pad17).
+Add net unconnected-(A1-~{RESET}-Pad28).
+Connected A1 pin 28 to unconnected-(A1-~{RESET}-Pad28).
+Add net unconnected-(A1-VIN-Pad30).
+Connected A1 pin 30 to unconnected-(A1-VIN-Pad30).
+Add net unconnected-(A1-D10-Pad13).
+Connected A1 pin 13 to unconnected-(A1-D10-Pad13).
+Add net unconnected-(A1-D2-Pad5).
+Connected A1 pin 5 to unconnected-(A1-D2-Pad5).
+Add net Net-(A1-D7).
+Connected A1 pin 10 to Net-(A1-D7).
+Add net unconnected-(A1-D1/TX-Pad1).
+Connected A1 pin 1 to unconnected-(A1-D1/TX-Pad1).
+Add net unconnected-(A1-A1-Pad20).
+Connected A1 pin 20 to unconnected-(A1-A1-Pad20).
+Add net unconnected-(A1-D8-Pad11).
+Connected A1 pin 11 to unconnected-(A1-D8-Pad11).
+Add net unconnected-(A1-D4-Pad7).
+Connected A1 pin 7 to unconnected-(A1-D4-Pad7).
+Add net unconnected-(A1-D0/RX-Pad2).
+Connected A1 pin 2 to unconnected-(A1-D0/RX-Pad2).
+Updated A1 unit metadata.
+Added A1 (footprint 'Module:Arduino_Nano').
+Changed REF** reference designator to A1.
+Error: Cannot add D1 (no footprint assigned).
+Error: Cannot add U1 (no footprint assigned).
+
+
+Info: Total warnings: 0, errors: 2.

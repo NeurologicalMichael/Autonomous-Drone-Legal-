@@ -1,0 +1,46 @@
+{
+  "method": "PrusaSlicer 2.8.1 fresh slicing; generic settings, no supports/skirt/brim. NOT measured printed weight.",
+  "settings": {
+    "layer_height": 0.2,
+    "first_layer_height": 0.2,
+    "perimeters": 4,
+    "top_solid_layers": 6,
+    "bottom_solid_layers": 6,
+    "fill_density": "15%",
+    "fill_pattern": "gyroid",
+    "extrusion_width": 0.45,
+    "nozzle_diameter": 0.4,
+    "filament_diameter": 1.75,
+    "filament_density": 1.26,
+    "skirts": 0,
+    "brim_width": 0
+  },
+  "parts": [
+    {
+      "part": "Center_Body_175x_Print_Fix.stl",
+      "estimated_g": 50.65,
+      "toolpath": "Center_Body_175x_Print_Fix_MASS_ONLY_NOT_PRINTER_READY.gcode"
+    },
+    {
+      "part": "Front_Left_Arm_175x_Clean.stl",
+      "estimated_g": 17.04,
+      "toolpath": "Front_Left_Arm_175x_Clean_MASS_ONLY_NOT_PRINTER_READY.gcode"
+    },
+    {
+      "part": "Front_Right_Arm_175x_Clean.stl",
+      "estimated_g": 17.03,
+      "toolpath": "Front_Right_Arm_175x_Clean_MASS_ONLY_NOT_PRINTER_READY.gcode"
+    },
+    {
+      "part": "Rear_Left_Arm_175x_Clean.stl",
+      "estimated_g": 17.03,
+      "toolpath": "Rear_Left_Arm_175x_Clean_MASS_ONLY_NOT_PRINTER_READY.gcode"
+    },
+    {
+      "part": "Rear_Right_Arm_175x_Clean.stl",
+      "estimated_g": 17.04,
+      "toolpath": "Rear_Right_Arm_175x_Clean_MASS_ONLY_NOT_PRINTER_READY.gcode"
+    }
+  ],
+  "total_estimated_g": 118.79
+}

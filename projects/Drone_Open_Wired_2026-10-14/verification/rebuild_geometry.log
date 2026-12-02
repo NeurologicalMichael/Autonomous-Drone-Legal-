@@ -1,0 +1,11 @@
+START generate_printed_parts.py
+DONE generate_printed_parts.py
+START prepare_open_revision.py
+DONE prepare_open_revision.py
+START build_wiring.py
+DONE build_wiring.py
+START verify_open_wired.py
+DONE verify_open_wired.py
+START export_colored_step.py
+DONE export_colored_step.py
+GEOMETRY CHECKS PASS

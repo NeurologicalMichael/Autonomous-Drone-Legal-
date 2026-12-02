@@ -1,0 +1,13 @@
+{
+  "core_observed_usd": 260.36,
+  "complete_planning_usd": 544.36,
+  "budget_usd": 100,
+  "over_budget_usd": 444.36,
+  "spent_usd": 0,
+  "new_accessory_solid_PETG_g": 23.190103354101467,
+  "print_unique_files": 10,
+  "printed_piece_count": 13,
+  "new_piece_count": 7,
+  "all_prices_USD": true,
+  "not_a_checkout_quote": true
+}

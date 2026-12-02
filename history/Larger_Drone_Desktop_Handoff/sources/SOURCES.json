@@ -1,0 +1,40 @@
+{
+  "prepared_on": "2026-10-08",
+  "budget_correction": "User clarified US$100, not US$10, during handoff preparation.",
+  "web_sources": [
+    {
+      "url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+      "role": "Selected server upstream; receiving agent installs a verified stable commit",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://github.com/mixelpixx/KiCAD-MCP-Server/blob/stable/README.md",
+      "role": "Current stable installation guidance; OS/client adaptation required",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.kicad.org/download/",
+      "role": "Official KiCad download; receiving agent verifies compatible release",
+      "accessed": null
+    },
+    {
+      "url": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-",
+      "role": "Project upstream; local snapshot freshness not guaranteed",
+      "accessed": "2026-10-08"
+    },
+    {
+      "url": "https://www.digikey.com/en/products/detail/stmicroelectronics/STM32F405RGT6/2754208",
+      "role": "Budget/availability example for baseline MCU; NOT a purchase recommendation",
+      "accessed": "2026-10-08",
+      "unit_price_usd_quantity_one": 12.5,
+      "observed_stock": 0
+    }
+  ],
+  "local_sources": {
+    "mechanical_current": "large_drone_joint_printability_2026-10-07/revised",
+    "native_pre_repair": "large_drone_joint_printability_2026-10-07/baseline",
+    "slice_audit": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07",
+    "pcb_snapshot": "modular_175x/project_reference"
+  },
+  "hardware_notes": "No full-system purchasing list or firmware target has been completed by this handoff."
+}

@@ -1,0 +1,60 @@
+Loaded 39 solids/groups
+OVERLAP {'a': 'Camera_Rigid_Cradle', 'b': 'Camera_Edge_Retainer', 'volume_mm3': 8.000000000000004}
+{
+  "scope": "Nominal CAD only; manufacturer legacy camera and allocated BEC/battery envelopes require receiving checks.",
+  "aabb_filtered_exact_boolean_pairs": 52,
+  "unclassified_positive_volume_interferences": [
+    {
+      "a": "Camera_Rigid_Cradle",
+      "b": "Camera_Edge_Retainer",
+      "volume_mm3": 8.000000000000004
+    }
+  ],
+  "prop_radius_mm": 53,
+  "prop_swept_z_mm": [
+    14.5,
+    22.5
+  ],
+  "prop_interferences": [],
+  "allocated_camera_USB_service_check": [
+    {
+      "component": "Electronics_Carrier",
+      "allocated_USB_plug_overlap_mm3": 0.0
+    },
+    {
+      "component": "Camera_Rigid_Cradle",
+      "allocated_USB_plug_overlap_mm3": 0.0
+    },
+    {
+      "component": "Camera_Edge_Retainer",
+      "allocated_USB_plug_overlap_mm3": 0.0
+    },
+    {
+      "component": "Vented_Removable_Canopy",
+      "allocated_USB_plug_overlap_mm3": 0.0
+    }
+  ],
+  "camera_conservative_FOV_check": [
+    {
+      "motor": "front_right",
+      "nearest_disk_horizontal_angle_deg": 54.207377190783035,
+      "outside_45_deg_half_angle": true
+    },
+    {
+      "motor": "front_left",
+      "nearest_disk_horizontal_angle_deg": 53.947586171294745,
+      "outside_45_deg_half_angle": true
+    },
+    {
+      "motor": "rear_left",
+      "nearest_disk_horizontal_angle_deg": 141.0398754239285,
+      "outside_45_deg_half_angle": true
+    },
+    {
+      "motor": "rear_right",
+      "nearest_disk_horizontal_angle_deg": 140.8661514428816,
+      "outside_45_deg_half_angle": true
+    }
+  ],
+  "no_hardware_model_fit_scaling": true
+}

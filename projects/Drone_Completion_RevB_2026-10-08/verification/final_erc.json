@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-08T11:37:49",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/9cf21e41-aeed-4dd3-afa2-93c1ee9d7adf",
+            "violations": []
+        }
+    ],
+    "source": "Finished Autonomous Drone PCB.kicad_sch"
+}

@@ -1,0 +1,652 @@
+{
+  "result": "PASS_FOR_STATED_CAD_ENVELOPES",
+  "pcb_mounting": [
+    35,
+    38,
+    2.2
+  ],
+  "nominal_pcb_mm": [
+    43,
+    47,
+    1.6
+  ],
+  "pcb_registered_origin": "Hole-centroid at CAD (0,0); PCB y reversed by STEP export. PCB underside z=12 mm; frame mounting face z=4 mm.",
+  "frame_max_z_mm": 4,
+  "fc_underside_z_mm": 12,
+  "minimum_frame_to_board_gap_mm": 8,
+  "fc_populated_bbox_mm": [
+    -21.5,
+    -24.2,
+    12.0,
+    21.5,
+    23.0,
+    18.795
+  ],
+  "upper_adapter_underside_z_mm": 28.6,
+  "fc_component_to_adapter_clearance_mm": 9.805,
+  "adapter_holes": {
+    "frame": [
+      35,
+      38,
+      2.2
+    ],
+    "esc": [
+      20,
+      20,
+      3.2
+    ]
+  },
+  "adapter_solid_mass_g_PLA1p26": 4.870214452615344,
+  "components": {
+    "populated_fc": [
+      -21.5,
+      -24.2,
+      12.0,
+      21.5,
+      23.0,
+      18.795
+    ],
+    "esc_adapter": [
+      -22.5,
+      -22.0,
+      28.6,
+      22.5,
+      22.0,
+      30.6
+    ],
+    "esc_envelope": [
+      -13.5,
+      -14.5,
+      33.6,
+      13.5,
+      14.5,
+      41.2
+    ],
+    "battery_envelope": [
+      -16.0,
+      34.5,
+      7.0,
+      16.0,
+      95.5,
+      38.0
+    ],
+    "receiver_envelope": [
+      -55.5,
+      -25.0,
+      7.0,
+      -27.5,
+      25.0,
+      24.0
+    ],
+    "gps_envelope": [
+      -6.0,
+      -77.5,
+      12.0,
+      6.0,
+      -60.5,
+      17.0
+    ]
+  },
+  "allocated_cable_corridors": {
+    "J3": [
+      -5.0,
+      20.0,
+      19.0,
+      5.0,
+      32.0,
+      27.0
+    ],
+    "J4": [
+      -26.0,
+      -6.0,
+      19.0,
+      -14.0,
+      2.0,
+      27.0
+    ],
+    "J6": [
+      -24.0,
+      7.0,
+      19.0,
+      -10.0,
+      15.0,
+      27.0
+    ],
+    "J8": [
+      14.0,
+      -12.0,
+      19.0,
+      30.0,
+      -3.0,
+      27.0
+    ],
+    "J9": [
+      -15.0,
+      -33.0,
+      19.0,
+      -5.0,
+      -13.0,
+      27.0
+    ],
+    "J1_SWD": [
+      12.0,
+      0.0,
+      19.0,
+      24.0,
+      8.0,
+      27.0
+    ]
+  },
+  "collision_tests": [
+    {
+      "pair": [
+        "frame",
+        "populated_fc"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "frame",
+        "esc_adapter"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "frame",
+        "esc_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "frame",
+        "battery_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "frame",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "frame",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "populated_fc",
+        "esc_adapter"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "populated_fc",
+        "esc_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "populated_fc",
+        "battery_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "populated_fc",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "populated_fc",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "esc_adapter",
+        "esc_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "esc_adapter",
+        "battery_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "esc_adapter",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "esc_adapter",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "esc_envelope",
+        "battery_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "esc_envelope",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "esc_envelope",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "battery_envelope",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "battery_envelope",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "receiver_envelope",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "USB side-entry cable envelope",
+        "frame"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "USB side-entry cable envelope",
+        "esc_adapter"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "USB side-entry cable envelope",
+        "battery"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "USB side-entry cable envelope",
+        "esc"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J3 allocated cable corridor",
+        "frame"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J3 allocated cable corridor",
+        "populated_fc"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J3 allocated cable corridor",
+        "esc_adapter"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J3 allocated cable corridor",
+        "esc_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J3 allocated cable corridor",
+        "battery_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J3 allocated cable corridor",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J3 allocated cable corridor",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J4 allocated cable corridor",
+        "frame"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J4 allocated cable corridor",
+        "populated_fc"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J4 allocated cable corridor",
+        "esc_adapter"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J4 allocated cable corridor",
+        "esc_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J4 allocated cable corridor",
+        "battery_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J4 allocated cable corridor",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J4 allocated cable corridor",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J6 allocated cable corridor",
+        "frame"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J6 allocated cable corridor",
+        "populated_fc"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J6 allocated cable corridor",
+        "esc_adapter"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J6 allocated cable corridor",
+        "esc_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J6 allocated cable corridor",
+        "battery_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J6 allocated cable corridor",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J6 allocated cable corridor",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J8 allocated cable corridor",
+        "frame"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J8 allocated cable corridor",
+        "populated_fc"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J8 allocated cable corridor",
+        "esc_adapter"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J8 allocated cable corridor",
+        "esc_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J8 allocated cable corridor",
+        "battery_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J8 allocated cable corridor",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J8 allocated cable corridor",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J9 allocated cable corridor",
+        "frame"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J9 allocated cable corridor",
+        "populated_fc"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J9 allocated cable corridor",
+        "esc_adapter"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J9 allocated cable corridor",
+        "esc_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J9 allocated cable corridor",
+        "battery_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J9 allocated cable corridor",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J9 allocated cable corridor",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J1_SWD allocated cable corridor",
+        "frame"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J1_SWD allocated cable corridor",
+        "populated_fc"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J1_SWD allocated cable corridor",
+        "esc_adapter"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J1_SWD allocated cable corridor",
+        "esc_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J1_SWD allocated cable corridor",
+        "battery_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J1_SWD allocated cable corridor",
+        "receiver_envelope"
+      ],
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "J1_SWD allocated cable corridor",
+        "gps_envelope"
+      ],
+      "overlap_mm3": 0.0
+    }
+  ],
+  "fasteners": [
+    {
+      "xy": [
+        -17.5,
+        -19
+      ],
+      "screw_to_populated_fc_overlap_mm3": 0.0,
+      "spacers_to_populated_fc_overlap_mm3": 0.0
+    },
+    {
+      "xy": [
+        -17.5,
+        19
+      ],
+      "screw_to_populated_fc_overlap_mm3": 0.0,
+      "spacers_to_populated_fc_overlap_mm3": 0.0
+    },
+    {
+      "xy": [
+        17.5,
+        -19
+      ],
+      "screw_to_populated_fc_overlap_mm3": 0.0,
+      "spacers_to_populated_fc_overlap_mm3": 0.0
+    },
+    {
+      "xy": [
+        17.5,
+        19
+      ],
+      "screw_to_populated_fc_overlap_mm3": 0.0,
+      "spacers_to_populated_fc_overlap_mm3": 0.0
+    }
+  ],
+  "limitations": [
+    "USB and SWD are explicitly conservative clearance envelopes. Other IC/connector models are pinned KiCad library representations.",
+    "Allocated cable corridors are constraints for choosing/placing actual mating plugs and bends, not vendor cable geometry.",
+    "ESC/battery/RX/GPS are bounded envelopes, not purchased measured parts. Actual revision, wires, connectors, threads, printed shrinkage and landing support require physical dry-fit.",
+    "Motor mount opposing distances independently measured as 9 mm; exact received motor pattern and safe screw penetration must be verified before purchase/assembly.",
+    "No stiffness/vibration/crash/thermal validation. Keep all five frame parts and their interfaces unchanged."
+  ]
+}

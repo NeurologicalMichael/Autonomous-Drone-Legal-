@@ -1,0 +1,575 @@
+{
+  "bundle": "Larger_Drone_Desktop_Handoff",
+  "prepared_on": "2026-10-08",
+  "project": "larger 1.75x five-part drone plus existing custom FC PCB",
+  "budget_usd": 100,
+  "source_preservation": "Included source copies are byte-for-byte originals. New notes/seeds are unvalidated engineering context. No existing project edited.",
+  "manifest_note": "This manifest intentionally excludes itself and is for transfer integrity, not adversarial authenticity.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2239,
+      "sha256": "01682ef99951eae2f188301c55d407b6b69bdf2252d8e38f36bfa97d0d515748",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "START_HERE_PROMPT.md",
+      "bytes": 9331,
+      "sha256": "e7d9a2fa97f537efaded298878bb67bfa44498940b710c63a596531f4873ffde",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "context/KICAD_MCP_SETUP.md",
+      "bytes": 1637,
+      "sha256": "d8b4c973c94b73c2cde0701e49a4bb1ca26825573419a3a158badbe093d6f324",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "context/PCB_AUDIT_STARTING_POINTS.md",
+      "bytes": 4571,
+      "sha256": "9663b0c40aeb66a4413c92bb41a59e3b670c29d24140a77bf5edd88daba527cf",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "context/PROJECT_CONTEXT.md",
+      "bytes": 4781,
+      "sha256": "8e82f5256494d2a407995a223d620ecece0ab577f1f4cc661c7bdd683743ee17",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "context/REQUIREMENTS_AND_OPEN_ITEMS.md",
+      "bytes": 3923,
+      "sha256": "3af83fcbab68390f835b6f15e019509db07b1b6bf2b15f7076ca27159bf69f85",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "electronics/Part_Inventory_Seed.csv",
+      "bytes": 4608,
+      "sha256": "4cf1e46df64d8408c53f9208b2c9ba854ecaaf62b605ecf68855165ab19bb121",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "electronics/source_snapshot/DRC.rpt",
+      "bytes": 4794,
+      "sha256": "5ca5edeed904ec02f55d928f5bc288558a56c6722edb1740872a52f2c7614fb0",
+      "source_workspace_path": "modular_175x/project_reference/DRC.rpt",
+      "source_sha256": "5ca5edeed904ec02f55d928f5bc288558a56c6722edb1740872a52f2c7614fb0"
+    },
+    {
+      "path": "electronics/source_snapshot/Drone_Flight_Controller_Manufacturing_Handoff.pdf",
+      "bytes": 26662,
+      "sha256": "dc035b83ef6c89b7b1da06532f92d8f48f2a183f89da4ae8676c0425a132b160",
+      "source_workspace_path": "modular_175x/project_reference/Drone_Flight_Controller_Manufacturing_Handoff.pdf",
+      "source_sha256": "dc035b83ef6c89b7b1da06532f92d8f48f2a183f89da4ae8676c0425a132b160"
+    },
+    {
+      "path": "electronics/source_snapshot/ERC.rpt",
+      "bytes": 1421,
+      "sha256": "c626611f343644b91bf21b351c4e0d9fd1a1f5099a324db323e3f0256770f9e3",
+      "source_workspace_path": "modular_175x/project_reference/ERC.rpt",
+      "source_sha256": "c626611f343644b91bf21b351c4e0d9fd1a1f5099a324db323e3f0256770f9e3"
+    },
+    {
+      "path": "electronics/source_snapshot/Finished Autonomous Drone PCB-all.pos",
+      "bytes": 3659,
+      "sha256": "972a22900f3e062940f3ed87ec50d3fabf42eafc6f55d5dd40879046e88e011c",
+      "source_workspace_path": "modular_175x/project_reference/Finished Autonomous Drone PCB-all.pos",
+      "source_sha256": "972a22900f3e062940f3ed87ec50d3fabf42eafc6f55d5dd40879046e88e011c"
+    },
+    {
+      "path": "electronics/source_snapshot/Finished Autonomous Drone PCB.kicad_pcb",
+      "bytes": 330329,
+      "sha256": "482bd95a890f2155b3441850ac9696ec788e2c46ea1b538a9099882a6ba29a4a",
+      "source_workspace_path": "modular_175x/project_reference/Finished Autonomous Drone PCB.kicad_pcb",
+      "source_sha256": "482bd95a890f2155b3441850ac9696ec788e2c46ea1b538a9099882a6ba29a4a"
+    },
+    {
+      "path": "electronics/source_snapshot/Finished Autonomous Drone PCB.kicad_sch",
+      "bytes": 267466,
+      "sha256": "43e54589c869fc56ae50fed5fc2da0f08f21c32ac04c69faf98cf47936100acc",
+      "source_workspace_path": "modular_175x/project_reference/Finished Autonomous Drone PCB.kicad_sch",
+      "source_sha256": "43e54589c869fc56ae50fed5fc2da0f08f21c32ac04c69faf98cf47936100acc"
+    },
+    {
+      "path": "electronics/source_snapshot/Finished_Autonomous_Drone_PCB_Fab.zip",
+      "bytes": 44196,
+      "sha256": "18de3cdf1b73a413bedd90de7216e8ae7f0e71e7a58b40885f7a9a3303ccac5c",
+      "source_workspace_path": "modular_175x/project_reference/Finished_Autonomous_Drone_PCB_Fab.zip",
+      "source_sha256": "18de3cdf1b73a413bedd90de7216e8ae7f0e71e7a58b40885f7a9a3303ccac5c"
+    },
+    {
+      "path": "electronics/source_snapshot/Manufacturing_Handoff.txt",
+      "bytes": 4680,
+      "sha256": "90962563b72bf34abac69889dcb2a7ef1bc92899d171ec66332975dfe6a856ea",
+      "source_workspace_path": "modular_175x/project_reference/Manufacturing_Handoff.txt",
+      "source_sha256": "90962563b72bf34abac69889dcb2a7ef1bc92899d171ec66332975dfe6a856ea"
+    },
+    {
+      "path": "electronics/source_snapshot/PCB_Mechanical_Inspection.json",
+      "bytes": 67773,
+      "sha256": "39d64d16ce9cc518403e84db398834f44fef3cade0ccf3d14dc0a11b76d07f4d",
+      "source_workspace_path": "modular_175x/project_reference/PCB_Mechanical_Inspection.json",
+      "source_sha256": "39d64d16ce9cc518403e84db398834f44fef3cade0ccf3d14dc0a11b76d07f4d"
+    },
+    {
+      "path": "electronics/source_snapshot/PCB_STEP_Export_Log.txt",
+      "bytes": 21,
+      "sha256": "75f033f74f9cf6e9d07952b6bb63b7a3781edc4a31b07815929dbded0f1e40f0",
+      "source_workspace_path": "modular_175x/project_reference/PCB_STEP_Export_Log.txt",
+      "source_sha256": "75f033f74f9cf6e9d07952b6bb63b7a3781edc4a31b07815929dbded0f1e40f0"
+    },
+    {
+      "path": "electronics/source_snapshot/README.md",
+      "bytes": 25,
+      "sha256": "25fd029544a8dcdcfc07a88dcbf065b2546f324dc1a9e33a19bd0cec9b4baa04",
+      "source_workspace_path": "modular_175x/project_reference/README.md",
+      "source_sha256": "25fd029544a8dcdcfc07a88dcbf065b2546f324dc1a9e33a19bd0cec9b4baa04"
+    },
+    {
+      "path": "electronics/source_snapshot/README_SOURCE_STATUS.md",
+      "bytes": 434,
+      "sha256": "5b6b9c26e7ee50924b9eba4f8119cc970a0b50e6f39ad2cae7c3c000edfe9895",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "electronics/source_snapshot/Repository_Tree.json",
+      "bytes": 2339,
+      "sha256": "bd9874c98a55a3a3af3f75ce379baf0b57c20307a1ddd4ea9e948351d0ce8600",
+      "source_workspace_path": "modular_175x/project_reference/Repository_Tree.json",
+      "source_sha256": "bd9874c98a55a3a3af3f75ce379baf0b57c20307a1ddd4ea9e948351d0ce8600"
+    },
+    {
+      "path": "electronics/source_snapshot/Source_Files.json",
+      "bytes": 1811,
+      "sha256": "6030cd6dd019392a7cb3ee6b91613ff3c5eb69c79e5b5d794fcc086f143c677c",
+      "source_workspace_path": "modular_175x/project_reference/Source_Files.json",
+      "source_sha256": "6030cd6dd019392a7cb3ee6b91613ff3c5eb69c79e5b5d794fcc086f143c677c"
+    },
+    {
+      "path": "electronics/source_snapshot/fab_Finished Autonomous Drone PCB-Edge_Cuts.gbr",
+      "bytes": 654,
+      "sha256": "0125507754cdc1282ed21311377aded65e4884354ad641564b4765e35a98aadd",
+      "source_workspace_path": "modular_175x/project_reference/fab_Finished Autonomous Drone PCB-Edge_Cuts.gbr",
+      "source_sha256": "0125507754cdc1282ed21311377aded65e4884354ad641564b4765e35a98aadd"
+    },
+    {
+      "path": "electronics/source_snapshot/fab_Finished Autonomous Drone PCB-NPTH.drl",
+      "bytes": 401,
+      "sha256": "9402cae869aacaff53683540d31b9237fade6b72e950c1bdfa7e10a149699fe7",
+      "source_workspace_path": "modular_175x/project_reference/fab_Finished Autonomous Drone PCB-NPTH.drl",
+      "source_sha256": "9402cae869aacaff53683540d31b9237fade6b72e950c1bdfa7e10a149699fe7"
+    },
+    {
+      "path": "electronics/source_snapshot/fab_Finished Autonomous Drone PCB-PTH.drl",
+      "bytes": 1792,
+      "sha256": "7efd0d19638aed1910b0abb95cc45894b06c8862a44a5b482544baf9fa1224f5",
+      "source_workspace_path": "modular_175x/project_reference/fab_Finished Autonomous Drone PCB-PTH.drl",
+      "source_sha256": "7efd0d19638aed1910b0abb95cc45894b06c8862a44a5b482544baf9fa1224f5"
+    },
+    {
+      "path": "electronics/source_snapshot/handoff-1.png",
+      "bytes": 213278,
+      "sha256": "65af0bffe9767318402652f8e3eca21ad030eaf3602b20d6258170f9fc1a38af",
+      "source_workspace_path": "modular_175x/project_reference/handoff-1.png",
+      "source_sha256": "65af0bffe9767318402652f8e3eca21ad030eaf3602b20d6258170f9fc1a38af"
+    },
+    {
+      "path": "electronics/source_snapshot/handoff-2.png",
+      "bytes": 123289,
+      "sha256": "73db032db4a030dcf3e539b07ef8bae2fc9a43f170f8ea8394950929e30caadf",
+      "source_workspace_path": "modular_175x/project_reference/handoff-2.png",
+      "source_sha256": "73db032db4a030dcf3e539b07ef8bae2fc9a43f170f8ea8394950929e30caadf"
+    },
+    {
+      "path": "electronics/source_snapshot/inspect_kicad.py",
+      "bytes": 2596,
+      "sha256": "4d0ccfb205545d79c0a9068dc013a6921debdea9d4d8a1c1d7e2bbd9f0b81e19",
+      "source_workspace_path": "modular_175x/project_reference/inspect_kicad.py",
+      "source_sha256": "4d0ccfb205545d79c0a9068dc013a6921debdea9d4d8a1c1d7e2bbd9f0b81e19"
+    },
+    {
+      "path": "mechanical/Center_Body_175x_Print_Fix.step",
+      "bytes": 2745968,
+      "sha256": "b8231a4485e9f32e91e55b0bda9bc78299c9a935518de526411915b638f1e989",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/Center_Body_175x_Print_Fix.step",
+      "source_sha256": "b8231a4485e9f32e91e55b0bda9bc78299c9a935518de526411915b638f1e989"
+    },
+    {
+      "path": "mechanical/Center_Body_175x_Print_Fix.stl",
+      "bytes": 7361384,
+      "sha256": "a4485d3944db89d185bf95973bbaf276e85a814c5bbc01c40054709aced39361",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/Center_Body_175x_Print_Fix.stl",
+      "source_sha256": "a4485d3944db89d185bf95973bbaf276e85a814c5bbc01c40054709aced39361"
+    },
+    {
+      "path": "mechanical/Drone_Modular_175x_Printable_Joints_MASTER.step",
+      "bytes": 4065028,
+      "sha256": "f5ef8269dbacbb92db4d10d1c20f1bdedec48e68cd7129693cb7b9f042f0f45c",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/Drone_Modular_175x_Printable_Joints_MASTER.step",
+      "source_sha256": "f5ef8269dbacbb92db4d10d1c20f1bdedec48e68cd7129693cb7b9f042f0f45c"
+    },
+    {
+      "path": "mechanical/Front_Left_Arm_175x_Clean.stl",
+      "bytes": 1415584,
+      "sha256": "a5578b82c36ee75aa07eac090d22134013ca58d9790d20835d22408970f4394d",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/Front_Left_Arm_175x_Clean.stl",
+      "source_sha256": "a5578b82c36ee75aa07eac090d22134013ca58d9790d20835d22408970f4394d"
+    },
+    {
+      "path": "mechanical/Front_Right_Arm_175x_Clean.stl",
+      "bytes": 1415184,
+      "sha256": "8867de099b023fdf46aed6e0d603e75a67861c18b98336d234453d2ab888a1b5",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/Front_Right_Arm_175x_Clean.stl",
+      "source_sha256": "8867de099b023fdf46aed6e0d603e75a67861c18b98336d234453d2ab888a1b5"
+    },
+    {
+      "path": "mechanical/Locked_Interfaces.json",
+      "bytes": 4523,
+      "sha256": "f7bd5a076650f7ccc3c01ede675cd5f11d6a82ed8044d1ba3983403ffb487c91",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "mechanical/README_Print_Fix.md",
+      "bytes": 9202,
+      "sha256": "eda93ac8602787af71d2d8051c41dda5c6b4d05f72443c08021d2c95eb13e144",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/README_Print_Fix.md",
+      "source_sha256": "eda93ac8602787af71d2d8051c41dda5c6b4d05f72443c08021d2c95eb13e144"
+    },
+    {
+      "path": "mechanical/Rear_Left_Arm_175x_Clean.stl",
+      "bytes": 1416184,
+      "sha256": "50ee1c3b4cc0ba73afe0928b499db7bafc1ba14a4ee8acb12c1c1a85f11a7701",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/Rear_Left_Arm_175x_Clean.stl",
+      "source_sha256": "50ee1c3b4cc0ba73afe0928b499db7bafc1ba14a4ee8acb12c1c1a85f11a7701"
+    },
+    {
+      "path": "mechanical/Rear_Right_Arm_175x_Clean.stl",
+      "bytes": 1416184,
+      "sha256": "efd38f53ca884746fba7980d70b4b716248bdf55f1c9ff9c03ba841af577ef97",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/Rear_Right_Arm_175x_Clean.stl",
+      "source_sha256": "efd38f53ca884746fba7980d70b4b716248bdf55f1c9ff9c03ba841af577ef97"
+    },
+    {
+      "path": "mechanical/native_backup/CAD_Verification.json",
+      "bytes": 19517,
+      "sha256": "5e0dbd78ff79771b2c5cb5c95ee27247e0bb7771b9e2d1195b9fe4371995b63f",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/CAD_Verification.json",
+      "source_sha256": "5e0dbd78ff79771b2c5cb5c95ee27247e0bb7771b9e2d1195b9fe4371995b63f"
+    },
+    {
+      "path": "mechanical/native_backup/Center_Body_175x_Clean.stl",
+      "bytes": 6721284,
+      "sha256": "f092ec656ecee569731ec03319b734287a3b2b29ebd0623c2e8758281a94f122",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/Center_Body_175x_Clean.stl",
+      "source_sha256": "f092ec656ecee569731ec03319b734287a3b2b29ebd0623c2e8758281a94f122"
+    },
+    {
+      "path": "mechanical/native_backup/Drone_Modular_175x_Clean_Joints_MASTER.f3d",
+      "bytes": 2832742,
+      "sha256": "f98b238fd9f6b839bcb7bbf11f60614431a8cf147374bf3acc87f29a480021fc",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/Drone_Modular_175x_Clean_Joints_MASTER.f3d",
+      "source_sha256": "f98b238fd9f6b839bcb7bbf11f60614431a8cf147374bf3acc87f29a480021fc"
+    },
+    {
+      "path": "mechanical/native_backup/Drone_Modular_175x_Clean_Joints_MASTER.step",
+      "bytes": 1362572,
+      "sha256": "73245d384f5be26334fbc52919ec121282a0576247d8a2fa8924ed83544568e3",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/Drone_Modular_175x_Clean_Joints_MASTER.step",
+      "source_sha256": "73245d384f5be26334fbc52919ec121282a0576247d8a2fa8924ed83544568e3"
+    },
+    {
+      "path": "mechanical/native_backup/Front_Left_Arm_175x_Clean.stl",
+      "bytes": 1415584,
+      "sha256": "a5578b82c36ee75aa07eac090d22134013ca58d9790d20835d22408970f4394d",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/Front_Left_Arm_175x_Clean.stl",
+      "source_sha256": "a5578b82c36ee75aa07eac090d22134013ca58d9790d20835d22408970f4394d"
+    },
+    {
+      "path": "mechanical/native_backup/Front_Right_Arm_175x_Clean.stl",
+      "bytes": 1415184,
+      "sha256": "8867de099b023fdf46aed6e0d603e75a67861c18b98336d234453d2ab888a1b5",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/Front_Right_Arm_175x_Clean.stl",
+      "source_sha256": "8867de099b023fdf46aed6e0d603e75a67861c18b98336d234453d2ab888a1b5"
+    },
+    {
+      "path": "mechanical/native_backup/Fusion_Save_Record.json",
+      "bytes": 553,
+      "sha256": "720377d375d28a63b2e9c0dd243c63938c647a87dbd4087cf78957a0214f0cc3",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/Fusion_Save_Record.json",
+      "source_sha256": "720377d375d28a63b2e9c0dd243c63938c647a87dbd4087cf78957a0214f0cc3"
+    },
+    {
+      "path": "mechanical/native_backup/Print_Orientation.json",
+      "bytes": 2646,
+      "sha256": "cf9631406edbcb747d4e2baaa27461bf555631a8e618a95279dd005032cceeb0",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/Print_Orientation.json",
+      "source_sha256": "cf9631406edbcb747d4e2baaa27461bf555631a8e618a95279dd005032cceeb0"
+    },
+    {
+      "path": "mechanical/native_backup/README_Backup_Status.md",
+      "bytes": 311,
+      "sha256": "86a2905f59da1ad844b43863872c9c9ede6cc8ac8da625b9c8704791d7a598ef",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "mechanical/native_backup/README_Print_Assembly.md",
+      "bytes": 5235,
+      "sha256": "478cc3f148b9923e5419c37c6a8a7fa1091f6d57fa979e4171c60b47dff1020c",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/README_Print_Assembly.md",
+      "source_sha256": "478cc3f148b9923e5419c37c6a8a7fa1091f6d57fa979e4171c60b47dff1020c"
+    },
+    {
+      "path": "mechanical/native_backup/Rear_Left_Arm_175x_Clean.stl",
+      "bytes": 1416184,
+      "sha256": "50ee1c3b4cc0ba73afe0928b499db7bafc1ba14a4ee8acb12c1c1a85f11a7701",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/Rear_Left_Arm_175x_Clean.stl",
+      "source_sha256": "50ee1c3b4cc0ba73afe0928b499db7bafc1ba14a4ee8acb12c1c1a85f11a7701"
+    },
+    {
+      "path": "mechanical/native_backup/Rear_Right_Arm_175x_Clean.stl",
+      "bytes": 1416184,
+      "sha256": "efd38f53ca884746fba7980d70b4b716248bdf55f1c9ff9c03ba841af577ef97",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/baseline/Rear_Right_Arm_175x_Clean.stl",
+      "source_sha256": "efd38f53ca884746fba7980d70b4b716248bdf55f1c9ff9c03ba841af577ef97"
+    },
+    {
+      "path": "procurement/Required_Hardware_Inventory.csv",
+      "bytes": 3135,
+      "sha256": "60c8389b3165cfade596cba19a6d6538e64322a3fe4d078e52f804c2e3d51434",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "procurement/parts_seed.yaml",
+      "bytes": 13008,
+      "sha256": "12feb58eac65d72269cd97f3d80228828204e01cb833d50a85164394568eca65",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "reference_photos/IMG_2849.jpeg",
+      "bytes": 2279072,
+      "sha256": "813ceb3892bab0f87df68359cb904fc59b09b91633ce35f5a7a9a35072f404e7",
+      "source_workspace_path": "/Users/iphonecool/Downloads/IMG_2849.jpeg",
+      "source_sha256": "813ceb3892bab0f87df68359cb904fc59b09b91633ce35f5a7a9a35072f404e7"
+    },
+    {
+      "path": "reference_photos/IMG_2850 (1).jpeg",
+      "bytes": 2354691,
+      "sha256": "31839e28255620a970b1c78ceb41523584254a07b785ca59052315bdecf7a974",
+      "source_workspace_path": "/Users/iphonecool/Downloads/IMG_2850 (1).jpeg",
+      "source_sha256": "31839e28255620a970b1c78ceb41523584254a07b785ca59052315bdecf7a974"
+    },
+    {
+      "path": "reference_photos/IMG_2851.jpeg",
+      "bytes": 2408890,
+      "sha256": "e3d4769307e0ee89864d36f2a6306962a9cccebc900ea48c35c9838814be24da",
+      "source_workspace_path": "/Users/iphonecool/Downloads/IMG_2851.jpeg",
+      "source_sha256": "e3d4769307e0ee89864d36f2a6306962a9cccebc900ea48c35c9838814be24da"
+    },
+    {
+      "path": "reference_photos/IMG_2852.jpeg",
+      "bytes": 2163607,
+      "sha256": "2a436fba191598fda506e7c8689c771266393ea6cc97b243f6477be9a967b3af",
+      "source_workspace_path": "/Users/iphonecool/Downloads/IMG_2852.jpeg",
+      "source_sha256": "2a436fba191598fda506e7c8689c771266393ea6cc97b243f6477be9a967b3af"
+    },
+    {
+      "path": "reference_photos/README.md",
+      "bytes": 305,
+      "sha256": "ba2151b68ab3620be674fbd59e3c32c908f6829fcd0f5769df204f8f7b6ce6d6",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "reports/history/Clean_Joints_CAD_Verification.json",
+      "bytes": 19517,
+      "sha256": "5e0dbd78ff79771b2c5cb5c95ee27247e0bb7771b9e2d1195b9fe4371995b63f",
+      "source_workspace_path": "modular_175x_clean/CAD_Verification.json",
+      "source_sha256": "5e0dbd78ff79771b2c5cb5c95ee27247e0bb7771b9e2d1195b9fe4371995b63f"
+    },
+    {
+      "path": "reports/history/Enlargement_CAD_Verification.json",
+      "bytes": 19960,
+      "sha256": "311f140c5e5ed976fc2d1a51039fc9f8871dcc74c4c740640356a7dd76efe0af",
+      "source_workspace_path": "modular_175x/CAD_Verification.json",
+      "source_sha256": "311f140c5e5ed976fc2d1a51039fc9f8871dcc74c4c740640356a7dd76efe0af"
+    },
+    {
+      "path": "reports/history/Original_Backup_Manifest.json",
+      "bytes": 4004,
+      "sha256": "36f02d944e73f225a3ca30949a9c99c3d43ba43ec7a3286d6f23edab6becee38",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/Backup_Manifest.json",
+      "source_sha256": "36f02d944e73f225a3ca30949a9c99c3d43ba43ec7a3286d6f23edab6becee38"
+    },
+    {
+      "path": "reports/mechanical/CAD_Verification.json",
+      "bytes": 9421,
+      "sha256": "22fcee5f9b0830cac967e5991a03aae2dfd138b480d462a3e1f5b2473e05e3c6",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/CAD_Verification.json",
+      "source_sha256": "22fcee5f9b0830cac967e5991a03aae2dfd138b480d462a3e1f5b2473e05e3c6"
+    },
+    {
+      "path": "reports/mechanical/Mesh_Verification.json",
+      "bytes": 3508,
+      "sha256": "244fb413d3654a97d8c8daeb8030bd6b8c5e0a1ec9fc938fb6dbda4644358ec1",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/Mesh_Verification.json",
+      "source_sha256": "244fb413d3654a97d8c8daeb8030bd6b8c5e0a1ec9fc938fb6dbda4644358ec1"
+    },
+    {
+      "path": "reports/mechanical/Remaining_Ledge_Check.json",
+      "bytes": 138,
+      "sha256": "3db8439833e623abca4ebb5ba858ae780f410523a4d7901c6105b6759872f0a1",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/Remaining_Ledge_Check.json",
+      "source_sha256": "3db8439833e623abca4ebb5ba858ae780f410523a4d7901c6105b6759872f0a1"
+    },
+    {
+      "path": "reports/mechanical/STEP_Export_Verification.json",
+      "bytes": 2396,
+      "sha256": "8107ac2bd873610c4667884be20aafd79401efb189b7391446d13aa53f253ab0",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/STEP_Export_Verification.json",
+      "source_sha256": "8107ac2bd873610c4667884be20aafd79401efb189b7391446d13aa53f253ab0"
+    },
+    {
+      "path": "reports/mechanical/Source_Preservation_Verification.json",
+      "bytes": 2341,
+      "sha256": "a55888a8d27e8c1193f911bce0a4f50f1d08339e19685ef94cbc5d95e8ba17e0",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/revised/Source_Preservation_Verification.json",
+      "source_sha256": "a55888a8d27e8c1193f911bce0a4f50f1d08339e19685ef94cbc5d95e8ba17e0"
+    },
+    {
+      "path": "reports/print_audit/Four_Joint_Layer_Preview.png",
+      "bytes": 85344,
+      "sha256": "9972bac4863feea76d524b48ba3b0c59945c22f0a31a483e4f56b44d8720a4f1",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/Four_Joint_Layer_Preview.png",
+      "source_sha256": "9972bac4863feea76d524b48ba3b0c59945c22f0a31a483e4f56b44d8720a4f1"
+    },
+    {
+      "path": "reports/print_audit/Hole_Toolpath_Verification.json",
+      "bytes": 4120,
+      "sha256": "f37c464c526d04db8f21680139f3cfb0d6a12a2f35d2ae9caace29f020ece9a0",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/Hole_Toolpath_Verification.json",
+      "source_sha256": "f37c464c526d04db8f21680139f3cfb0d6a12a2f35d2ae9caace29f020ece9a0"
+    },
+    {
+      "path": "reports/print_audit/Input_Settings.json",
+      "bytes": 788,
+      "sha256": "c500cf5cb9571f99f9326bdbae377cdd088c172fab9ce638a0f8e6d8f68c97f4",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/Input_Settings.json",
+      "source_sha256": "c500cf5cb9571f99f9326bdbae377cdd088c172fab9ce638a0f8e6d8f68c97f4"
+    },
+    {
+      "path": "reports/print_audit/STL_Toolpath_Verification.json",
+      "bytes": 116157,
+      "sha256": "81f7630085bf59fc20057259a2dca3be51ca4ba8dfb59923eec74f8bfee64168",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/STL_Toolpath_Verification.json",
+      "source_sha256": "81f7630085bf59fc20057259a2dca3be51ca4ba8dfb59923eec74f8bfee64168"
+    },
+    {
+      "path": "reports/print_audit/configs/filament.json",
+      "bytes": 7632,
+      "sha256": "f4e706c7f234392c045c3686dbea4961ab28dae87bad106bb87e352aa260a5d1",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/configs/filament.json",
+      "source_sha256": "f4e706c7f234392c045c3686dbea4961ab28dae87bad106bb87e352aa260a5d1"
+    },
+    {
+      "path": "reports/print_audit/configs/machine.json",
+      "bytes": 20248,
+      "sha256": "5fc0cd32fb0f4118269e503311e23d8e434d0bb49a8f832fa93e036810b75896",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/configs/machine.json",
+      "source_sha256": "5fc0cd32fb0f4118269e503311e23d8e434d0bb49a8f832fa93e036810b75896"
+    },
+    {
+      "path": "reports/print_audit/configs/process.json",
+      "bytes": 7945,
+      "sha256": "a9e9693c738c3ab7e3f7e2dc330de88209d7f67a065e3e23f53f9d32f2ecc100",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/configs/process.json",
+      "source_sha256": "a9e9693c738c3ab7e3f7e2dc330de88209d7f67a065e3e23f53f9d32f2ecc100"
+    },
+    {
+      "path": "reports/print_audit/sliced/Center_Body_0p2mm_PLA_Audit.3mf",
+      "bytes": 3444140,
+      "sha256": "d08cea310f86c8619bb318d4a5b8890a56617405296441a03a63e941fcbc713c",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/sliced/Center_Body_0p2mm_PLA_Audit.3mf",
+      "source_sha256": "d08cea310f86c8619bb318d4a5b8890a56617405296441a03a63e941fcbc713c"
+    },
+    {
+      "path": "reports/print_audit/sliced/result.json",
+      "bytes": 2711,
+      "sha256": "981a6a8640d3423bdcb2d9c47b27934b60b0744bdedeae08b145f966939a44cd",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/sliced/result.json",
+      "source_sha256": "981a6a8640d3423bdcb2d9c47b27934b60b0744bdedeae08b145f966939a44cd"
+    },
+    {
+      "path": "sources/SOURCES.json",
+      "bytes": 1665,
+      "sha256": "b757964d7d7faffc6eeb08e449e7ed73b0bfe92032343faf8b66a186fd14c774",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "tools/README.md",
+      "bytes": 422,
+      "sha256": "3fca71ceef65dad4710cd3b86dbf05a8acac20934772c6b94f6d4b5f197f11d2",
+      "origin": "generated handoff context"
+    },
+    {
+      "path": "tools/reference_cad_repair/build_isolated_fix.py",
+      "bytes": 9205,
+      "sha256": "b48aea7c823db911401eb2a440cfe97de8cba56fb10c391259611e5d8bab7b13",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/build_isolated_fix.py",
+      "source_sha256": "b48aea7c823db911401eb2a440cfe97de8cba56fb10c391259611e5d8bab7b13"
+    },
+    {
+      "path": "tools/reference_cad_repair/check_remaining_ledges.py",
+      "bytes": 1603,
+      "sha256": "096d1d4cbea74159f44f2b56a9ba7267cf35db6af2228aad5790041c38f499b6",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/check_remaining_ledges.py",
+      "source_sha256": "096d1d4cbea74159f44f2b56a9ba7267cf35db6af2228aad5790041c38f499b6"
+    },
+    {
+      "path": "tools/reference_cad_repair/prepare_print_files.py",
+      "bytes": 3604,
+      "sha256": "324aac009d74f44133f5803f56b53cdc93069dde68525b7a7a8207bf6b02e292",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/prepare_print_files.py",
+      "source_sha256": "324aac009d74f44133f5803f56b53cdc93069dde68525b7a7a8207bf6b02e292"
+    },
+    {
+      "path": "tools/reference_cad_repair/requirements-cad.txt",
+      "bytes": 20,
+      "sha256": "5fc4b11035f83e93ab2ed0d079527241991e8a98775bfbc2f500dfd92f67ba8d",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/requirements-cad.txt",
+      "source_sha256": "5fc4b11035f83e93ab2ed0d079527241991e8a98775bfbc2f500dfd92f67ba8d"
+    },
+    {
+      "path": "tools/reference_cad_repair/verify_step_export.py",
+      "bytes": 2768,
+      "sha256": "b6bb14d4e0ed0786cc159a1a6d226eccfc24b3d6472c34023e918ab17a9312bb",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/verify_step_export.py",
+      "source_sha256": "b6bb14d4e0ed0786cc159a1a6d226eccfc24b3d6472c34023e918ab17a9312bb"
+    },
+    {
+      "path": "tools/reference_print_audit/audit_helpers.py",
+      "bytes": 7140,
+      "sha256": "c96acc91a613a4f5a966bdc0f130511bcb7b64aef5a32973ee7dbc4cbde120c2",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/audit_helpers.py",
+      "source_sha256": "c96acc91a613a4f5a966bdc0f130511bcb7b64aef5a32973ee7dbc4cbde120c2"
+    },
+    {
+      "path": "tools/reference_print_audit/audit_stl_and_toolpaths.py",
+      "bytes": 15919,
+      "sha256": "09f09a77264458fbc79313e8cc741d27af0657c1d3241763490f655e60f1782c",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/audit_stl_and_toolpaths.py",
+      "source_sha256": "09f09a77264458fbc79313e8cc741d27af0657c1d3241763490f655e60f1782c"
+    },
+    {
+      "path": "tools/reference_print_audit/check_sliced_holes.py",
+      "bytes": 2783,
+      "sha256": "227f1876c2ce5a587fc03eac3d75ebab47a0cd8523d6c6abbc7d6fec4feed015",
+      "source_workspace_path": "large_drone_joint_printability_2026-10-07/slice_audit_2026-10-07/check_sliced_holes.py",
+      "source_sha256": "227f1876c2ce5a587fc03eac3d75ebab47a0cd8523d6c6abbc7d6fec4feed015"
+    },
+    {
+      "path": "verify_bundle.py",
+      "bytes": 1224,
+      "sha256": "25b5e02bad6342ebd8ab3fb2905fd3122ec479a8f802d9ab8f656b922cfa94e7",
+      "origin": "generated handoff context"
+    }
+  ]
+}

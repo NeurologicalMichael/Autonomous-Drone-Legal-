@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-08",
+  "files": [
+    {
+      "file": "kicad-packages3D_LICENSE.md",
+      "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/LICENSE.md",
+      "sha256": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f"
+    },
+    {
+      "file": "kicad-footprints_LICENSE.md",
+      "url": "https://gitlab.com/kicad/libraries/kicad-footprints/-/raw/master/LICENSE.md",
+      "sha256": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f"
+    },
+    {
+      "file": "kicad-symbols_LICENSE.md",
+      "url": "https://gitlab.com/kicad/libraries/kicad-symbols/-/raw/master/LICENSE.md",
+      "sha256": "45d2bce75e5a4208f5afb01b8fb2c406e700371c4fe2b5f5cd5c443d46db4d8f"
+    },
+    {
+      "file": "CC-BY-SA-4.0.txt",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt",
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[1/3] Building C object src/main/target/LARGERDRONEF405/CMakeFiles/LARGERDRONEF405.elf.dir/__/__/drivers/serial_usb_vcp.c.obj
+[2/3] Linking C executable bin\LARGERDRONEF405.elf
+lto-wrapper.exe: warning: using serial compilation of 16 LTRANS jobs
+lto-wrapper.exe: note: see the '-flto' option documentation for more information
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      577936 B       896 KB     62.99%
+    FLASH_CONFIG:          0 GB       128 KB      0.00%
+             RAM:       79300 B       128 KB     60.50%
+             CCM:       21144 B        64 KB     32.26%
+     BACKUP_SRAM:          0 GB         4 KB      0.00%
+       MEMORY_B1:          0 GB         0 GB
+[3/3] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\micha\Documents\Codex\drone_completion_build_20261008\firmware\build-archive-verify\src\main\target\LARGERDRONEF405 && C:\Users\micha\Downloads\Drone_Completion_RevB_2026-10-08\firmware\inav\cmake\..\tools\arm-gnu-toolchain-13.2.rel1\bin\arm-none-eabi-objcopy.exe -Oihex --set-start 0x08000000 C:/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/build-archive-verify/bin/LARGERDRONEF405.elf C:/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/build-archive-verify/inav_9.1.0_LARGERDRONEF405.hex"

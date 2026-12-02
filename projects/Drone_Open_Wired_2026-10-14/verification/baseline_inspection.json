@@ -1,0 +1,181 @@
+{
+  "baseline_files_sha256": {
+    "additional_parts_budget.csv": "8ee63cf70441e1b46e558274c39f63fae50f8aa1bfff55dc305992fbfdff1544",
+    "BOM_components.csv": "6b7154d9c4e62a0fbfd7469fbd9a1428823b1e14ea1c5f5d1d0cc7d3f11a6b2e",
+    "connector_pin_truth.md": "3d36639483d0f1ca00697181f06208f0eabb4a1a2a59202d160ededa5d28a57b",
+    "Drone_Modular_175x_Clean_Joints_MASTER.f3d": "f98b238fd9f6b839bcb7bbf11f60614431a8cf147374bf3acc87f29a480021fc",
+    "mechanical_fit.md": "26c3556d7cefc28452df566e6b63f85a41226a8318ae2084aa5524aee73d226e",
+    "wiring.md": "5dfb9f6103fd7fc5f90f64cd9a28d9298245c77b2d370ced3541f56cd2cfc900",
+    "mechanical/Center_Body_175x_Print_Fix.step": "b8231a4485e9f32e91e55b0bda9bc78299c9a935518de526411915b638f1e989",
+    "mechanical/Center_Body_175x_Print_Fix.stl": "a4485d3944db89d185bf95973bbaf276e85a814c5bbc01c40054709aced39361",
+    "mechanical/Controller_RevB.step": "327f36994a70330dbb684dd2b260536ea9c164cc957271af8db668d744793256",
+    "mechanical/Drone_Integration_Envelope_Assembly.step": "365d6ecaa28088543e04a5a07b89d608cfa31a166c35460c0f8f80faecd26abe",
+    "mechanical/Drone_Modular_175x_Printable_Joints_MASTER.step": "f5ef8269dbacbb92db4d10d1c20f1bdedec48e68cd7129693cb7b9f042f0f45c",
+    "mechanical/ESC_20mm_Adapter_35x38.step": "60e513c7c6070b1bd25080b821eb40c0e55a56f6f8c928ebbbfc86a69031d4d4",
+    "mechanical/ESC_20mm_Adapter_35x38.stl": "59fbe957c05686ed591ea876e49fc02754f027793c7cab8f293b8b482b0a8414",
+    "mechanical/Front_Left_Arm_175x_Clean.stl": "a5578b82c36ee75aa07eac090d22134013ca58d9790d20835d22408970f4394d",
+    "mechanical/Front_Right_Arm_175x_Clean.stl": "8867de099b023fdf46aed6e0d603e75a67861c18b98336d234453d2ab888a1b5",
+    "mechanical/Locked_Interfaces.json": "f7bd5a076650f7ccc3c01ede675cd5f11d6a82ed8044d1ba3983403ffb487c91",
+    "mechanical/README_Print_Fix.md": "eda93ac8602787af71d2d8051c41dda5c6b4d05f72443c08021d2c95eb13e144",
+    "mechanical/Rear_Left_Arm_175x_Clean.stl": "50ee1c3b4cc0ba73afe0928b499db7bafc1ba14a4ee8acb12c1c1a85f11a7701",
+    "mechanical/Rear_Right_Arm_175x_Clean.stl": "efd38f53ca884746fba7980d70b4b716248bdf55f1c9ff9c03ba841af577ef97",
+    "mechanical/models/Button_Switch_SMD.3dshapes/SW_Push_1P1T_NO_CK_KMR2.step": "3bc8d332afe2964b582d8caddfabf0912a948d62325ecb4300adcefa2eadc874",
+    "mechanical/models/Capacitor_SMD.3dshapes/C_0603_1608Metric.step": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+    "mechanical/models/Connector_JST.3dshapes/JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical.step": "ee7ec2a0c1138af960f93f73afae97ada5c28c61d6fbee99e7017c197f5e4996",
+    "mechanical/models/Connector_JST.3dshapes/JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical.step": "d75c61eb136e5f0b5d676a63d15c2b17abce967626c9d25b0fad46a6e6c71961",
+    "mechanical/models/Connector_JST.3dshapes/JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical.step": "ebc503b4b58cad5873c7cdeb695315baf8bea08dd22aa49873b0104671b78d59",
+    "mechanical/models/Connector_JST.3dshapes/JST_GH_BM05B-GHS-TBT_1x05-1MP_P1.25mm_Vertical.step": "382446b5a9730f09975561bd2fb24bb53d36a45db76d4ee0f25680f116584883",
+    "mechanical/models/Connector_PinHeader_1.27mm.3dshapes/Harwin_M50_3600542_CLEARANCE_ENVELOPE.step": "8faf541824bc8a557cfdb07e16924dbb84ec5f68791e9d1575774e85cb3a156b",
+    "mechanical/models/Connector_PinHeader_1.27mm.3dshapes/PinHeader_2x05_P1.27mm_Vertical_SMD.step": "d287b971aeda48cb67beb9ed000c622650132162ad000815a77524fb92021e0a",
+    "mechanical/models/Connector_USB.3dshapes/USB_CLEARANCE_ENVELOPE_NOT_VENDOR_MODEL.step": "449c2e61426d8205439491a5094c11ab17b1639681dd94c60dc55e6ae90fd1b3",
+    "mechanical/models/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step": "d2a89df82ee5f0f56ef23ee59c8161b8d4e92af2b21959d72778316dde3f9f22",
+    "mechanical/models/LED_SMD.3dshapes/LED_0603_1608Metric.step": "98343205ec260ec165026ba2d44329a23096779ac36c553ea84aa7b370242e6d",
+    "mechanical/models/Package_LGA.3dshapes/Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering.step": "52ce10ea1a6ad1544c3399c9b5fe10717df6e95598d13bdee97aa508af643ef0",
+    "mechanical/models/Package_LGA.3dshapes/Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering.step": "e40b9bfd401a1b66ee8877c23819fa47a6675384f5e9fcf6b7f43efbeb3818cc",
+    "mechanical/models/Package_LGA.3dshapes/LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y.step": "32ea0fdb39b966c900a2e690c3331e3a96381c7076fd4c4732355fea7c2d78e9",
+    "mechanical/models/Package_QFP.3dshapes/LQFP-64_10x10mm_P0.5mm.step": "b0c827bc5c05552175d28affe44a5bd2ab45c9c36efff6ff07a74cc449b13db4",
+    "mechanical/models/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+    "mechanical/models/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635",
+    "mechanical/models/Resistor_SMD.3dshapes/R_0603_1608Metric.step": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861"
+  },
+  "F3D_archive": {
+    "files": [
+      "FusionAssetName[Active]/",
+      "FusionAssetName[Active]/Breps.BlobParts/",
+      "FusionAssetName[Active]/ProteinAssets.BlobParts/",
+      "FusionAssetName[Active]/Images.BlobParts/",
+      "FusionAssetName[Active]/DesignConfigurationTable.BlobParts/",
+      "FusionAssetName[Active]/OGS.BlobFolder/",
+      "FusionAssetName[Active]/FusionDesignSegmentType1/",
+      "FusionAssetName[Active]/FusionACTSegmentType1/",
+      "FusionAssetName[Active]/FusionBrowserSegmentType1/",
+      "FusionAssetName[Active]/Previews/",
+      "FusionAssetName[Active]/OGS.BlobFolder/OGS/",
+      "FusionAssetName[Active]/OGS.BlobFolder/OGS/DefaultScene/",
+      "Manifest.dat",
+      "Properties.dat",
+      "FusionAssetName[Active]/Manifest.dat",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.7b8e3b82-2c98-439c-84f0-3085941d5f0d.smbh",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.d4bd4000-61f2-41e2-a2a3-60499bb58d61.smb",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.7d331531-ae9a-48e9-9b6f-bf04ea35db4c.smb",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.603971c1-6e98-47bf-ab46-bff857c6c579.smb",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.7499817d-0b2b-4232-a183-c8b174a392ab.smbh",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.14968316-c337-4f69-a5cd-e2f3b7e63d65.smb",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.81e26419-e35c-48aa-b5d9-ad5162c4bd8e.smbh",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.f5fbc52d-aa32-4d58-97f5-d761750535ae.smbh",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.78047883-17a4-4a56-becf-e0e4382fdb7a.smbh",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.b9770e01-1740-4b4f-8476-b26af1205aa9.smb",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.9c12d33a-0f3f-44f3-9df9-52384b7ee77c.smbh",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.b54ee02d-5107-4f02-8cf5-6880137860a9.smb",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.43ef4d5f-9aee-4cfb-be90-63cee8c2f76f.smbh",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.a85313e3-4439-4cd0-a393-8f8e7691f9d9.smb",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.1fd4500f-8a7e-4ef1-8fac-70bfbc116c71.smb",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.f2bf37cf-9c36-4f8a-980e-4d3859aa2a4c.smbh",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.8989843d-fb03-4229-8f34-512fb9c73911.smb",
+      "FusionAssetName[Active]/Breps.BlobParts/BREP.f9843cb0-9180-44f0-b4ed-9bdb307c9384.smbh",
+      "FusionAssetName[Active]/ProteinAssets.BlobParts/ProteinAsset.e97b49cc-c053-4849-9077-1c6d41c582dd.protein",
+      "FusionAssetName[Active]/DesignConfigurationTable.BlobParts/DesignConfigurationTable.68a26bac-5dc1-46ca-bfdd-16fd9a8e2b29.dsgcfg",
+      "FusionAssetName[Active]/DesignConfigurationTable.BlobParts/DesignConfigurationRule.ed0f9525-1492-4e04-a2f2-2c0a6a0404aa.dsgcfgrule",
+      "FusionAssetName[Active]/FusionDesignSegmentType1/BulkStream.dat",
+      "FusionAssetName[Active]/FusionDesignSegmentType1/MetaStream.dat",
+      "FusionAssetName[Active]/FusionACTSegmentType1/BulkStream.dat",
+      "FusionAssetName[Active]/FusionACTSegmentType1/MetaStream.dat",
+      "FusionAssetName[Active]/FusionBrowserSegmentType1/BulkStream.dat",
+      "FusionAssetName[Active]/FusionBrowserSegmentType1/MetaStream.dat",
+      "FusionAssetName[Active]/Previews/small.png",
+      "FusionAssetName[Active]/Previews/big.png",
+      "FusionAssetName[Active]/OGS.BlobFolder/OGS/DefaultScene/world",
+      "FusionAssetName[Active]/OGS.BlobFolder/OGS/DefaultScene/stream_mesh_000",
+      "FusionAssetName[Active]/OGS.BlobFolder/OGS/DefaultScene/Fusion_mesh_000"
+    ],
+    "compression_methods": [
+      0,
+      93
+    ],
+    "CRC_ok": true,
+    "validator": "7-Zip (Fusion archive uses ZIP Zstandard method 93)"
+  },
+  "frame_STEP": {
+    "file": "C:\\Users\\micha\\Documents\\Codex\\Drone_Assembly_Casing_2026-10-14\\baseline\\mechanical\\Drone_Modular_175x_Printable_Joints_MASTER.step",
+    "sha256": "f5ef8269dbacbb92db4d10d1c20f1bdedec48e68cd7129693cb7b9f042f0f45c",
+    "solids": [
+      {
+        "bbox_mm": [
+          -185.25045840259278,
+          -254.49658997669277,
+          -5.010458402592774,
+          60.06689288591978,
+          104.00045840259277,
+          4.000458402592774
+        ],
+        "volume_mm3": 64699.10225406229,
+        "valid": true
+      },
+      {
+        "bbox_mm": [
+          31.22244917559,
+          33.821595476542,
+          -5.0000001,
+          187.99171790933,
+          191.56974543415,
+          3.0000001
+        ],
+        "volume_mm3": 21008.061913354348,
+        "valid": true
+      },
+      {
+        "bbox_mm": [
+          -187.9917179093,
+          33.821595476542,
+          -5.0000001,
+          -31.22244917559,
+          191.56974543415,
+          3.0000001
+        ],
+        "volume_mm3": 21008.07070400601,
+        "valid": true
+      },
+      {
+        "bbox_mm": [
+          -187.9917179093,
+          -191.56974543409999,
+          -5.0000001,
+          -31.22244917559,
+          -33.82159547654,
+          3.0000001
+        ],
+        "volume_mm3": 21008.061905962193,
+        "valid": true
+      },
+      {
+        "bbox_mm": [
+          31.22244917559,
+          -191.56974543409999,
+          -5.0000001,
+          187.99171790933,
+          -33.82159547654,
+          3.0000001
+        ],
+        "volume_mm3": 21008.07070375576,
+        "valid": true
+      }
+    ],
+    "assembly": {
+      "bbox_mm": [
+        -187.9921762118928,
+        -254.49658997669277,
+        -5.010458402592774,
+        187.99217621192278,
+        191.5702037367428,
+        4.000458402592774
+      ],
+      "volume_mm3": 148731.37573543092,
+      "valid": true
+    }
+  },
+  "geometry_authority": "2026-10-08 printable-joint master STEP; F3D is pre-print-repair native archive retained unchanged",
+  "hardware_authority": "2026-10-08 RevB exact BOM, populated controller STEP, locked mounting interfaces and source dimensions",
+  "camera_compute": "User authorized selection of inexpensive compatible camera/compute on 2026-10-14",
+  "Fusion_blocker": "Startup account prompt resolved by user on 2026-10-14",
+  "modifications_to_originals": "NONE"
+}

@@ -1,0 +1,1710 @@
+{
+  "units": "mm",
+  "parameters": {
+    "drn_carrier_t": 2.0,
+    "drn_carrier_z": 4.0,
+    "drn_cap_skin": 1.2,
+    "drn_cap_roof_z": 48.0,
+    "drn_mount_span_x": 35.0,
+    "drn_mount_span_y": 38.0,
+    "drn_M2_clearance": 2.2,
+    "drn_motor_riser_t": 3.0,
+    "drn_motor_riser_OD": 20.0,
+    "drn_motor_pilot_clearance": 5.6,
+    "drn_motor_mount_pitch": 9.0,
+    "drn_camera_board_width": 17.8,
+    "drn_camera_edge_clearance": 0.4,
+    "drn_camera_foot_t": 2.0,
+    "drn_lid_side_clearance": 0.4,
+    "drn_vent_width": 5.0,
+    "drn_receiver_clearance_width": 28.0,
+    "drn_receiver_clearance_length": 50.0
+  },
+  "parts": [
+    {
+      "id": "Electronics_Carrier",
+      "label": "NEW_PRINT",
+      "description": "Light lattice carrier, peripheral shelves, battery rails and vented GPS saddle; original frame untouched.",
+      "operations": [
+        {
+          "kind": "box",
+          "origin": [
+            -23,
+            -25,
+            "drn_carrier_z"
+          ],
+          "size": [
+            46,
+            50,
+            "drn_carrier_t"
+          ],
+          "operation": "new",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -19,
+            -21,
+            3
+          ],
+          "size": [
+            38,
+            42,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Open central relief; frame/PCB are never targets."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            -17.5,
+            -19,
+            "drn_carrier_z"
+          ],
+          "size": [
+            8,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": "Mounting bosses preserve full 35 x 38 mm pattern."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            -17.5,
+            19,
+            "drn_carrier_z"
+          ],
+          "size": [
+            8,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": "Mounting bosses preserve full 35 x 38 mm pattern."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            17.5,
+            -19,
+            "drn_carrier_z"
+          ],
+          "size": [
+            8,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": "Mounting bosses preserve full 35 x 38 mm pattern."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            17.5,
+            19,
+            "drn_carrier_z"
+          ],
+          "size": [
+            8,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": "Mounting bosses preserve full 35 x 38 mm pattern."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -57,
+            -30,
+            "drn_carrier_z"
+          ],
+          "size": [
+            114,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -57,
+            26,
+            "drn_carrier_z"
+          ],
+          "size": [
+            114,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -20,
+            -29,
+            "drn_carrier_z"
+          ],
+          "size": [
+            4,
+            10,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -20,
+            19,
+            "drn_carrier_z"
+          ],
+          "size": [
+            4,
+            10,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            16,
+            -29,
+            "drn_carrier_z"
+          ],
+          "size": [
+            4,
+            10,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            16,
+            19,
+            "drn_carrier_z"
+          ],
+          "size": [
+            4,
+            10,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -65,
+            -27,
+            "drn_carrier_z"
+          ],
+          "size": [
+            32,
+            54,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -62,
+            -24,
+            3
+          ],
+          "size": [
+            26,
+            48,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -37,
+            -19,
+            "drn_carrier_z"
+          ],
+          "size": [
+            5.5,
+            6,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -35.3,
+            -17.75,
+            3
+          ],
+          "size": [
+            1.8,
+            3.5,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Receiver cable tie slot; no receiver PCB drilling."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -66,
+            -17.75,
+            3.9
+          ],
+          "size": [
+            34,
+            3.5,
+            1.1
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Shallow underside receiver tie channel above the original Z=4 deck; 1mm plastic roof retained."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -37,
+            13,
+            "drn_carrier_z"
+          ],
+          "size": [
+            5.5,
+            6,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -35.3,
+            14.25,
+            3
+          ],
+          "size": [
+            1.8,
+            3.5,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Receiver cable tie slot; no receiver PCB drilling."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -66,
+            14.25,
+            3.9
+          ],
+          "size": [
+            34,
+            3.5,
+            1.1
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Shallow underside receiver tie channel above the original Z=4 deck; 1mm plastic roof retained."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            25,
+            -24,
+            "drn_carrier_z"
+          ],
+          "size": [
+            27,
+            48,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            28,
+            -21,
+            3
+          ],
+          "size": [
+            21,
+            42,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            27,
+            -16,
+            "drn_carrier_z"
+          ],
+          "size": [
+            24,
+            3,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            27,
+            -4,
+            "drn_carrier_z"
+          ],
+          "size": [
+            24,
+            3,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            20,
+            -24,
+            "drn_carrier_z"
+          ],
+          "size": [
+            9,
+            3,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            20,
+            21,
+            "drn_carrier_z"
+          ],
+          "size": [
+            9,
+            3,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -19,
+            24,
+            "drn_carrier_z"
+          ],
+          "size": [
+            4,
+            96,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            15,
+            24,
+            "drn_carrier_z"
+          ],
+          "size": [
+            4,
+            96,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -19,
+            30,
+            "drn_carrier_z"
+          ],
+          "size": [
+            38,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -19,
+            46,
+            "drn_carrier_z"
+          ],
+          "size": [
+            38,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -19,
+            78,
+            "drn_carrier_z"
+          ],
+          "size": [
+            38,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -19,
+            106,
+            "drn_carrier_z"
+          ],
+          "size": [
+            38,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -19,
+            116,
+            "drn_carrier_z"
+          ],
+          "size": [
+            38,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -25,
+            44,
+            "drn_carrier_z"
+          ],
+          "size": [
+            6,
+            16,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -23.6,
+            46,
+            3
+          ],
+          "size": [
+            3.2,
+            12,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "10 mm battery strap slot"
+        },
+        {
+          "kind": "box",
+          "origin": [
+            19,
+            44,
+            "drn_carrier_z"
+          ],
+          "size": [
+            6,
+            16,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            20.4,
+            46,
+            3
+          ],
+          "size": [
+            3.2,
+            12,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "10 mm battery strap slot"
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -25,
+            76,
+            "drn_carrier_z"
+          ],
+          "size": [
+            6,
+            16,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -23.6,
+            78,
+            3
+          ],
+          "size": [
+            3.2,
+            12,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "10 mm battery strap slot"
+        },
+        {
+          "kind": "box",
+          "origin": [
+            19,
+            76,
+            "drn_carrier_z"
+          ],
+          "size": [
+            6,
+            16,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            20.4,
+            78,
+            3
+          ],
+          "size": [
+            3.2,
+            12,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "10 mm battery strap slot"
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -19,
+            99,
+            "drn_carrier_z"
+          ],
+          "size": [
+            38,
+            21,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -10,
+            102,
+            3
+          ],
+          "size": [
+            20,
+            12,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Lighten camera attachment between the two screw bosses."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            -12,
+            110,
+            3
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Accessory mounting only, beyond original frame Y=104."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            12,
+            110,
+            3
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Accessory mounting only, beyond original frame Y=104."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            15,
+            65,
+            "drn_carrier_z"
+          ],
+          "size": [
+            16,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            15,
+            90,
+            "drn_carrier_z"
+          ],
+          "size": [
+            16,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            29,
+            85,
+            "drn_carrier_z"
+          ],
+          "size": [
+            4,
+            9,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            29,
+            65,
+            "drn_carrier_z"
+          ],
+          "size": [
+            24,
+            24,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            34,
+            70,
+            3
+          ],
+          "size": [
+            14,
+            11,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Strap-retained power board; no invented PCB mounting holes."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            34,
+            67,
+            3
+          ],
+          "size": [
+            14,
+            2.8,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Camera power-module tie slot"
+        },
+        {
+          "kind": "box",
+          "origin": [
+            34,
+            83,
+            3
+          ],
+          "size": [
+            14,
+            2.8,
+            4
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Camera power-module tie slot"
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -11,
+            -84,
+            "drn_carrier_z"
+          ],
+          "size": [
+            3,
+            58,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            8,
+            -84,
+            "drn_carrier_z"
+          ],
+          "size": [
+            3,
+            58,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -11,
+            -84,
+            "drn_carrier_z"
+          ],
+          "size": [
+            22,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -11,
+            -64,
+            "drn_carrier_z"
+          ],
+          "size": [
+            22,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -11,
+            -36,
+            "drn_carrier_z"
+          ],
+          "size": [
+            22,
+            4,
+            "drn_carrier_t"
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -11,
+            -81,
+            6
+          ],
+          "size": [
+            1.2,
+            21,
+            24
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -11.3,
+            -78,
+            10
+          ],
+          "size": [
+            2,
+            7,
+            16
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Seven millimeter bridge in GPS mast web."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -11.3,
+            -69,
+            10
+          ],
+          "size": [
+            2,
+            7,
+            16
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Seven millimeter bridge in GPS mast web."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -1,
+            -81,
+            6
+          ],
+          "size": [
+            1.2,
+            21,
+            24
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -1.3,
+            -78,
+            10
+          ],
+          "size": [
+            2,
+            7,
+            16
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Seven millimeter bridge in GPS mast web."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -1.3,
+            -69,
+            10
+          ],
+          "size": [
+            2,
+            7,
+            16
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Seven millimeter bridge in GPS mast web."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            9,
+            -81,
+            6
+          ],
+          "size": [
+            1.2,
+            21,
+            24
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            8.7,
+            -78,
+            10
+          ],
+          "size": [
+            2,
+            7,
+            16
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Seven millimeter bridge in GPS mast web."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            8.7,
+            -69,
+            10
+          ],
+          "size": [
+            2,
+            7,
+            16
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Seven millimeter bridge in GPS mast web."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -11,
+            -82,
+            30
+          ],
+          "size": [
+            22,
+            24,
+            1.5
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -9,
+            -79,
+            29.5
+          ],
+          "size": [
+            2.8,
+            16,
+            3
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "GPS edge strap slot; antenna center stays uncovered."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            6.2,
+            -79,
+            29.5
+          ],
+          "size": [
+            2.8,
+            16,
+            3
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "GPS edge strap slot; antenna center stays uncovered."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            -17.5,
+            -19,
+            3
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Existing 35 x 38 mm interface, no invented pattern."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            -17.5,
+            19,
+            3
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Existing 35 x 38 mm interface, no invented pattern."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            17.5,
+            -19,
+            3
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Existing 35 x 38 mm interface, no invented pattern."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            17.5,
+            19,
+            3
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Existing 35 x 38 mm interface, no invented pattern."
+        }
+      ],
+      "assembly": {
+        "bbox_mm": [
+          -65.00175515073563,
+          -84.00175515073563,
+          3.9982448492643714,
+          57.001755150735626,
+          120.00175515073563,
+          31.50175515073563
+        ],
+        "volume_mm3": 12375.988163173142,
+        "valid": true
+      },
+      "print_bbox_mm": [
+        122.0,
+        204.0,
+        27.5
+      ],
+      "print_flip_X_180": false,
+      "STL_units": "mm",
+      "watertight": true,
+      "connected_solids": 1,
+      "solid_mass_g_PETG_1p27": 15.717504967229893
+    },
+    {
+      "id": "Camera_Rigid_Cradle",
+      "label": "NEW_PRINT",
+      "description": "Open cradle for actual 17.8 mm board edge; no camera PCB drilling. Edge ties retain it; variant inspection required.",
+      "operations": [
+        {
+          "kind": "box",
+          "origin": [
+            -19,
+            99,
+            6
+          ],
+          "size": [
+            38,
+            18,
+            "drn_camera_foot_t"
+          ],
+          "operation": "new",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -7,
+            106,
+            5.5
+          ],
+          "size": [
+            14,
+            10,
+            3
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Light camera foot between the fastening locations."
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            -12,
+            110,
+            5
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            12,
+            110,
+            5
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -13,
+            100,
+            7.5
+          ],
+          "size": [
+            26,
+            2,
+            29
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -8.5,
+            99.5,
+            16
+          ],
+          "size": [
+            17,
+            3,
+            16
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Open rear ventilation, not a solid heat trap."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -7,
+            99.5,
+            31
+          ],
+          "size": [
+            18,
+            4,
+            8
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "USB-C service envelope; actual plug must meet the allocated dimensions."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -13,
+            101.5,
+            11.32
+          ],
+          "size": [
+            3.7,
+            2.5,
+            22.5
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -13,
+            101,
+            11.32
+          ],
+          "size": [
+            3.7,
+            3,
+            2
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            9.3,
+            101.5,
+            11.32
+          ],
+          "size": [
+            3.7,
+            2.5,
+            22.5
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            9.3,
+            101,
+            11.32
+          ],
+          "size": [
+            3.7,
+            3,
+            2
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -12.7,
+            99.5,
+            26
+          ],
+          "size": [
+            1.7,
+            7,
+            2.8
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Edge-retainer cable tie; outside the actual board outline."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            11.0,
+            99.5,
+            26
+          ],
+          "size": [
+            1.7,
+            7,
+            2.8
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Edge-retainer cable tie; outside the actual board outline."
+        }
+      ],
+      "assembly": {
+        "bbox_mm": [
+          -19.00049242448816,
+          98.99950757551184,
+          5.999507575511837,
+          19.00049242448816,
+          117.00049242448816,
+          36.500492424488165
+        ],
+        "volume_mm3": 2141.111691556625,
+        "valid": true
+      },
+      "print_bbox_mm": [
+        38.0,
+        18.0,
+        30.5
+      ],
+      "print_flip_X_180": false,
+      "STL_units": "mm",
+      "watertight": true,
+      "connected_solids": 1,
+      "solid_mass_g_PETG_1p27": 2.7192118482769136
+    },
+    {
+      "id": "Camera_Edge_Retainer",
+      "label": "NEW_PRINT",
+      "description": "Rigid edge retainer attached to cradle by two 2.5 mm cable ties through dedicated outside-board slots.",
+      "operations": [
+        {
+          "kind": "box",
+          "origin": [
+            -13,
+            97,
+            36.8
+          ],
+          "size": [
+            26,
+            8.5,
+            2
+          ],
+          "operation": "new",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -7,
+            99,
+            32
+          ],
+          "size": [
+            18,
+            8,
+            7
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Open USB-C service access, no clamp pressure on connector."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -13,
+            104.3,
+            13.32
+          ],
+          "size": [
+            4.8,
+            1.2,
+            24.1
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            8.2,
+            104.3,
+            13.32
+          ],
+          "size": [
+            4.8,
+            1.2,
+            24.1
+          ],
+          "operation": "join",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -7,
+            99,
+            32
+          ],
+          "size": [
+            18,
+            8,
+            7
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Keep widened plug exit open after adding the edge strips."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            -12.7,
+            99.5,
+            26
+          ],
+          "size": [
+            1.7,
+            7,
+            2.8
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Retainer-to-cradle tie alignment."
+        },
+        {
+          "kind": "box",
+          "origin": [
+            11.0,
+            99.5,
+            26
+          ],
+          "size": [
+            1.7,
+            7,
+            2.8
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": "Retainer-to-cradle tie alignment."
+        }
+      ],
+      "assembly": {
+        "bbox_mm": [
+          -13.000000100000015,
+          96.99999989999999,
+          13.319999899999985,
+          13.000000100000015,
+          105.50000010000001,
+          38.80000010000001
+        ],
+        "volume_mm3": 450.9376000000006,
+        "valid": true
+      },
+      "print_bbox_mm": [
+        26.0,
+        8.5,
+        25.479999999999997
+      ],
+      "print_flip_X_180": true,
+      "STL_units": "mm",
+      "watertight": true,
+      "connected_solids": 1,
+      "solid_mass_g_PETG_1p27": 0.5726907520000007
+    },
+    {
+      "id": "Motor_Pilot_Clearance_Ring",
+      "label": "NEW_PRINT_QTY4",
+      "description": "3 mm pilot clearance without drilling/reprinting existing motor pads; 9 mm opposing M2 pattern.",
+      "operations": [
+        {
+          "kind": "cylinder",
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            "drn_motor_riser_OD",
+            "drn_motor_riser_t"
+          ],
+          "operation": "new",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            0,
+            0,
+            -1
+          ],
+          "size": [
+            "drn_motor_pilot_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            4.5,
+            0,
+            -1
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            -4.5,
+            0,
+            -1
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            0,
+            4.5,
+            -1
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": ""
+        },
+        {
+          "kind": "cylinder",
+          "origin": [
+            0,
+            -4.5,
+            -1
+          ],
+          "size": [
+            "drn_M2_clearance",
+            5
+          ],
+          "operation": "cut",
+          "axis": "z",
+          "note": ""
+        }
+      ],
+      "assembly": {
+        "bbox_mm": [
+          -10.000000100000003,
+          -10.003356795267702,
+          -0.0044757771649683725,
+          10.004475777164968,
+          10.003356795267702,
+          3.004475777164968
+        ],
+        "volume_mm3": 822.971611534382,
+        "valid": true
+      },
+      "print_bbox_mm": [
+        19.995524322835035,
+        19.99776203620547,
+        3.0
+      ],
+      "print_flip_X_180": false,
+      "STL_units": "mm",
+      "watertight": true,
+      "connected_solids": 1,
+      "solid_mass_g_PETG_1p27": 1.0451739466486651
+    }
+  ],
+  "original_geometry_changed": false,
+  "Fusion_operations_scope": "Each primitive joins/cuts only the named new-part body in its own component.",
+  "mass_note": "Solid PETG estimates; slice estimates and measured printed mass are separate."
+}

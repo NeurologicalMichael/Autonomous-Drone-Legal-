@@ -1,0 +1,38 @@
+{
+  "target": "LARGERDRONEF405",
+  "revision": "B",
+  "date": "2026-10-08",
+  "upstream_tag": "9.1.0",
+  "upstream_commit": "e519b69b02e27c8bdc03b4a0889f1baaae211a54",
+  "bench_lock": true,
+  "flash_base": "0x08000000",
+  "flash_used_bytes": 577936,
+  "ram_used_bytes": 79300,
+  "ccm_used_bytes": 21144,
+  "compiler": "ARM GNU 13.2.Rel1 GCC 13.2.1",
+  "cmake": "4.4.4",
+  "ninja": "1.13.2",
+  "ruby": "3.2.10",
+  "source_sha256_aggregate": "bc83346db8110ee075b92a2a5f52ebc1d3c1d6ee460eda90af5d1db395d81129",
+  "build_log_sha256": "a5a088d3044e7f835c77de3f0d0210bf15a99ca80bbca4fce033ccbeff7ee79b",
+  "source_archive_without_git_build": true,
+  "artifacts": {
+    "inav_9.1.0_LARGERDRONEF405_RevB_BENCH.bin": {
+      "bytes": 577936,
+      "sha256": "56a467ad1e6a20fe928b4244837224d97d615218bde410b31347bd355a1485fa"
+    },
+    "inav_9.1.0_LARGERDRONEF405_RevB_BENCH.elf": {
+      "bytes": 7151060,
+      "sha256": "8310069e451846877822a2871d14fa872181aadc101de7c79411689dce833329"
+    },
+    "inav_9.1.0_LARGERDRONEF405_RevB_BENCH.hex": {
+      "bytes": 1625640,
+      "sha256": "29785990850569ffb4607a4ef9ae42090ac566e2102e54f7fb45942302407d0b"
+    },
+    "inav_9.1.0_LARGERDRONEF405_RevB_BENCH.map": {
+      "bytes": 7895606,
+      "sha256": "9411164537fc113a25a31e619c2744601e323f845c696c689fd86b74bf1f8b1b"
+    }
+  },
+  "physical_testing": "NOT PERFORMED"
+}

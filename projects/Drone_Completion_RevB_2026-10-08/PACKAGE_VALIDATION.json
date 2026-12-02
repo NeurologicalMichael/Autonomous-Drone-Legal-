@@ -1,0 +1,141 @@
+{
+  "result": "PASS_FOR_DIGITAL_DESIGN_AND_SOURCE_ARTIFACTS",
+  "date": "2026-10-08",
+  "pcb": {
+    "result": "PASS",
+    "source_sha256": {
+      "schematic": "8226673a906bf168d71fd1d0bf84063d9db035829606901c4448c795552bad3a",
+      "pcb": "4e9e2d6d412d4fbf92390afa6c532834e458b3c26f79682a2e2d812442a65077"
+    },
+    "erc_violations": 0,
+    "erc_ignored_checks": [],
+    "drc_violations": 0,
+    "drc_unconnected": 0,
+    "drc_parity_errors": 0,
+    "drc_ignored_checks": [],
+    "connected_pins_checked": 176,
+    "components": 47,
+    "mounting_holes": 4,
+    "bom_pick_place_reference_match": true,
+    "vias": 84,
+    "through_vias_only": true,
+    "In1_signal_tracks": 0,
+    "tracks_per_layer": {
+      "F.Cu": 416,
+      "B.Cu": 26,
+      "In2.Cu": 67
+    },
+    "critical_routing": {
+      "USB_DM_CONN": {
+        "length_mm": 4.804912,
+        "segment_count": 4,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      "USB_DP_CONN": {
+        "length_mm": 6.571727,
+        "segment_count": 6,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      "USB_DM_ESD": {
+        "length_mm": 26.699989,
+        "segment_count": 8,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      "USB_DP_ESD": {
+        "length_mm": 24.4426,
+        "segment_count": 8,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      "USB_DM_MCU": {
+        "length_mm": 2.52604,
+        "segment_count": 2,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      "USB_DP_MCU": {
+        "length_mm": 4.591579,
+        "segment_count": 4,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      "HSE_IN": {
+        "length_mm": 9.710839,
+        "segment_count": 8,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      "HSE_OUT": {
+        "length_mm": 8.086575,
+        "segment_count": 5,
+        "via_count": 0,
+        "layers": [
+          "F.Cu"
+        ]
+      },
+      "USB_DM_total_mm": 34.030941,
+      "USB_DP_total_mm": 35.605906,
+      "USB_length_difference_mm": 1.574965
+    },
+    "USB_impedance": "Nominal 0.18 mm width/0.10 mm gap above 0.10 mm FR4 reference. Vendor stack/90-ohm tolerance approval and physical USB validation remain required. Fanouts are wider.",
+    "manufacturing_geometry": "Edge.Cuts centerline 43 x 47 mm; Gerber job bounding box 43.05 x 47.05 includes the 0.05 mm outline stroke. Nominal thickness 1.6 mm.",
+    "USB_nominal_coupled_model_ohms": 86.367,
+    "USB_model_limit": "Unmodified KiCad 10.0 coupled-microstrip calculation, bare conductors; soldermask/pads/actual vendor stack not modeled. See usb_impedance.json."
+  },
+  "gerber_files_checked": 11,
+  "separate_drill_files": 2,
+  "vias_checked": 84,
+  "plated_usb_slots_checked": 4,
+  "NPTH_mounts_checked": 4,
+  "relative_component_models_checked": 47,
+  "original_frame_STLs_hash_matched": 5,
+  "frame_STEP_hash_matched": true,
+  "populated_fit": "PASS_FOR_STATED_CAD_ENVELOPES",
+  "firmware_source_files_hash_matched": 13806,
+  "firmware_source_aggregate": "bc83346db8110ee075b92a2a5f52ebc1d3c1d6ee460eda90af5d1db395d81129",
+  "firmware_artifacts_hash_matched": 4,
+  "HEX_records_checksum_checked": 36134,
+  "HEX_BIN_match": true,
+  "ARM_ELF_and_reset_vectors": true,
+  "initial_stack_pointer": "0x10010000",
+  "reset_vector": "0x8076021",
+  "source_archive_built_without_git_metadata": true,
+  "bench_arm_lock": true,
+  "USB_bench_command_disconnect_guard": true,
+  "host_upstream_tests": 41,
+  "SITL_tests": 10,
+  "configuration_commands": 51,
+  "mission_generator_tests": 8,
+  "motor_codec_sweep_points": 1001,
+  "watchdog_register_mock": "PASS",
+  "authored_guide_links": "PASS",
+  "budget": {
+    "budget_usd": 100,
+    "observed_core_usd": 242.38,
+    "planning_total_usd": 474.92,
+    "planning_shortfall_usd": 374.92,
+    "actual_spending_usd": 0,
+    "delivered_final_total": "UNKNOWN; unquoted items, shipping, tax and assembly",
+    "bench_equipment": "Ownership unknown; purchase cost not quoted or included"
+  },
+  "physical_testing": "NOT PERFORMED; not flight-ready",
+  "manufacturing_release": "Vendor DFM/stack/component acceptance required; no order",
+  "remaining_steps": "See docs/remaining_blockers.md and docs/testing_checklist.md"
+}

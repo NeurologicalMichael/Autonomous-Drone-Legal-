@@ -1,0 +1,53 @@
+{
+  "release": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/releases/tag/recovered-2026-12-02",
+  "files": [
+    {
+      "name": "Autonomous-Drone-Flight-Controller.zip",
+      "bytes": 190592,
+      "sha256": "6d14dbb11efec885918944d5a330e15ad43d3b86daea5383c352eb7255cb7f75",
+      "download": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/releases/download/recovered-2026-12-02/Autonomous-Drone-Flight-Controller.zip"
+    },
+    {
+      "name": "Drone_Assembly_Casing_REVIEW_2026-10-14.zip",
+      "bytes": 17230536,
+      "sha256": "f965d3eea621d88a25a17b8b303bc69967e40baf3f44ab962f823b0709a20186",
+      "download": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/releases/download/recovered-2026-12-02/Drone_Assembly_Casing_REVIEW_2026-10-14.zip"
+    },
+    {
+      "name": "Drone_Completion_RevB_2026-10-08.zip",
+      "bytes": 199139623,
+      "sha256": "7baf722845deef9b2a94ef560f6eb3b89bbb9e0457f63d044dbbd22ce6bb43ab",
+      "download": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/releases/download/recovered-2026-12-02/Drone_Completion_RevB_2026-10-08.zip"
+    },
+    {
+      "name": "Drone_Completion_RevB_2026-10-08.zip.sha256",
+      "bytes": 104,
+      "sha256": "968e728b6eaf683eef1cee0c7b9eae4f91d473503264f7cd8ba61935d65fbf5a",
+      "download": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/releases/download/recovered-2026-12-02/Drone_Completion_RevB_2026-10-08.zip.sha256"
+    },
+    {
+      "name": "Drone_Open_Wired_2026-10-14.zip",
+      "bytes": 101602804,
+      "sha256": "514ca4a4ba17e6fcee84850ce43f432f5a21c0caf044e601085d599ac8c00fcd",
+      "download": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/releases/download/recovered-2026-12-02/Drone_Open_Wired_2026-10-14.zip"
+    },
+    {
+      "name": "Drone_STLs_Open_2026-10-14.zip",
+      "bytes": 4499853,
+      "sha256": "14db3b12a48c57ae9ed59f2fcb34316406a0e8bbbc8b9157d00a1f1f42a5539f",
+      "download": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/releases/download/recovered-2026-12-02/Drone_STLs_Open_2026-10-14.zip"
+    },
+    {
+      "name": "Finished_Autonomous_Drone_PCB_Fab.zip",
+      "bytes": 44196,
+      "sha256": "18de3cdf1b73a413bedd90de7216e8ae7f0e71e7a58b40885f7a9a3303ccac5c",
+      "download": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/releases/download/recovered-2026-12-02/Finished_Autonomous_Drone_PCB_Fab.zip"
+    },
+    {
+      "name": "Larger_Drone_Desktop_Handoff_2026-10-08.zip",
+      "bytes": 24584911,
+      "sha256": "2d06d0f331b7ad776407851983f0810c4aa36f04fdc10499845060279b811e3c",
+      "download": "https://github.com/NeurologicalMichael/Autonomous-Drone-Legal-/releases/download/recovered-2026-12-02/Larger_Drone_Desktop_Handoff_2026-10-08.zip"
+    }
+  ]
+}

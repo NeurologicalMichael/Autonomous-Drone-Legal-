@@ -1,0 +1,39 @@
+{
+  "STEP": {
+    "valid": true,
+    "solid_count": 433,
+    "bbox_mm": [
+      -211.31387255663043,
+      -254.49704576900444,
+      -7.500914194904443,
+      211.31387255663736,
+      193.25247468402446,
+      66.00091419490444
+    ],
+    "bbox_max_error_mm": 0.0009140949044423863,
+    "volume_error_mm3": -2.7461210959008895,
+    "volume_relative_error_ppm": 9.143265657143921,
+    "volume_tolerance_ppm": 10,
+    "color_definitions": 23,
+    "bytes": 46579602
+  },
+  "GLB": {
+    "version": 2,
+    "bytes": 20435544,
+    "component_groups": 106,
+    "materials": 33,
+    "distinct_colors": 33,
+    "world_bbox_m": [
+      -0.2113129678004988,
+      -0.007500000356230885,
+      -0.19325156557544076,
+      0.2113129678004988,
+      0.06600000313483179,
+      0.19325156557544076
+    ],
+    "world_bbox_error_m": 3.4924596548080444e-09,
+    "unit_conversion_check": "PASS composed node transforms versus source meshes",
+    "fit_scaling": "NONE"
+  },
+  "no_guard_in_model": true
+}

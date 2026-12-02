@@ -1,0 +1,35 @@
+WIRE HIT {'wire': 'Camera_5V_5V', 'component': 'Camera_SS14', 'volume_mm3': 3.657477802250883}
+WIRE HIT {'wire': 'Camera_5V_GND', 'component': 'Camera_SS14', 'volume_mm3': 1.2515003374183218}
+{
+  "scope": "Nominal CAD checks only; wire endpoint regions intentionally excluded within 4mm. Wire-to-wire contact and flexible tightening remain illustrative.",
+  "guard_absent": true,
+  "wire_count": 44,
+  "exact_wire_solid_pairs": 187,
+  "wire_internal_interferences": [
+    {
+      "wire": "Camera_5V_5V",
+      "component": "Camera_SS14",
+      "volume_mm3": 3.657477802250883
+    },
+    {
+      "wire": "Camera_5V_GND",
+      "component": "Camera_SS14",
+      "volume_mm3": 1.2515003374183218
+    }
+  ],
+  "prop_swept_disk_interferences": [],
+  "retention_print_interferences": [
+    {
+      "retention": "Battery_Straps",
+      "part": "Electronics_Carrier",
+      "volume_mm3": 7.999999999999998
+    },
+    {
+      "retention": "Receiver_Retention",
+      "part": "Center_Body",
+      "volume_mm3": 35.535852410864905
+    }
+  ],
+  "minimum_centerline_bend_radius_mm": 1.2900000000000003,
+  "all_STLs_watertight_single_component": true
+}

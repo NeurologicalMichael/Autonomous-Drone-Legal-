@@ -1,0 +1,201 @@
+{
+  "units": "mm",
+  "authority": "mechanical/Drone_Modular_175x_Printable_Joints_MASTER.step",
+  "assembled_envelope_xyz": [
+    375.98343581863,
+    383.13949086825,
+    9.0000002
+  ],
+  "coordinate_notes": "STEP uses assembly coordinates. Top-level printable STLs are already rotated and grounded independently; do not treat their origins as assembly origins.",
+  "motor_centers_assembly_xy": {
+    "front_right": [
+      164.92417393512855,
+      170.74502713283897
+    ],
+    "front_left": [
+      -164.92417393512855,
+      170.74502713283897
+    ],
+    "rear_left": [
+      -164.92417393512855,
+      -170.74502713283897
+    ],
+    "rear_right": [
+      164.92417393512855,
+      -170.74502713283897
+    ]
+  },
+  "adjacent_motor_spacing_xy": [
+    329.8483478702571,
+    341.49005426567794
+  ],
+  "motor_interface": {
+    "pad_global_xy_envelope": [
+      40.79805894924672,
+      40.8283847084643
+    ],
+    "pad_thickness": 5,
+    "holes_per_pad": 4,
+    "hole_diameter": 2.2,
+    "pattern": "four cardinal holes; opposing pitch 9 mm; pattern-local radius 4.5 mm",
+    "motor_model": null,
+    "verified_physical_motor_fit": false,
+    "actual_pattern_orientation_authority": "inspect current STEP and preserved motor-pad source geometry"
+  },
+  "pcb_interface": {
+    "board_width_length_thickness": [
+      43,
+      47,
+      1.6
+    ],
+    "hole_span_xy": [
+      35,
+      38
+    ],
+    "hole_diameter": 2.2,
+    "frame_hole_centers_assembly_xy": [
+      [
+        -17.5,
+        -19
+      ],
+      [
+        -17.5,
+        19
+      ],
+      [
+        17.5,
+        -19
+      ],
+      [
+        17.5,
+        19
+      ]
+    ],
+    "kicad_hole_centers_xy": {
+      "H1": [
+        110,
+        82
+      ],
+      "H2": [
+        145,
+        82
+      ],
+      "H3": [
+        110,
+        120
+      ],
+      "H4": [
+        145,
+        120
+      ]
+    },
+    "kicad_outline_start_xy": [
+      106,
+      78
+    ],
+    "kicad_outline_end_xy": [
+      149,
+      125
+    ],
+    "kicad_hole_centroid_xy": [
+      127.5,
+      101
+    ],
+    "kicad_board_geometric_center_xy": [
+      127.5,
+      101.5
+    ],
+    "alignment_method": "register by hole centers, including chosen rotation; populated envelope and standoffs require fresh verification",
+    "bare_board_only_previously_checked": true
+  },
+  "arm_geometry": {
+    "main_width": 16,
+    "shaft_thickness": 7,
+    "joint_max_height": 8,
+    "motor_pad_thickness": 5,
+    "center_max_height": 9,
+    "body_fork_local_height_before_repair": 8,
+    "body_fork_local_height_after_repair": 9
+  },
+  "joints": {
+    "count": 4,
+    "bolts_per_joint": 2,
+    "bore_circular_core_diameter": 3.4,
+    "roof_relief": "retained 45-degree relief",
+    "bolt_radial_positions": [
+      60.4,
+      70.4
+    ],
+    "bolt_spacing": 10,
+    "bolt_axis_assembly_z": -1,
+    "fork_radial_extent": [
+      55.4,
+      75.4
+    ],
+    "body_slot_width": 9.3,
+    "arm_tongue_width": 8.9,
+    "nominal_clearance_per_side": 0.2,
+    "clamp_grip": 14.5,
+    "keys_transfer_shear_and_twist": true
+  },
+  "joint_hardware": {
+    "screw": {
+      "quantity": 8,
+      "thread": "M3 x 0.5",
+      "length_under_head": 20,
+      "style": "button-head socket",
+      "maximum_head_diameter": 5.7,
+      "maximum_head_height": 1.65
+    },
+    "nut": {
+      "quantity": 8,
+      "thread": "M3 x 0.5",
+      "type": "nyloc",
+      "across_flats": 5.5,
+      "maximum_height": 4
+    },
+    "washer": {
+      "quantity": 8,
+      "inner_diameter": 3.2,
+      "outer_diameter": 7,
+      "thickness": 0.5
+    },
+    "nominal_tip_beyond_nut": 1,
+    "procurement_status": "specification preserved; receiving agent must verify actual purchased dimensions and price"
+  },
+  "print_parts": {
+    "Center_Body_175x_Print_Fix.stl": [
+      115.1961,
+      208,
+      9
+    ],
+    "Front_Left_Arm_175x_Clean.stl": [
+      198.8047,
+      33.5749,
+      8
+    ],
+    "Front_Right_Arm_175x_Clean.stl": [
+      198.8047,
+      33.5749,
+      8
+    ],
+    "Rear_Left_Arm_175x_Clean.stl": [
+      198.8047,
+      33.5749,
+      8
+    ],
+    "Rear_Right_Arm_175x_Clean.stl": [
+      198.8047,
+      33.5749,
+      8
+    ]
+  },
+  "assumed_print_bed_xy": [
+    220,
+    220
+  ],
+  "printing": "preserve supplied STL orientation and disable auto rotation; deck down on body, flat underside down on arms",
+  "center_stl_sha256": "a4485d3944db89d185bf95973bbaf276e85a814c5bbc01c40054709aced39361",
+  "flight_hardware_models_and_clearances_verified": false,
+  "loaded_structure_or_flight_verified": false
+}

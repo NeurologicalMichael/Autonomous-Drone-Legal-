@@ -1,0 +1,71 @@
+{
+  "all_originals_unchanged": true,
+  "files": [
+    {
+      "file": "Drone_Modular_175x_Clean_Joints_MASTER.f3d",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "f98b238fd9f6b839bcb7bbf11f60614431a8cf147374bf3acc87f29a480021fc"
+    },
+    {
+      "file": "Drone_Modular_175x_Clean_Joints_MASTER.step",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "73245d384f5be26334fbc52919ec121282a0576247d8a2fa8924ed83544568e3"
+    },
+    {
+      "file": "Center_Body_175x_Clean.stl",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "f092ec656ecee569731ec03319b734287a3b2b29ebd0623c2e8758281a94f122"
+    },
+    {
+      "file": "Front_Left_Arm_175x_Clean.stl",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "a5578b82c36ee75aa07eac090d22134013ca58d9790d20835d22408970f4394d"
+    },
+    {
+      "file": "Front_Right_Arm_175x_Clean.stl",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "8867de099b023fdf46aed6e0d603e75a67861c18b98336d234453d2ab888a1b5"
+    },
+    {
+      "file": "Rear_Left_Arm_175x_Clean.stl",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "50ee1c3b4cc0ba73afe0928b499db7bafc1ba14a4ee8acb12c1c1a85f11a7701"
+    },
+    {
+      "file": "Rear_Right_Arm_175x_Clean.stl",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "efd38f53ca884746fba7980d70b4b716248bdf55f1c9ff9c03ba841af577ef97"
+    },
+    {
+      "file": "Print_Orientation.json",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "cf9631406edbcb747d4e2baaa27461bf555631a8e618a95279dd005032cceeb0"
+    },
+    {
+      "file": "CAD_Verification.json",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "5e0dbd78ff79771b2c5cb5c95ee27247e0bb7771b9e2d1195b9fe4371995b63f"
+    },
+    {
+      "file": "README_Print_Assembly.md",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "478cc3f148b9923e5419c37c6a8a7fa1091f6d57fa979e4171c60b47dff1020c"
+    },
+    {
+      "file": "Fusion_Save_Record.json",
+      "original_unchanged": true,
+      "backup_verified": true,
+      "sha256": "720377d375d28a63b2e9c0dd243c63938c647a87dbd4087cf78957a0214f0cc3"
+    }
+  ]
+}

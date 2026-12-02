@@ -1,0 +1,14 @@
+[1/5] Building C object src/main/target/LARGERDRONEF405/CMakeFiles/LARGERDRONEF405.elf.dir/target.c.obj
+[2/5] Building C object src/main/target/LARGERDRONEF405/CMakeFiles/LARGERDRONEF405.elf.dir/__/__/main.c.obj
+[3/5] Building C object src/main/target/LARGERDRONEF405/CMakeFiles/LARGERDRONEF405.elf.dir/__/__/fc/fc_core.c.obj
+[4/5] Linking C executable bin\LARGERDRONEF405.elf
+lto-wrapper.exe: warning: using serial compilation of 16 LTRANS jobs
+lto-wrapper.exe: note: see the '-flto' option documentation for more information
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      578212 B       896 KB     63.02%
+    FLASH_CONFIG:          0 GB       128 KB      0.00%
+             RAM:       79308 B       128 KB     60.51%
+             CCM:       21144 B        64 KB     32.26%
+     BACKUP_SRAM:          0 GB         4 KB      0.00%
+       MEMORY_B1:          0 GB         0 GB
+[5/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\micha\Documents\Codex\drone_completion_build_20261008\firmware\build-arm\src\main\target\LARGERDRONEF405 && C:\Users\micha\Documents\Codex\drone_completion_build_20261008\firmware\inav\cmake\..\tools\arm-gnu-toolchain-13.2.rel1\bin\arm-none-eabi-objcopy.exe -Oihex --set-start 0x08000000 C:/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/build-arm/bin/LARGERDRONEF405.elf C:/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/build-arm/inav_9.1.0_LARGERDRONEF405.hex"

@@ -1,0 +1,140 @@
+[  1%] Building CXX object src/test/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[  2%] Linking CXX static library ../../../../lib/libgtest.a
+[  2%] Built target gtest
+[  4%] Building CXX object src/test/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[  5%] Linking CXX static library ../../../../lib/libgtest_main.a
+[  5%] Built target gtest_main
+[ 14%] Generating gps_ublox_unittest_gen/settings_generated.h, gps_ublox_unittest_gen/settings_generated.c
+[ 14%] Generating gps_null_port_unittest_gen/settings_generated.h, gps_null_port_unittest_gen/settings_generated.c
+[ 14%] Generating bitarray_unittest_gen/settings_generated.h, bitarray_unittest_gen/settings_generated.c
+[ 14%] Generating circular_queue_unittest_gen/settings_generated.h, circular_queue_unittest_gen/settings_generated.c
+[ 14%] Generating maths_unittest_gen/settings_generated.h, maths_unittest_gen/settings_generated.c
+[ 14%] Generating gimbal_serial_unittest_gen/settings_generated.h, gimbal_serial_unittest_gen/settings_generated.c
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+[ 15%] Building CXX object src/test/unit/CMakeFiles/bitarray_unittest.dir/bitarray_unittest.cc.o
+[ 16%] Building CXX object src/test/unit/CMakeFiles/maths_unittest.dir/maths_unittest.cc.o
+[ 18%] Building CXX object src/test/unit/CMakeFiles/gps_ublox_unittest.dir/gps_ublox_unittest.cc.o
+[ 19%] Building CXX object src/test/unit/CMakeFiles/gps_null_port_unittest.dir/gps_null_port_unittest.cc.o
+[ 21%] Building CXX object src/test/unit/CMakeFiles/circular_queue_unittest.dir/circular_queue_unittest.cc.o
+[ 22%] Building CXX object src/test/unit/CMakeFiles/gimbal_serial_unittest.dir/gimbal_serial_unittest.cc.o
+In file included from /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/maths_unittest.cc:28:
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/../../../src/main/common/maths.h:34: warning: "M_Ef" redefined
+   34 | #define M_Ef    2.71828182845904523536f
+      | 
+In file included from /usr/include/c++/11/cmath:45,
+                 from /usr/include/c++/11/math.h:36,
+                 from /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/maths_unittest.cc:23:
+/usr/include/math.h:1163: note: this is the location of the previous definition
+ 1163 | # define M_Ef           2.7182818284590452354f  /* e */
+      | 
+In file included from /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/./platform.h:82,
+                 from /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/../../../src/main/common/time.h:23,
+                 from /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/gps_null_port_unittest.cc:60:
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/./target.h:24: warning: "USE_GPS_PROTO_UBLOX" redefined
+   24 | #define USE_GPS_PROTO_UBLOX
+      | 
+<command-line>: note: this is the location of the previous definition
+cc1plus: note: unrecognized command-line option ‘-Wno-extern-c-compat’ may have been intended to silence earlier diagnostics
+[ 23%] Building C object src/test/unit/CMakeFiles/gps_ublox_unittest.dir/__/__/main/io/gps_ublox_utils.c.o
+[ 25%] Building C object src/test/unit/CMakeFiles/bitarray_unittest.dir/__/__/main/common/bitarray.c.o
+cc1plus: note: unrecognized command-line option ‘-Wno-extern-c-compat’ may have been intended to silence earlier diagnostics
+[ 26%] Building C object src/test/unit/CMakeFiles/gps_null_port_unittest.dir/__/__/main/io/gps.c.o
+[ 28%] Building C object src/test/unit/CMakeFiles/gimbal_serial_unittest.dir/__/__/main/io/gimbal_serial.c.o
+[ 29%] Building C object src/test/unit/CMakeFiles/circular_queue_unittest.dir/__/__/main/common/circular_queue.c.o
+[ 30%] Building C object src/test/unit/CMakeFiles/maths_unittest.dir/__/__/main/common/maths.c.o
+[ 32%] Building C object src/test/unit/CMakeFiles/bitarray_unittest.dir/bitarray_unittest_gen/settings_generated.c.o
+In file included from /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/./platform.h:82,
+                 from /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/main/io/gps.c:23:
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/./target.h:24: warning: "USE_GPS_PROTO_UBLOX" redefined
+   24 | #define USE_GPS_PROTO_UBLOX
+      | 
+<command-line>: note: this is the location of the previous definition
+[ 33%] Building C object src/test/unit/CMakeFiles/gps_ublox_unittest.dir/gps_ublox_unittest_gen/settings_generated.c.o
+[ 35%] Building C object src/test/unit/CMakeFiles/circular_queue_unittest.dir/circular_queue_unittest_gen/settings_generated.c.o
+[ 36%] Building C object src/test/unit/CMakeFiles/gimbal_serial_unittest.dir/__/__/main/drivers/gimbal_common.c.o
+[ 38%] Building C object src/test/unit/CMakeFiles/maths_unittest.dir/maths_unittest_gen/settings_generated.c.o
+cc1: note: unrecognized command-line option ‘-Wno-extern-c-compat’ may have been intended to silence earlier diagnostics
+[ 39%] Building C object src/test/unit/CMakeFiles/gps_null_port_unittest.dir/gps_null_port_unittest_gen/settings_generated.c.o
+In file included from /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/./platform.h:82,
+                 from /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/build-tests/src/test/unit/gps_null_port_unittest_gen/settings_generated.c:4:
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/./target.h:24: warning: "USE_GPS_PROTO_UBLOX" redefined
+   24 | #define USE_GPS_PROTO_UBLOX
+      | 
+<command-line>: note: this is the location of the previous definition
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/main/drivers/gimbal_common.c: In function ‘taskUpdateGimbal’:
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/main/drivers/gimbal_common.c:98:32: warning: unused parameter ‘currentTimeUs’ [-Wunused-parameter]
+   98 | void taskUpdateGimbal(timeUs_t currentTimeUs)
+      |                       ~~~~~~~~~^~~~~~~~~~~~~
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/main/drivers/gimbal_common.c: At top level:
+cc1: note: unrecognized command-line option ‘-Wno-extern-c-compat’ may have been intended to silence earlier diagnostics
+[ 40%] Linking CXX executable bitarray_unittest
+[ 42%] Linking CXX executable gps_ublox_unittest
+[ 43%] Building C object src/test/unit/CMakeFiles/gimbal_serial_unittest.dir/__/__/main/common/maths.c.o
+[ 45%] Linking CXX executable circular_queue_unittest
+[ 46%] Linking CXX executable maths_unittest
+cc1: note: unrecognized command-line option ‘-Wno-extern-c-compat’ may have been intended to silence earlier diagnostics
+[ 47%] Linking CXX executable gps_null_port_unittest
+[ 49%] Building C object src/test/unit/CMakeFiles/gimbal_serial_unittest.dir/__/__/main/drivers/headtracker_common.c.o
+[ 49%] Built target bitarray_unittest
+[ 49%] Built target gps_ublox_unittest
+[ 52%] Generating olc_unittest_gen/settings_generated.h, olc_unittest_gen/settings_generated.c
+[ 52%] Generating osd_unittest_gen/settings_generated.h, osd_unittest_gen/settings_generated.c
+[ 52%] Built target circular_queue_unittest
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+[ 53%] Generating rcdevice_unittest_gen/settings_generated.h, rcdevice_unittest_gen/settings_generated.c
+[ 53%] Built target maths_unittest
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+[ 54%] Building C object src/test/unit/CMakeFiles/gimbal_serial_unittest.dir/gimbal_serial_unittest_gen/settings_generated.c.o
+[ 56%] Generating telemetry_hott_unittest_gen/settings_generated.h, telemetry_hott_unittest_gen/settings_generated.c
+[ 56%] Built target gps_null_port_unittest
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+[ 57%] Generating time_unittest_gen/settings_generated.h, time_unittest_gen/settings_generated.c
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/tools/linux-ruby/sysroot/usr/bin/ruby3.0: warning: shebang line ending with \r may cause problems
+[ 59%] Linking CXX executable gimbal_serial_unittest
+[ 59%] Built target gimbal_serial_unittest
+[ 60%] Building CXX object src/test/unit/CMakeFiles/olc_unittest.dir/olc_unittest.cc.o
+[ 61%] Building C object src/test/unit/CMakeFiles/olc_unittest.dir/__/__/main/common/olc.c.o
+[ 63%] Building CXX object src/test/unit/CMakeFiles/osd_unittest.dir/osd_unittest.cc.o
+[ 64%] Building CXX object src/test/unit/CMakeFiles/rcdevice_unittest.dir/rcdevice_unittest.cc.o
+[ 66%] Building CXX object src/test/unit/CMakeFiles/telemetry_hott_unittest.dir/telemetry_hott_unittest.cc.o
+[ 67%] Building C object src/test/unit/CMakeFiles/telemetry_hott_unittest.dir/__/__/main/telemetry/hott.c.o
+[ 69%] Building CXX object src/test/unit/CMakeFiles/time_unittest.dir/time_unittest.cc.o
+[ 70%] Building C object src/test/unit/CMakeFiles/time_unittest.dir/__/__/main/drivers/time.c.o
+[ 71%] Building C object src/test/unit/CMakeFiles/telemetry_hott_unittest.dir/__/__/main/common/gps_conversion.c.o
+[ 73%] Building C object src/test/unit/CMakeFiles/olc_unittest.dir/olc_unittest_gen/settings_generated.c.o
+[ 74%] Building C object src/test/unit/CMakeFiles/telemetry_hott_unittest.dir/__/__/main/common/string_light.c.o
+[ 76%] Linking CXX executable olc_unittest
+[ 77%] Building C object src/test/unit/CMakeFiles/osd_unittest.dir/__/__/main/io/osd_utils.c.o
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/rcdevice_unittest.cc: In function ‘void sbufReadData(const sbuf_t*, void*, int)’:
+/mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/inav/src/test/unit/rcdevice_unittest.cc:881:19: warning: passing argument 1 to ‘restrict’-qualified parameter aliases with argument 2 [-Wrestrict]
+  881 |             memcpy(data, data, len);
+      |             ~~~~~~^~~~~~~~~~~~~~~~~
+At global scope:
+cc1plus: note: unrecognized command-line option ‘-Wno-extern-c-compat’ may have been intended to silence earlier diagnostics
+[ 78%] Building C object src/test/unit/CMakeFiles/rcdevice_unittest.dir/__/__/main/common/bitarray.c.o
+[ 80%] Building C object src/test/unit/CMakeFiles/osd_unittest.dir/__/__/main/io/displayport_msp_osd.c.o
+[ 81%] Building C object src/test/unit/CMakeFiles/osd_unittest.dir/__/__/main/common/typeconversion.c.o
+[ 83%] Building C object src/test/unit/CMakeFiles/telemetry_hott_unittest.dir/telemetry_hott_unittest_gen/settings_generated.c.o
+[ 84%] Building C object src/test/unit/CMakeFiles/time_unittest.dir/time_unittest_gen/settings_generated.c.o
+[ 85%] Building C object src/test/unit/CMakeFiles/rcdevice_unittest.dir/__/__/main/common/crc.c.o
+[ 87%] Building C object src/test/unit/CMakeFiles/osd_unittest.dir/osd_unittest_gen/settings_generated.c.o
+[ 88%] Building C object src/test/unit/CMakeFiles/rcdevice_unittest.dir/__/__/main/io/rcdevice.c.o
+[ 90%] Building C object src/test/unit/CMakeFiles/rcdevice_unittest.dir/__/__/main/io/rcdevice_cam.c.o
+[ 91%] Built target olc_unittest
+[ 91%] Building C object src/test/unit/CMakeFiles/rcdevice_unittest.dir/__/__/main/fc/rc_modes.c.o
+[ 92%] Linking CXX executable telemetry_hott_unittest
+[ 94%] Building C object src/test/unit/CMakeFiles/rcdevice_unittest.dir/__/__/main/common/maths.c.o
+[ 95%] Linking CXX executable time_unittest
+[ 97%] Linking CXX executable osd_unittest
+[ 98%] Building C object src/test/unit/CMakeFiles/rcdevice_unittest.dir/rcdevice_unittest_gen/settings_generated.c.o
+[ 98%] Built target telemetry_hott_unittest
+[ 98%] Built target time_unittest
+[100%] Linking CXX executable rcdevice_unittest
+[100%] Built target osd_unittest
+[100%] Built target rcdevice_unittest

@@ -1,0 +1,15 @@
+# Manufacturing export instructions — revision B
+
+Generated from the corrected KiCad 10.0.5 sources; ERC/DRC/parity are clean. No order was submitted. This set is ready for **supplier DFM/quotation review**, with assembly release conditional on `docs/board_review.md` component/stack checks. It does not establish that a fabricated board functions.
+
+Specify four layers, FR4, nominal 1.6 mm thickness, nominal 1 oz copper on all layers, ENIG, lead-free assembly, top-side components. Outline **centerline** is 43 × 47 mm; 43.05 × 47.05 mm in the Gerber job includes the 0.05 mm drawing stroke. Use Edge.Cuts, not the job bounding rectangle, as the finished routing path. Four mounting holes are Ø2.2 mm NPTH on 35 × 38 mm centers.
+
+Use all copper/mask/silkscreen/outline Gerbers in `gerbers/`. Top/bottom paste exports are supplied separately for assembly/stencil review. Keep the job file with the Gerbers. `drills/` contains separate PTH and NPTH metric Excellon files: 84 Ø0.20 through vias, four plated USB connector slots (two 0.65 and two 0.70 mm tool widths), and four Ø2.2 NPTH mounts. Read the drill maps/report; do not confuse the plated connector slots with non-plated mounting holes.
+
+Nominal stack: F.Cu 0.035 / FR4 0.10 / In1.Cu 0.035 / core 1.24 / In2.Cu 0.035 / FR4 0.10 / B.Cu 0.035 mm, plus 0.01 mm masks each side. In1 is the GND reference. Approve the actual vendor stack and USB impedance target before release. Board minimum copper clearance is 0.10 mm, copper-to-edge 0.25 mm, via land/drill 0.45/0.20 mm, hole-to-copper 0.20 mm. The observed minimum routed trace is 0.108 mm; most ordinary traces are 0.18 mm. Use a vendor process that supports these dimensions on all four layers.
+
+`BOM_components.csv` has one row per populated reference. `BOM_grouped.csv` groups exact MPNs. Blank price means NOT QUOTED, not zero. No substitute MPN is authorized by these files. Verify reel/loose-pack availability and MOQs. `pick_and_place.csv` has 47 top-side parts and no mounting holes; coordinates use KiCad absolute X and negated PCB Y, in mm, with exported rotation. Import without changing the origin; validate J1/J7/JST orientations, MCU pin 1, IMU pin 1, diode polarity and all chip rotations against `assembly.svg` and the PCB. Supplier rotation conventions may differ; the assembly operator must reconcile them.
+
+Inspect inner reference continuity, USB/crystal routes, drill registration, mask slivers and paste apertures in the supplier viewer. Confirm effective LDO capacitor values after DC bias, and the exact USB footprint against the selected connector drawing. Manufacturer detailed connector CAD was unavailable; mechanical checks use explicitly bounded envelopes for USB and SWD. DFM approval and these receiving checks cannot be inferred from zero DRC errors.
+
+After any change, update the schematic/PCB together, fill zones, rerun ERC/DRC with schematic parity, regenerate every export and regenerate package hashes. Historical baseline files are never fabrication inputs.

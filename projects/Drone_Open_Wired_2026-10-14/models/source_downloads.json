@@ -1,0 +1,38 @@
+[
+  {
+    "file": "Pololu_D24V5Fx.step",
+    "url": "https://www.pololu.com/file/0J1499/d24v5fx-step-down-voltage-regulator.step",
+    "bytes": 2956951,
+    "sha256": "766a333645793c94126ed1f5437090895813c8ff8731d76449b4d90424c0286f",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  },
+  {
+    "file": "Pololu_D24V5Fx_dimensions.pdf",
+    "url": "https://www.pololu.com/file/0J1498/d24v5fx-step-down-voltage-regulator-dimensions.pdf",
+    "bytes": 240969,
+    "sha256": "414cc6a7e2481da3c77bb76743186d619337f015cb86f1d73c8a63b080cb3a9c",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  },
+  {
+    "file": "Happymodel_EX1404.jpg",
+    "url": "https://www.happymodel.cn/wp-content/uploads/2021/01/EX1404.jpg",
+    "bytes": 129821,
+    "sha256": "49ebd94a380a200c40e95559b399df8858076e736940e6126df2fff82ea55787",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  },
+  {
+    "file": "Happymodel_EX1404_reference.jpg",
+    "url": "https://www.happymodel.cn/wp-content/uploads/2021/01/6-2-1000x500.jpg",
+    "bytes": 45875,
+    "sha256": "bc3e1e72ad3bc3c3de1d393450caeb6727789a4991da2c1f4708585ba6b333b0",
+    "date": "2026-10-14",
+    "source": "Manufacturer",
+    "status": "OK"
+  }
+]

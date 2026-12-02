@@ -1,0 +1,6 @@
+# Apply after all physical acceptance gates and stable manual/altitude/position/RTH flight.
+# Middle position of channel 6 becomes waypoint mission. Low remains ANGLE; high remains RTH.
+# Load and read back a locally reviewed mission first. No automatic arming.
+aux 2 28 1 1300 1700
+set nav_wp_load_on_boot = OFF
+save

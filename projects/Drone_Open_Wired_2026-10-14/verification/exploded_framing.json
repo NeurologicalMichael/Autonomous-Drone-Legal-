@@ -1,0 +1,14 @@
+{
+  "all_component_corners_in_frame": true,
+  "normalized_camera_bounds": {
+    "x": [
+      0.18363669514656067,
+      0.8163631558418274
+    ],
+    "y": [
+      0.08104097098112106,
+      0.9189848899841309
+    ]
+  },
+  "underside_lighting_added": true
+}

@@ -1,0 +1,87 @@
+Test project /mnt/c/Users/micha/Documents/Codex/drone_completion_build_20261008/firmware/build-tests/src/test
+      Start  1: BitArrayTest.TestGetSet
+ 1/41 Test  #1: BitArrayTest.TestGetSet ..............................................   Passed    0.16 sec
+      Start  2: BitArrayTest.TestClr
+ 2/41 Test  #2: BitArrayTest.TestClr .................................................   Passed    0.25 sec
+      Start  3: BitArrayTest.TestFind
+ 3/41 Test  #3: BitArrayTest.TestFind ................................................   Passed    0.22 sec
+      Start  4: BitArrayTest.TestSetClrAll
+ 4/41 Test  #4: BitArrayTest.TestSetClrAll ...........................................   Passed    0.23 sec
+      Start  5: BitArrayTest.TestOutOfBounds
+ 5/41 Test  #5: BitArrayTest.TestOutOfBounds .........................................   Passed    0.25 sec
+      Start  6: CircularQueue.ElementsAreCorrect
+ 6/41 Test  #6: CircularQueue.ElementsAreCorrect .....................................   Passed    0.24 sec
+      Start  7: CircularQueue.CheckIsEmptyAndIsFull16
+ 7/41 Test  #7: CircularQueue.CheckIsEmptyAndIsFull16 ................................   Passed    0.23 sec
+      Start  8: CircularQueue.CheckIsEmptyAndIsFull32
+ 8/41 Test  #8: CircularQueue.CheckIsEmptyAndIsFull32 ................................   Passed    0.22 sec
+      Start  9: GimbalSerialTest.TestGimbalSerialScale
+ 9/41 Test  #9: GimbalSerialTest.TestGimbalSerialScale ...............................   Passed    0.16 sec
+      Start 10: GpsNullPortTest.NullPortInRunningState_ShouldNotCrash
+10/41 Test #10: GpsNullPortTest.NullPortInRunningState_ShouldNotCrash ................   Passed    0.24 sec
+      Start 11: GpsNullPortTest.NullPortTransitionFromInitializing_ShouldNotCrash
+11/41 Test #11: GpsNullPortTest.NullPortTransitionFromInitializing_ShouldNotCrash ....   Passed    0.18 sec
+      Start 12: GpsNullPortTest.NonNullPortSerialProvider_GuardDoesNotBlock
+12/41 Test #12: GpsNullPortTest.NonNullPortSerialProvider_GuardDoesNotBlock ..........   Passed    0.23 sec
+      Start 13: GpsNullPortTest.FeatureGpsDisabled_ReturnsEarlyWithoutTouchingPort
+13/41 Test #13: GpsNullPortTest.FeatureGpsDisabled_ReturnsEarlyWithoutTouchingPort ...   Passed    0.22 sec
+      Start 14: GPSUbloxTest.TestUbloxCfgFillBytes
+14/41 Test #14: GPSUbloxTest.TestUbloxCfgFillBytes ...................................   Passed    0.22 sec
+      Start 15: GPSUbloxTest.navSigStructureSizes
+15/41 Test #15: GPSUbloxTest.navSigStructureSizes ....................................   Passed    0.29 sec
+      Start 16: MathsUnittest.TestConstrain
+16/41 Test #16: MathsUnittest.TestConstrain ..........................................   Passed    0.28 sec
+      Start 17: MathsUnittest.TestConstrainNegatives
+17/41 Test #17: MathsUnittest.TestConstrainNegatives .................................   Passed    0.22 sec
+      Start 18: MathsUnittest.TestConstrainf
+18/41 Test #18: MathsUnittest.TestConstrainf .........................................   Passed    0.27 sec
+      Start 19: MathsUnittest.TestDegreesToRadians
+19/41 Test #19: MathsUnittest.TestDegreesToRadians ...................................   Passed    0.21 sec
+      Start 20: MathsUnittest.TestApplyDeadband
+20/41 Test #20: MathsUnittest.TestApplyDeadband ......................................   Passed    0.20 sec
+      Start 21: MathsUnittest.TestRotateVectorWithNoAngle
+21/41 Test #21: MathsUnittest.TestRotateVectorWithNoAngle ............................   Passed    0.17 sec
+      Start 22: MathsUnittest.TestRotateVectorAroundAxis
+22/41 Test #22: MathsUnittest.TestRotateVectorAroundAxis .............................   Passed    0.22 sec
+      Start 23: MathsUnittest.TestFastTrigonometrySinCos
+23/41 Test #23: MathsUnittest.TestFastTrigonometrySinCos .............................   Passed    0.21 sec
+      Start 24: MathsUnittest.TestFastTrigonometryATan2
+24/41 Test #24: MathsUnittest.TestFastTrigonometryATan2 ..............................   Passed    0.21 sec
+      Start 25: MathsUnittest.TestFastTrigonometryACos
+25/41 Test #25: MathsUnittest.TestFastTrigonometryACos ...............................   Passed    0.18 sec
+      Start 26: OLCTest.TestEncode
+26/41 Test #26: OLCTest.TestEncode ...................................................   Passed    0.23 sec
+      Start 27: OSDTest.TestCentiNumber
+27/41 Test #27: OSDTest.TestCentiNumber ..............................................   Passed    0.18 sec
+      Start 28: RCDeviceTest.TestRCSplitInitWithoutPortConfigurated
+28/41 Test #28: RCDeviceTest.TestRCSplitInitWithoutPortConfigurated ..................   Passed    0.17 sec
+      Start 29: RCDeviceTest.TestRCSplitInitWithoutOpenPortConfigurated
+29/41 Test #29: RCDeviceTest.TestRCSplitInitWithoutOpenPortConfigurated ..............   Passed    0.16 sec
+      Start 30: RCDeviceTest.TestInitDevice
+30/41 Test #30: RCDeviceTest.TestInitDevice ..........................................   Passed    0.19 sec
+      Start 31: RCDeviceTest.TestInitDeviceWithInvalidResponse
+31/41 Test #31: RCDeviceTest.TestInitDeviceWithInvalidResponse .......................   Passed    0.17 sec
+      Start 32: RCDeviceTest.TestWifiModeChangeWithDeviceUnready
+32/41 Test #32: RCDeviceTest.TestWifiModeChangeWithDeviceUnready .....................   Passed    0.20 sec
+      Start 33: RCDeviceTest.TestWifiModeChangeWithDeviceReady
+33/41 Test #33: RCDeviceTest.TestWifiModeChangeWithDeviceReady .......................   Passed    0.17 sec
+      Start 34: RCDeviceTest.TestWifiModeChangeCombine
+34/41 Test #34: RCDeviceTest.TestWifiModeChangeCombine ...............................   Passed    0.16 sec
+      Start 35: RCDeviceTest.Test5KeyOSDCableSimulationProtocol
+35/41 Test #35: RCDeviceTest.Test5KeyOSDCableSimulationProtocol ......................   Passed    0.17 sec
+      Start 36: RCDeviceTest.Test5KeyOSDCableSimulationWithout5KeyFeatureSupport
+36/41 Test #36: RCDeviceTest.Test5KeyOSDCableSimulationWithout5KeyFeatureSupport .....   Passed    0.17 sec
+      Start 37: TelemetryHottTest.UpdateGPSCoordinates1
+37/41 Test #37: TelemetryHottTest.UpdateGPSCoordinates1 ..............................   Passed    0.25 sec
+      Start 38: TelemetryHottTest.UpdateGPSCoordinates2
+38/41 Test #38: TelemetryHottTest.UpdateGPSCoordinates2 ..............................   Passed    0.19 sec
+      Start 39: TelemetryHottTest.UpdateGPSCoordinates3
+39/41 Test #39: TelemetryHottTest.UpdateGPSCoordinates3 ..............................   Passed    0.21 sec
+      Start 40: TimeUnittest.TestMillis
+40/41 Test #40: TimeUnittest.TestMillis ..............................................   Passed    0.23 sec
+      Start 41: TimeUnittest.TestMicros
+41/41 Test #41: TimeUnittest.TestMicros ..............................................   Passed    0.21 sec
+
+100% tests passed, 0 tests failed out of 41
+
+Total Test time (real) =  10.23 sec

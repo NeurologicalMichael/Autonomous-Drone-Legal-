@@ -1,0 +1,1020 @@
+{
+  "source_modular_document_unchanged": true,
+  "copy_creation_id": "19571990-eca8-4649-9d40-7e4e36d19404",
+  "old_envelope_mm": [
+    216.13509028160104,
+    217.64943902524334,
+    9.0
+  ],
+  "new_envelope_mm": [
+    375.9834356186608,
+    383.1394906683169,
+    9.000000000000002
+  ],
+  "XY_envelope_factors": [
+    1.7395760916415486,
+    1.7603513814886504
+  ],
+  "old_motor_spacing_mm": [
+    170.0000025331974,
+    176.00000262260437
+  ],
+  "new_motor_spacing_mm": [
+    329.8483478702571,
+    341.49005426567794
+  ],
+  "PCB_pattern_mm": [
+    35.0,
+    38.00000000000001
+  ],
+  "PCB_hole_diameter_mm": 2.200000000000002,
+  "PCB_coordinates_max_error_mm": 0.0,
+  "PCB_holes_old": [
+    [
+      -17.5,
+      -19.0,
+      2.200000000000002
+    ],
+    [
+      -17.5,
+      19.000000000000004,
+      2.200000000000002
+    ],
+    [
+      17.5,
+      -19.000000000000004,
+      2.200000000000002
+    ],
+    [
+      17.5,
+      19.000000000000004,
+      2.200000000000002
+    ]
+  ],
+  "PCB_holes_new": [
+    [
+      -17.5,
+      -19.0,
+      2.200000000000002
+    ],
+    [
+      -17.5,
+      19.000000000000004,
+      2.200000000000002
+    ],
+    [
+      17.5,
+      -19.000000000000004,
+      2.200000000000002
+    ],
+    [
+      17.5,
+      19.000000000000004,
+      2.200000000000002
+    ]
+  ],
+  "motor_platform_checks": [
+    {
+      "arm": "Arm_NE",
+      "original_and_new_XY_envelope_thickness_mm": [
+        40.79805894924672,
+        40.8283847084643,
+        5.0
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_NW",
+      "original_and_new_XY_envelope_thickness_mm": [
+        40.79805894924672,
+        40.8283847084643,
+        5.0
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_SW",
+      "original_and_new_XY_envelope_thickness_mm": [
+        40.79805894924672,
+        40.8283847084643,
+        5.0
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_SE",
+      "original_and_new_XY_envelope_thickness_mm": [
+        40.79805894924672,
+        40.8283847084643,
+        5.0
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    }
+  ],
+  "motor_mount_checks": [
+    {
+      "arm": "Arm_NE",
+      "old_motor_center_mm": [
+        85.0000012665987,
+        88.00000131130219
+      ],
+      "new_motor_center_mm": [
+        164.92417393512855,
+        170.74502713283897
+      ],
+      "translated_hole_error_mm": 2.842170943040401e-14,
+      "pattern_offset_error_mm": 0.0,
+      "hole_diameter_mm": 2.2,
+      "opposing_hole_pitch_mm": 9.0,
+      "pattern": "four cardinal holes, 9 mm between opposite holes"
+    },
+    {
+      "arm": "Arm_NW",
+      "old_motor_center_mm": [
+        -85.0000012665987,
+        88.00000131130219
+      ],
+      "new_motor_center_mm": [
+        -164.92417393512855,
+        170.74502713283897
+      ],
+      "translated_hole_error_mm": 2.842170943040401e-14,
+      "pattern_offset_error_mm": 0.0,
+      "hole_diameter_mm": 2.2,
+      "opposing_hole_pitch_mm": 9.0,
+      "pattern": "four cardinal holes, 9 mm between opposite holes"
+    },
+    {
+      "arm": "Arm_SW",
+      "old_motor_center_mm": [
+        -85.0000012665987,
+        -88.00000131130219
+      ],
+      "new_motor_center_mm": [
+        -164.92417393512855,
+        -170.74502713283897
+      ],
+      "translated_hole_error_mm": 2.842170943040401e-14,
+      "pattern_offset_error_mm": 0.0,
+      "hole_diameter_mm": 2.2,
+      "opposing_hole_pitch_mm": 9.0,
+      "pattern": "four cardinal holes, 9 mm between opposite holes"
+    },
+    {
+      "arm": "Arm_SE",
+      "old_motor_center_mm": [
+        85.0000012665987,
+        -88.00000131130219
+      ],
+      "new_motor_center_mm": [
+        164.92417393512855,
+        -170.74502713283897
+      ],
+      "translated_hole_error_mm": 2.842170943040401e-14,
+      "pattern_offset_error_mm": 0.0,
+      "hole_diameter_mm": 2.2,
+      "opposing_hole_pitch_mm": 9.0,
+      "pattern": "four cardinal holes, 9 mm between opposite holes"
+    }
+  ],
+  "joint_rigid_geometry_checks": [
+    {
+      "arm": "Arm_NE",
+      "part": "Center_Body",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "rigid_translation_only": true
+    },
+    {
+      "arm": "Arm_NE",
+      "part": "Arm_NE",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "rigid_translation_only": true
+    },
+    {
+      "arm": "Arm_NW",
+      "part": "Center_Body",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "rigid_translation_only": true
+    },
+    {
+      "arm": "Arm_NW",
+      "part": "Arm_NW",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "rigid_translation_only": true
+    },
+    {
+      "arm": "Arm_SW",
+      "part": "Center_Body",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "rigid_translation_only": true
+    },
+    {
+      "arm": "Arm_SW",
+      "part": "Arm_SW",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "rigid_translation_only": true
+    },
+    {
+      "arm": "Arm_SE",
+      "part": "Center_Body",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "rigid_translation_only": true
+    },
+    {
+      "arm": "Arm_SE",
+      "part": "Arm_SE",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "rigid_translation_only": true
+    }
+  ],
+  "aligned_M3_axes": [
+    {
+      "arm": "Arm_NE",
+      "old_r_mm": 43,
+      "new_r_mm": 60.400000000000006,
+      "z_mm": -1,
+      "bore_core_mm": 3.4,
+      "clear_axis_samples": 35,
+      "direction": [
+        -0.7192606115842701,
+        0.6947403634620791,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_NE",
+      "old_r_mm": 53,
+      "new_r_mm": 70.4,
+      "z_mm": -1,
+      "bore_core_mm": 3.4,
+      "clear_axis_samples": 35,
+      "direction": [
+        -0.7192606115842701,
+        0.6947403634620791,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_NW",
+      "old_r_mm": 43,
+      "new_r_mm": 60.400000000000006,
+      "z_mm": -1,
+      "bore_core_mm": 3.4,
+      "clear_axis_samples": 35,
+      "direction": [
+        -0.7192606115842701,
+        -0.6947403634620791,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_NW",
+      "old_r_mm": 53,
+      "new_r_mm": 70.4,
+      "z_mm": -1,
+      "bore_core_mm": 3.4,
+      "clear_axis_samples": 35,
+      "direction": [
+        -0.7192606115842701,
+        -0.6947403634620791,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_SW",
+      "old_r_mm": 43,
+      "new_r_mm": 60.400000000000006,
+      "z_mm": -1,
+      "bore_core_mm": 3.4,
+      "clear_axis_samples": 35,
+      "direction": [
+        0.7192606115842701,
+        -0.6947403634620791,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_SW",
+      "old_r_mm": 53,
+      "new_r_mm": 70.4,
+      "z_mm": -1,
+      "bore_core_mm": 3.4,
+      "clear_axis_samples": 35,
+      "direction": [
+        0.7192606115842701,
+        -0.6947403634620791,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_SE",
+      "old_r_mm": 43,
+      "new_r_mm": 60.400000000000006,
+      "z_mm": -1,
+      "bore_core_mm": 3.4,
+      "clear_axis_samples": 35,
+      "direction": [
+        0.7192606115842701,
+        0.6947403634620791,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_SE",
+      "old_r_mm": 53,
+      "new_r_mm": 70.4,
+      "z_mm": -1,
+      "bore_core_mm": 3.4,
+      "clear_axis_samples": 35,
+      "direction": [
+        0.7192606115842701,
+        0.6947403634620791,
+        0
+      ]
+    }
+  ],
+  "hardware_clearance_checks": [
+    {
+      "arm": "Arm_NE",
+      "r_mm": 60.400000000000006,
+      "element": "head",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 60.400000000000006,
+      "element": "washer",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 60.400000000000006,
+      "element": "nut",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 60.400000000000006,
+      "element": "shaft",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 70.4,
+      "element": "head",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 70.4,
+      "element": "washer",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 70.4,
+      "element": "nut",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 70.4,
+      "element": "shaft",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 60.400000000000006,
+      "element": "head",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 60.400000000000006,
+      "element": "washer",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 60.400000000000006,
+      "element": "nut",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 60.400000000000006,
+      "element": "shaft",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 70.4,
+      "element": "head",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 70.4,
+      "element": "washer",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 70.4,
+      "element": "nut",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 70.4,
+      "element": "shaft",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 60.400000000000006,
+      "element": "head",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 60.400000000000006,
+      "element": "washer",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 60.400000000000006,
+      "element": "nut",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 60.400000000000006,
+      "element": "shaft",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 70.4,
+      "element": "head",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 70.4,
+      "element": "washer",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 70.4,
+      "element": "nut",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 70.4,
+      "element": "shaft",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 60.400000000000006,
+      "element": "head",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 60.400000000000006,
+      "element": "washer",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 60.400000000000006,
+      "element": "nut",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 60.400000000000006,
+      "element": "shaft",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 70.4,
+      "element": "head",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 70.4,
+      "element": "washer",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 70.4,
+      "element": "nut",
+      "interference_cm3": 0
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 70.4,
+      "element": "shaft",
+      "interference_cm3": 0
+    }
+  ],
+  "joint_kinematic_checks": [
+    [
+      "Arm_NE",
+      "vertical_0.5_mm",
+      0.0034364999999999795
+    ],
+    [
+      "Arm_NE",
+      "lateral_0.5_mm",
+      0.035258368488492474
+    ],
+    [
+      "Arm_NE",
+      "radial_twist_4_degrees",
+      0.002742902592357188
+    ],
+    [
+      "Arm_NW",
+      "vertical_0.5_mm",
+      0.003436499999999962
+    ],
+    [
+      "Arm_NW",
+      "lateral_0.5_mm",
+      0.03525836848849212
+    ],
+    [
+      "Arm_NW",
+      "radial_twist_4_degrees",
+      0.002742902592357179
+    ],
+    [
+      "Arm_SW",
+      "vertical_0.5_mm",
+      0.0034364999999999795
+    ],
+    [
+      "Arm_SW",
+      "lateral_0.5_mm",
+      0.03525836848849156
+    ],
+    [
+      "Arm_SW",
+      "radial_twist_4_degrees",
+      0.002742902592357185
+    ],
+    [
+      "Arm_SE",
+      "vertical_0.5_mm",
+      0.003436499999999962
+    ],
+    [
+      "Arm_SE",
+      "lateral_0.5_mm",
+      0.03525836848849098
+    ],
+    [
+      "Arm_SE",
+      "radial_twist_4_degrees",
+      0.0027429025923571783
+    ]
+  ],
+  "pairwise_interference_cm3": [
+    [
+      "Center_Body",
+      "Arm_NE",
+      0
+    ],
+    [
+      "Center_Body",
+      "Arm_NW",
+      0
+    ],
+    [
+      "Center_Body",
+      "Arm_SW",
+      0
+    ],
+    [
+      "Center_Body",
+      "Arm_SE",
+      0
+    ],
+    [
+      "Arm_NE",
+      "Arm_NW",
+      0
+    ],
+    [
+      "Arm_NE",
+      "Arm_SW",
+      0
+    ],
+    [
+      "Arm_NE",
+      "Arm_SE",
+      0
+    ],
+    [
+      "Arm_NW",
+      "Arm_SW",
+      0
+    ],
+    [
+      "Arm_NW",
+      "Arm_SE",
+      0
+    ],
+    [
+      "Arm_SW",
+      "Arm_SE",
+      0
+    ]
+  ],
+  "parts": [
+    {
+      "component": "Center_Body",
+      "file": "Center_Body_175x.stl",
+      "volume_cm3": 64.05285410789044,
+      "solid": true,
+      "lumps": 1,
+      "faces": 396,
+      "edges": 1198,
+      "bbox_mm": [
+        [
+          -57.59806283902673,
+          -104.0,
+          -5.0
+        ],
+        [
+          57.59806283902673,
+          104.0,
+          4.0
+        ]
+      ],
+      "print_dimensions_mm": [
+        115.19612567805346,
+        208.0,
+        9.0
+      ],
+      "fits_220_with_5mm_brim": true
+    },
+    {
+      "component": "Arm_NE",
+      "file": "Front_Right_Arm_175x.stl",
+      "volume_cm3": 16.422070060123033,
+      "solid": true,
+      "lumps": 1,
+      "faces": 87,
+      "edges": 233,
+      "bbox_mm": [
+        [
+          35.05496405708838,
+          36.56418532900923,
+          -5.000000000000002
+        ],
+        [
+          187.9917178093304,
+          191.56974533415845,
+          3.0000000000000018
+        ]
+      ],
+      "print_dimensions_mm": [
+        198.80472606721582,
+        33.57493640142163,
+        8.000000000000005
+      ],
+      "fits_220_with_5mm_brim": true
+    },
+    {
+      "component": "Arm_NW",
+      "file": "Front_Left_Arm_175x.stl",
+      "volume_cm3": 16.422070060123076,
+      "solid": true,
+      "lumps": 1,
+      "faces": 87,
+      "edges": 233,
+      "bbox_mm": [
+        [
+          -187.9917178093304,
+          36.56418532900923,
+          -5.0
+        ],
+        [
+          -35.054964057088384,
+          191.56974533415845,
+          3.0000000000000018
+        ]
+      ],
+      "print_dimensions_mm": [
+        198.80472606721582,
+        33.57493640142163,
+        8.000000000000004
+      ],
+      "fits_220_with_5mm_brim": true
+    },
+    {
+      "component": "Arm_SW",
+      "file": "Rear_Left_Arm_175x.stl",
+      "volume_cm3": 16.422070060123065,
+      "solid": true,
+      "lumps": 1,
+      "faces": 87,
+      "edges": 233,
+      "bbox_mm": [
+        [
+          -187.9917178093304,
+          -191.56974533415845,
+          -5.000000000000002
+        ],
+        [
+          -35.054964057088384,
+          -36.56418532900922,
+          3.0000000000000018
+        ]
+      ],
+      "print_dimensions_mm": [
+        198.80472606721582,
+        33.57493640142163,
+        8.000000000000005
+      ],
+      "fits_220_with_5mm_brim": true
+    },
+    {
+      "component": "Arm_SE",
+      "file": "Rear_Right_Arm_175x.stl",
+      "volume_cm3": 16.42207006012304,
+      "solid": true,
+      "lumps": 1,
+      "faces": 87,
+      "edges": 233,
+      "bbox_mm": [
+        [
+          35.05496405708838,
+          -191.56974533415845,
+          -5.0
+        ],
+        [
+          187.9917178093304,
+          -36.56418532900922,
+          3.0000000000000018
+        ]
+      ],
+      "print_dimensions_mm": [
+        198.80472606721582,
+        33.57493640142163,
+        8.000000000000004
+      ],
+      "fits_220_with_5mm_brim": true
+    }
+  ],
+  "component_feature_health": [
+    [
+      "Center_Body",
+      "Center_Body - keyed modular geometry",
+      "0"
+    ],
+    [
+      "Center_Body",
+      "Center fork upper edges R0.4",
+      "0"
+    ],
+    [
+      "Center_Body",
+      "Center_Body - 1.75 footprint, locked hardware",
+      "0"
+    ],
+    [
+      "Center_Body",
+      "Hide prior modular body after locked-interface enlargement",
+      "0"
+    ],
+    [
+      "Arm_NE",
+      "Arm_NE - keyed modular geometry",
+      "0"
+    ],
+    [
+      "Arm_NE",
+      "Arm_NE shoulder stress relief R0.4",
+      "0"
+    ],
+    [
+      "Arm_NE",
+      "Arm_NE upper taper blend R0.8",
+      "0"
+    ],
+    [
+      "Arm_NE",
+      "Arm_NE taper into original arm R0.3",
+      "0"
+    ],
+    [
+      "Arm_NE",
+      "Arm_NE - 1.75 footprint, locked hardware",
+      "0"
+    ],
+    [
+      "Arm_NE",
+      "Hide prior modular body after locked-interface enlargement",
+      "0"
+    ],
+    [
+      "Arm_NE",
+      "Enlarged shaft shallow-ramp blends R0.8",
+      "0"
+    ],
+    [
+      "Arm_NW",
+      "Arm_NW - keyed modular geometry",
+      "0"
+    ],
+    [
+      "Arm_NW",
+      "Arm_NW shoulder stress relief R0.4",
+      "0"
+    ],
+    [
+      "Arm_NW",
+      "Arm_NW upper taper blend R0.8",
+      "0"
+    ],
+    [
+      "Arm_NW",
+      "Arm_NW taper into original arm R0.3",
+      "0"
+    ],
+    [
+      "Arm_NW",
+      "Arm_NW - 1.75 footprint, locked hardware",
+      "0"
+    ],
+    [
+      "Arm_NW",
+      "Hide prior modular body after locked-interface enlargement",
+      "0"
+    ],
+    [
+      "Arm_NW",
+      "Enlarged shaft shallow-ramp blends R0.8",
+      "0"
+    ],
+    [
+      "Arm_SW",
+      "Arm_SW - keyed modular geometry",
+      "0"
+    ],
+    [
+      "Arm_SW",
+      "Arm_SW shoulder stress relief R0.4",
+      "0"
+    ],
+    [
+      "Arm_SW",
+      "Arm_SW upper taper blend R0.8",
+      "0"
+    ],
+    [
+      "Arm_SW",
+      "Arm_SW taper into original arm R0.3",
+      "0"
+    ],
+    [
+      "Arm_SW",
+      "Arm_SW - 1.75 footprint, locked hardware",
+      "0"
+    ],
+    [
+      "Arm_SW",
+      "Hide prior modular body after locked-interface enlargement",
+      "0"
+    ],
+    [
+      "Arm_SW",
+      "Enlarged shaft shallow-ramp blends R0.8",
+      "0"
+    ],
+    [
+      "Arm_SE",
+      "Arm_SE - keyed modular geometry",
+      "0"
+    ],
+    [
+      "Arm_SE",
+      "Arm_SE shoulder stress relief R0.4",
+      "0"
+    ],
+    [
+      "Arm_SE",
+      "Arm_SE upper taper blend R0.8",
+      "0"
+    ],
+    [
+      "Arm_SE",
+      "Arm_SE taper into original arm R0.3",
+      "0"
+    ],
+    [
+      "Arm_SE",
+      "Arm_SE - 1.75 footprint, locked hardware",
+      "0"
+    ],
+    [
+      "Arm_SE",
+      "Hide prior modular body after locked-interface enlargement",
+      "0"
+    ],
+    [
+      "Arm_SE",
+      "Enlarged shaft shallow-ramp blends R0.8",
+      "0"
+    ]
+  ],
+  "arm_shaft_thickness_old_new_mm": [
+    5,
+    7
+  ],
+  "arm_joint_thickness_old_new_mm": [
+    8,
+    8
+  ],
+  "center_deck_thickness_old_new_mm": [
+    4,
+    4
+  ],
+  "center_max_thickness_old_new_mm": [
+    9,
+    9
+  ],
+  "unchanged_joint_spec_mm": {
+    "tongue_width": 8.9,
+    "slot_width": 9.3,
+    "side_clearance_each": 0.2,
+    "outer_grip_width": 14.5,
+    "key_diamond_half_diagonal": 1.0,
+    "groove_diamond_half_diagonal": 1.2,
+    "bolt_spacing": 10,
+    "bore_core": 3.4,
+    "joint_height": 8,
+    "fork_outer_wall_beyond_key_groove": 1.6,
+    "bore_roof_and_floor_ligament": 1.595836943965738
+  },
+  "unchanged_hardware": {
+    "screws": "8 M3 x 0.5 x 20 mm button head",
+    "nuts": "8 M3 x 0.5 nyloc, 5.5 AF, <=4 mm high",
+    "washers": "8 M3 washers, 7 OD, 3.2 ID, 0.5 thick",
+    "grip_mm": 14.5,
+    "thread_protrusion_nominal_mm": 1.0
+  },
+  "solid_volumes_cm3": {
+    "old": 71.73512412721395,
+    "new": 129.74113434838264
+  },
+  "component_clearance_limit": "No motors, PCB board, ESC, battery or wiring envelopes exist in the source CAD. Mounting seats/patterns and hardware joints are preserved and tested. Actual component fit and flight strength are unverified."
+}

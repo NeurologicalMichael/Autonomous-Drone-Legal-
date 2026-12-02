@@ -1,0 +1,36 @@
+{
+  "name": "Drone_Modular_175x_Clean_Joints_MASTER",
+  "creation_id": "08c40e5b-8fd1-4040-8d46-c6a367670a65",
+  "file_id": "urn:adsk.wipprod:dm.lineage:hIM289T5RRShnJDOf3Lpcg",
+  "folder": "Default Project",
+  "is_complete": true,
+  "is_modified": false,
+  "original_unchanged": true,
+  "parts": [
+    [
+      "Center_Body",
+      1,
+      true
+    ],
+    [
+      "Arm_NE",
+      1,
+      true
+    ],
+    [
+      "Arm_NW",
+      1,
+      true
+    ],
+    [
+      "Arm_SW",
+      1,
+      true
+    ],
+    [
+      "Arm_SE",
+      1,
+      true
+    ]
+  ]
+}

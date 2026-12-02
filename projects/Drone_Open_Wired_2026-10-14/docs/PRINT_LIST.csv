@@ -1,0 +1,11 @@
+﻿file,quantity,label,size_mm,notes,watertight,connected_components
+KEEP_EXISTING_Center_Body_175x_Print_Fix.stl,1,KEEP corrected Print_Fix body; reprint only an older failed body,115.20 × 208.00 × 9.00,Supplied orientation; 100% scale. Electronics deck down; all eight fork landing faces must touch the bed.,True,1
+KEEP_EXISTING_ESC_20mm_Adapter_35x38.stl,1,KEEP EXISTING if already printed correctly,45.00 × 44.00 × 2.00,Supplied orientation; 100% scale.,True,1
+KEEP_EXISTING_Front_Left_Arm_175x_Clean.stl,1,KEEP EXISTING if already printed correctly,198.80 × 33.57 × 8.00,Supplied orientation; 100% scale.,True,1
+KEEP_EXISTING_Front_Right_Arm_175x_Clean.stl,1,KEEP EXISTING if already printed correctly,198.80 × 33.57 × 8.00,Supplied orientation; 100% scale.,True,1
+KEEP_EXISTING_Rear_Left_Arm_175x_Clean.stl,1,KEEP EXISTING if already printed correctly,198.80 × 33.57 × 8.00,Supplied orientation; 100% scale.,True,1
+KEEP_EXISTING_Rear_Right_Arm_175x_Clean.stl,1,KEEP EXISTING if already printed correctly,198.80 × 33.57 × 8.00,Supplied orientation; 100% scale.,True,1
+NEW_PRINT_Camera_Edge_Retainer.stl,1,NEW PRINT,26.00 × 8.50 × 25.48,Supplied orientation; 100% scale. Already flipped for printing; top bridge down.,True,1
+NEW_PRINT_Camera_Rigid_Cradle.stl,1,NEW PRINT,38.00 × 18.00 × 30.50,Supplied orientation; 100% scale. Base down. Check the two small front ledges; use local support if needed.,True,1
+NEW_PRINT_Electronics_Carrier.stl,1,NEW PRINT / REPRINT only if you printed the previous guarded carrier,122.00 × 204.00 × 27.50,Supplied orientation; 100% scale. Base down; inspect the seven-mm GPS bridges and underside receiver tie channels.,True,1
+NEW_PRINT_QTY4_Motor_Pilot_Clearance_Ring.stl,4,NEW PRINT,20.00 × 20.00 × 3.00,Supplied orientation; 100% scale. Flat; 100% infill. Confirm pilot and screw depth on actual motor.,True,1

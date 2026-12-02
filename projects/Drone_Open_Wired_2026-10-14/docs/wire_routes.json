@@ -1,0 +1,1745 @@
+{
+  "units": "mm",
+  "color_is_not_pin_order": true,
+  "routes": [
+    {
+      "id": "Phase_front_right_1",
+      "label": "Motor front_right phase 1",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.63158184250193,
+      "points_mm": [
+        [
+          14.43852122316854,
+          8.610519273075841,
+          36.8
+        ],
+        [
+          26.43852122316854,
+          23.61051927307584,
+          31.0
+        ],
+        [
+          39.43852122316854,
+          40.610519273075845,
+          15.0
+        ],
+        [
+          59.43852122316854,
+          59.610519273075845,
+          6.1
+        ],
+        [
+          105.43852122316854,
+          106.61051927307584,
+          5.5
+        ],
+        [
+          150.43852122316855,
+          152.61051927307585,
+          5.5
+        ],
+        [
+          161.29109050502393,
+          164.10494394134966,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel front_right \u2192 motor arbitrary phase 1",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_front_right_2",
+      "label": "Motor front_right phase 2",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.63158184250258,
+      "points_mm": [
+        [
+          13.0,
+          10.0,
+          36.8
+        ],
+        [
+          25.0,
+          25.0,
+          31.0
+        ],
+        [
+          38.0,
+          42.0,
+          15.0
+        ],
+        [
+          58.0,
+          61.0,
+          6.1
+        ],
+        [
+          104.0,
+          108.0,
+          5.5
+        ],
+        [
+          149.0,
+          154.0,
+          5.5
+        ],
+        [
+          159.85256928185538,
+          165.4944246682738,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel front_right \u2192 motor arbitrary phase 2",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_front_right_3",
+      "label": "Motor front_right phase 3",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.6315818425002,
+      "points_mm": [
+        [
+          11.56147877683146,
+          11.389480726924159,
+          36.8
+        ],
+        [
+          23.56147877683146,
+          26.38948072692416,
+          31.0
+        ],
+        [
+          36.56147877683146,
+          43.389480726924155,
+          15.0
+        ],
+        [
+          56.56147877683146,
+          62.389480726924155,
+          6.1
+        ],
+        [
+          102.56147877683146,
+          109.38948072692416,
+          5.5
+        ],
+        [
+          147.56147877683145,
+          155.38948072692415,
+          5.5
+        ],
+        [
+          158.41404805868683,
+          166.88390539519796,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel front_right \u2192 motor arbitrary phase 3",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_front_left_1",
+      "label": "Motor front_left phase 1",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.63158184250008,
+      "points_mm": [
+        [
+          -11.56147877683146,
+          11.389480726924159,
+          36.8
+        ],
+        [
+          -23.56147877683146,
+          26.38948072692416,
+          31.0
+        ],
+        [
+          -36.56147877683146,
+          43.389480726924155,
+          15.0
+        ],
+        [
+          -56.56147877683146,
+          62.389480726924155,
+          6.1
+        ],
+        [
+          -102.56147877683146,
+          109.38948072692416,
+          5.5
+        ],
+        [
+          -147.56147877683145,
+          155.38948072692415,
+          5.5
+        ],
+        [
+          -158.41404805868683,
+          166.88390539519796,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel front_left \u2192 motor arbitrary phase 1",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_front_left_2",
+      "label": "Motor front_left phase 2",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.631581842501,
+      "points_mm": [
+        [
+          -13.0,
+          10.0,
+          36.8
+        ],
+        [
+          -25.0,
+          25.0,
+          31.0
+        ],
+        [
+          -38.0,
+          42.0,
+          15.0
+        ],
+        [
+          -58.0,
+          61.0,
+          6.1
+        ],
+        [
+          -104.0,
+          108.0,
+          5.5
+        ],
+        [
+          -149.0,
+          154.0,
+          5.5
+        ],
+        [
+          -159.85256928185538,
+          165.4944246682738,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel front_left \u2192 motor arbitrary phase 2",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_front_left_3",
+      "label": "Motor front_left phase 3",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.63158184250196,
+      "points_mm": [
+        [
+          -14.43852122316854,
+          8.610519273075841,
+          36.8
+        ],
+        [
+          -26.43852122316854,
+          23.61051927307584,
+          31.0
+        ],
+        [
+          -39.43852122316854,
+          40.610519273075845,
+          15.0
+        ],
+        [
+          -59.43852122316854,
+          59.610519273075845,
+          6.1
+        ],
+        [
+          -105.43852122316854,
+          106.61051927307584,
+          5.5
+        ],
+        [
+          -150.43852122316855,
+          152.61051927307585,
+          5.5
+        ],
+        [
+          -161.29109050502393,
+          164.10494394134966,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel front_left \u2192 motor arbitrary phase 3",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_rear_left_1",
+      "label": "Motor rear_left phase 1",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.63158184250193,
+      "points_mm": [
+        [
+          -14.43852122316854,
+          -8.610519273075841,
+          36.8
+        ],
+        [
+          -26.43852122316854,
+          -23.61051927307584,
+          31.0
+        ],
+        [
+          -39.43852122316854,
+          -40.610519273075845,
+          15.0
+        ],
+        [
+          -59.43852122316854,
+          -59.610519273075845,
+          6.1
+        ],
+        [
+          -105.43852122316854,
+          -106.61051927307584,
+          5.5
+        ],
+        [
+          -150.43852122316855,
+          -152.61051927307585,
+          5.5
+        ],
+        [
+          -161.29109050502393,
+          -164.10494394134966,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel rear_left \u2192 motor arbitrary phase 1",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_rear_left_2",
+      "label": "Motor rear_left phase 2",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.63158184250258,
+      "points_mm": [
+        [
+          -13.0,
+          -10.0,
+          36.8
+        ],
+        [
+          -25.0,
+          -25.0,
+          31.0
+        ],
+        [
+          -38.0,
+          -42.0,
+          15.0
+        ],
+        [
+          -58.0,
+          -61.0,
+          6.1
+        ],
+        [
+          -104.0,
+          -108.0,
+          5.5
+        ],
+        [
+          -149.0,
+          -154.0,
+          5.5
+        ],
+        [
+          -159.85256928185538,
+          -165.4944246682738,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel rear_left \u2192 motor arbitrary phase 2",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_rear_left_3",
+      "label": "Motor rear_left phase 3",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.6315818425002,
+      "points_mm": [
+        [
+          -11.56147877683146,
+          -11.389480726924159,
+          36.8
+        ],
+        [
+          -23.56147877683146,
+          -26.38948072692416,
+          31.0
+        ],
+        [
+          -36.56147877683146,
+          -43.389480726924155,
+          15.0
+        ],
+        [
+          -56.56147877683146,
+          -62.389480726924155,
+          6.1
+        ],
+        [
+          -102.56147877683146,
+          -109.38948072692416,
+          5.5
+        ],
+        [
+          -147.56147877683145,
+          -155.38948072692415,
+          5.5
+        ],
+        [
+          -158.41404805868683,
+          -166.88390539519796,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel rear_left \u2192 motor arbitrary phase 3",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_rear_right_1",
+      "label": "Motor rear_right phase 1",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.63158184250008,
+      "points_mm": [
+        [
+          11.56147877683146,
+          -11.389480726924159,
+          36.8
+        ],
+        [
+          23.56147877683146,
+          -26.38948072692416,
+          31.0
+        ],
+        [
+          36.56147877683146,
+          -43.389480726924155,
+          15.0
+        ],
+        [
+          56.56147877683146,
+          -62.389480726924155,
+          6.1
+        ],
+        [
+          102.56147877683146,
+          -109.38948072692416,
+          5.5
+        ],
+        [
+          147.56147877683145,
+          -155.38948072692415,
+          5.5
+        ],
+        [
+          158.41404805868683,
+          -166.88390539519796,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel rear_right \u2192 motor arbitrary phase 1",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_rear_right_2",
+      "label": "Motor rear_right phase 2",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.631581842501,
+      "points_mm": [
+        [
+          13.0,
+          -10.0,
+          36.8
+        ],
+        [
+          25.0,
+          -25.0,
+          31.0
+        ],
+        [
+          38.0,
+          -42.0,
+          15.0
+        ],
+        [
+          58.0,
+          -61.0,
+          6.1
+        ],
+        [
+          104.0,
+          -108.0,
+          5.5
+        ],
+        [
+          149.0,
+          -154.0,
+          5.5
+        ],
+        [
+          159.85256928185538,
+          -165.4944246682738,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel rear_right \u2192 motor arbitrary phase 2",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Phase_rear_right_3",
+      "label": "Motor rear_right phase 3",
+      "od_mm": 1.8,
+      "minimum_bend_radius_mm": 6.999999999999999,
+      "length_mm": 221.63158184250196,
+      "points_mm": [
+        [
+          14.43852122316854,
+          -8.610519273075841,
+          36.8
+        ],
+        [
+          26.43852122316854,
+          -23.61051927307584,
+          31.0
+        ],
+        [
+          39.43852122316854,
+          -40.610519273075845,
+          15.0
+        ],
+        [
+          59.43852122316854,
+          -59.610519273075845,
+          6.1
+        ],
+        [
+          105.43852122316854,
+          -106.61051927307584,
+          5.5
+        ],
+        [
+          150.43852122316855,
+          -152.61051927307585,
+          5.5
+        ],
+        [
+          161.29109050502393,
+          -164.10494394134966,
+          5.3
+        ]
+      ],
+      "logical_connection": "ESC verified channel rear_right \u2192 motor arbitrary phase 3",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Battery_to_XT60_BATp",
+      "label": "Battery to XT60 / BATp",
+      "od_mm": 3.0,
+      "minimum_bend_radius_mm": 7.241474537845816,
+      "length_mm": 47.4119900178421,
+      "points_mm": [
+        [
+          -17.0,
+          97.5,
+          24.0
+        ],
+        [
+          -30.0,
+          98.5,
+          24.0
+        ],
+        [
+          -36.0,
+          81.0,
+          23.0
+        ],
+        [
+          -35.0,
+          63.5,
+          22.0
+        ]
+      ],
+      "logical_connection": "Battery + \u2192 XT60 +",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Battery_to_XT60_BATm",
+      "label": "Battery to XT60 / BATm",
+      "od_mm": 3.0,
+      "minimum_bend_radius_mm": 7.241474537845816,
+      "length_mm": 47.411990017842086,
+      "points_mm": [
+        [
+          -13.0,
+          97.5,
+          24.0
+        ],
+        [
+          -26.0,
+          98.5,
+          24.0
+        ],
+        [
+          -32.0,
+          81.0,
+          23.0
+        ],
+        [
+          -31.0,
+          63.5,
+          22.0
+        ]
+      ],
+      "logical_connection": "Battery - \u2192 XT60 -",
+      "pin_order_verified": false
+    },
+    {
+      "id": "XT60_to_ESC_BATp",
+      "label": "XT60 to ESC / BATp",
+      "od_mm": 3.0,
+      "minimum_bend_radius_mm": 7.0,
+      "length_mm": 58.094324287559736,
+      "points_mm": [
+        [
+          -33.0,
+          49.5,
+          20.0
+        ],
+        [
+          -32.0,
+          34.0,
+          25.0
+        ],
+        [
+          -26.0,
+          18.0,
+          36.0
+        ],
+        [
+          -14.0,
+          0.0,
+          35.0
+        ]
+      ],
+      "logical_connection": "XT60 + \u2192 ESC BAT+",
+      "pin_order_verified": false
+    },
+    {
+      "id": "XT60_to_ESC_BATm",
+      "label": "XT60 to ESC / BATm",
+      "od_mm": 3.0,
+      "minimum_bend_radius_mm": 7.0,
+      "length_mm": 58.09432428755966,
+      "points_mm": [
+        [
+          -33.0,
+          49.5,
+          24.0
+        ],
+        [
+          -32.0,
+          34.0,
+          29.0
+        ],
+        [
+          -26.0,
+          18.0,
+          40.0
+        ],
+        [
+          -14.0,
+          0.0,
+          39.0
+        ]
+      ],
+      "logical_connection": "XT60 - \u2192 ESC BAT-",
+      "pin_order_verified": false
+    },
+    {
+      "id": "ESC_capacitor_plus",
+      "label": "ESC capacitor / plus",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 1.2900000000000003,
+      "length_mm": 14.411266412313267,
+      "points_mm": [
+        [
+          17.35,
+          -15.0,
+          34.0
+        ],
+        [
+          19.35,
+          -18.0,
+          32.0
+        ],
+        [
+          17.35,
+          -20.0,
+          33.0
+        ],
+        [
+          12.35,
+          -14.0,
+          36.0
+        ]
+      ],
+      "logical_connection": "ESC capacitor + \u2192 ESC BAT+",
+      "pin_order_verified": false
+    },
+    {
+      "id": "ESC_capacitor_minus",
+      "label": "ESC capacitor / minus",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 1.2900000000000003,
+      "length_mm": 14.411266412313267,
+      "points_mm": [
+        [
+          18.65,
+          -15.0,
+          34.0
+        ],
+        [
+          20.65,
+          -18.0,
+          32.0
+        ],
+        [
+          18.65,
+          -20.0,
+          33.0
+        ],
+        [
+          13.65,
+          -14.0,
+          36.0
+        ]
+      ],
+      "logical_connection": "ESC capacitor - \u2192 ESC BAT-",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Flight_Buck_Input_VIN",
+      "label": "Flight Buck Input / VIN",
+      "od_mm": 1.5,
+      "minimum_bend_radius_mm": 5.0,
+      "length_mm": 146.24648175011038,
+      "points_mm": [
+        [
+          -28.0,
+          22.0,
+          35.1
+        ],
+        [
+          -31.0,
+          -2.0,
+          27.1
+        ],
+        [
+          -30.0,
+          -34.0,
+          24.1
+        ],
+        [
+          28.0,
+          -34.0,
+          24.1
+        ],
+        [
+          43.0,
+          -25.0,
+          14.1
+        ],
+        [
+          43.0,
+          -13.0,
+          9.1
+        ]
+      ],
+      "logical_connection": "Battery + branch \u2192 Pololu VIN",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Flight_Buck_Input_GND",
+      "label": "Flight Buck Input / GND",
+      "od_mm": 1.5,
+      "minimum_bend_radius_mm": 5.0,
+      "length_mm": 146.24648175011038,
+      "points_mm": [
+        [
+          -28.0,
+          22.0,
+          36.9
+        ],
+        [
+          -31.0,
+          -2.0,
+          28.9
+        ],
+        [
+          -30.0,
+          -34.0,
+          25.9
+        ],
+        [
+          28.0,
+          -34.0,
+          25.9
+        ],
+        [
+          43.0,
+          -25.0,
+          15.9
+        ],
+        [
+          43.0,
+          -13.0,
+          10.9
+        ]
+      ],
+      "logical_connection": "Battery - branch \u2192 Pololu GND",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Flight_Buck_Output_5V",
+      "label": "Flight Buck Output / 5V",
+      "od_mm": 1.0,
+      "minimum_bend_radius_mm": 4.0,
+      "length_mm": 112.14053976775543,
+      "points_mm": [
+        [
+          35.0,
+          -12.0,
+          9.4
+        ],
+        [
+          29.0,
+          -22.0,
+          20.4
+        ],
+        [
+          26.0,
+          -27.0,
+          23.4
+        ],
+        [
+          -23.0,
+          -27.0,
+          23.4
+        ],
+        [
+          -27.0,
+          3.0,
+          23.4
+        ],
+        [
+          -18.0,
+          11.0,
+          20.4
+        ]
+      ],
+      "logical_connection": "Pololu 5V \u2192 J6.1",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Flight_Buck_Output_GND",
+      "label": "Flight Buck Output / GND",
+      "od_mm": 1.0,
+      "minimum_bend_radius_mm": 4.0,
+      "length_mm": 112.14053976775548,
+      "points_mm": [
+        [
+          35.0,
+          -12.0,
+          10.6
+        ],
+        [
+          29.0,
+          -22.0,
+          21.6
+        ],
+        [
+          26.0,
+          -27.0,
+          24.6
+        ],
+        [
+          -23.0,
+          -27.0,
+          24.6
+        ],
+        [
+          -27.0,
+          3.0,
+          24.6
+        ],
+        [
+          -18.0,
+          11.0,
+          21.6
+        ]
+      ],
+      "logical_connection": "Common GND \u2192 J6.2",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Battery_Sense",
+      "label": "Battery voltage sensing",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 3.0,
+      "length_mm": 24.646590707415648,
+      "points_mm": [
+        [
+          -28,
+          23,
+          34
+        ],
+        [
+          -28,
+          14,
+          25
+        ],
+        [
+          -23,
+          11,
+          22
+        ],
+        [
+          -17.5,
+          11,
+          21
+        ]
+      ],
+      "logical_connection": "Battery + \u2192 J6.3 BAT_RAW; sensing only",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Camera_Buck_Input_VIN",
+      "label": "Camera Buck Input / VIN",
+      "od_mm": 1.5,
+      "minimum_bend_radius_mm": 5.0,
+      "length_mm": 137.028485818301,
+      "points_mm": [
+        [
+          -29.0,
+          31.0,
+          27.1
+        ],
+        [
+          -25.0,
+          29.0,
+          16.1
+        ],
+        [
+          29.0,
+          29.0,
+          16.1
+        ],
+        [
+          57.0,
+          47.0,
+          12.1
+        ],
+        [
+          57.0,
+          79.0,
+          9.1
+        ],
+        [
+          50.0,
+          82.0,
+          8.1
+        ]
+      ],
+      "logical_connection": "Battery + branch \u2192 camera BEC VIN",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Camera_Buck_Input_GND",
+      "label": "Camera Buck Input / GND",
+      "od_mm": 1.5,
+      "minimum_bend_radius_mm": 5.0,
+      "length_mm": 137.02848581830094,
+      "points_mm": [
+        [
+          -29.0,
+          31.0,
+          28.9
+        ],
+        [
+          -25.0,
+          29.0,
+          17.9
+        ],
+        [
+          29.0,
+          29.0,
+          17.9
+        ],
+        [
+          57.0,
+          47.0,
+          13.9
+        ],
+        [
+          57.0,
+          79.0,
+          10.9
+        ],
+        [
+          50.0,
+          82.0,
+          9.9
+        ]
+      ],
+      "logical_connection": "Battery - branch \u2192 camera BEC GND",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Camera_5V_5V",
+      "label": "Camera 5V / 5V",
+      "od_mm": 1.0,
+      "minimum_bend_radius_mm": 4.0,
+      "length_mm": 63.99732200102462,
+      "points_mm": [
+        [
+          45.0,
+          84.0,
+          7.75
+        ],
+        [
+          54.0,
+          88.0,
+          9.75
+        ],
+        [
+          50.0,
+          97.0,
+          13.75
+        ],
+        [
+          23.0,
+          109.0,
+          19.75
+        ],
+        [
+          8.5,
+          106.8,
+          21.75
+        ]
+      ],
+      "logical_connection": "Camera BEC 5V \u2192 SS14 anode; SS14 cathode \u2192 XIAO 5V pad",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Camera_5V_GND",
+      "label": "Camera 5V / GND",
+      "od_mm": 1.0,
+      "minimum_bend_radius_mm": 4.0,
+      "length_mm": 63.99732200102464,
+      "points_mm": [
+        [
+          45.0,
+          84.0,
+          12.25
+        ],
+        [
+          54.0,
+          88.0,
+          14.25
+        ],
+        [
+          50.0,
+          97.0,
+          18.25
+        ],
+        [
+          23.0,
+          109.0,
+          24.25
+        ],
+        [
+          8.5,
+          106.8,
+          26.25
+        ]
+      ],
+      "logical_connection": "Camera BEC GND \u2192 XIAO GND",
+      "pin_order_verified": false
+    },
+    {
+      "id": "FC_ESC_M1",
+      "label": "FC ESC / M1",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 3.0,
+      "length_mm": 34.96232510049918,
+      "points_mm": [
+        [
+          -1.8,
+          22.0,
+          21.0
+        ],
+        [
+          -1.8,
+          29.0,
+          24.0
+        ],
+        [
+          -1.8,
+          31.0,
+          33.0
+        ],
+        [
+          -1.8,
+          24.0,
+          39.0
+        ],
+        [
+          -1.8,
+          14.5,
+          37.0
+        ]
+      ],
+      "logical_connection": "J3.1 \u2192 verified ESC signal1",
+      "pin_order_verified": false
+    },
+    {
+      "id": "FC_ESC_M2",
+      "label": "FC ESC / M2",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 3.0,
+      "length_mm": 34.96232510049918,
+      "points_mm": [
+        [
+          -0.9,
+          22.0,
+          21.0
+        ],
+        [
+          -0.9,
+          29.0,
+          24.0
+        ],
+        [
+          -0.9,
+          31.0,
+          33.0
+        ],
+        [
+          -0.9,
+          24.0,
+          39.0
+        ],
+        [
+          -0.9,
+          14.5,
+          37.0
+        ]
+      ],
+      "logical_connection": "J3.2 \u2192 verified ESC signal2",
+      "pin_order_verified": false
+    },
+    {
+      "id": "FC_ESC_M3",
+      "label": "FC ESC / M3",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 3.0,
+      "length_mm": 34.96232510049918,
+      "points_mm": [
+        [
+          0.0,
+          22.0,
+          21.0
+        ],
+        [
+          0.0,
+          29.0,
+          24.0
+        ],
+        [
+          0.0,
+          31.0,
+          33.0
+        ],
+        [
+          0.0,
+          24.0,
+          39.0
+        ],
+        [
+          0.0,
+          14.5,
+          37.0
+        ]
+      ],
+      "logical_connection": "J3.3 \u2192 verified ESC signal3",
+      "pin_order_verified": false
+    },
+    {
+      "id": "FC_ESC_M4",
+      "label": "FC ESC / M4",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 3.0,
+      "length_mm": 34.96232510049918,
+      "points_mm": [
+        [
+          0.9,
+          22.0,
+          21.0
+        ],
+        [
+          0.9,
+          29.0,
+          24.0
+        ],
+        [
+          0.9,
+          31.0,
+          33.0
+        ],
+        [
+          0.9,
+          24.0,
+          39.0
+        ],
+        [
+          0.9,
+          14.5,
+          37.0
+        ]
+      ],
+      "logical_connection": "J3.4 \u2192 verified ESC signal4",
+      "pin_order_verified": false
+    },
+    {
+      "id": "FC_ESC_GND",
+      "label": "FC ESC / GND",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 3.0,
+      "length_mm": 34.96232510049917,
+      "points_mm": [
+        [
+          1.8,
+          22.0,
+          21.0
+        ],
+        [
+          1.8,
+          29.0,
+          24.0
+        ],
+        [
+          1.8,
+          31.0,
+          33.0
+        ],
+        [
+          1.8,
+          24.0,
+          39.0
+        ],
+        [
+          1.8,
+          14.5,
+          37.0
+        ]
+      ],
+      "logical_connection": "J3.5 \u2192 ESC signal GND",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Receiver_iBUS_5V",
+      "label": "Receiver iBUS / 5V",
+      "od_mm": 0.8,
+      "minimum_bend_radius_mm": 4.0,
+      "length_mm": 118.79944322849691,
+      "points_mm": [
+        [
+          -48.0,
+          -27.0,
+          14.0
+        ],
+        [
+          -48.0,
+          -35.0,
+          23.0
+        ],
+        [
+          -22.0,
+          -37.0,
+          24.0
+        ],
+        [
+          27.0,
+          -37.0,
+          24.0
+        ],
+        [
+          29.0,
+          -16.0,
+          24.0
+        ],
+        [
+          19.0,
+          -7.5,
+          20.0
+        ]
+      ],
+      "logical_connection": "J8.1 \u2192 receiver +5V",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Receiver_iBUS_GND",
+      "label": "Receiver iBUS / GND",
+      "od_mm": 0.8,
+      "minimum_bend_radius_mm": 4.0,
+      "length_mm": 118.79944322849693,
+      "points_mm": [
+        [
+          -48.0,
+          -27.0,
+          15.0
+        ],
+        [
+          -48.0,
+          -35.0,
+          24.0
+        ],
+        [
+          -22.0,
+          -37.0,
+          25.0
+        ],
+        [
+          27.0,
+          -37.0,
+          25.0
+        ],
+        [
+          29.0,
+          -16.0,
+          25.0
+        ],
+        [
+          19.0,
+          -7.5,
+          21.0
+        ]
+      ],
+      "logical_connection": "J8.2 \u2192 receiver GND",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Receiver_iBUS_iBUS",
+      "label": "Receiver iBUS / iBUS",
+      "od_mm": 0.8,
+      "minimum_bend_radius_mm": 4.0,
+      "length_mm": 118.79944322849694,
+      "points_mm": [
+        [
+          -48.0,
+          -27.0,
+          16.0
+        ],
+        [
+          -48.0,
+          -35.0,
+          25.0
+        ],
+        [
+          -22.0,
+          -37.0,
+          26.0
+        ],
+        [
+          27.0,
+          -37.0,
+          26.0
+        ],
+        [
+          29.0,
+          -16.0,
+          26.0
+        ],
+        [
+          19.0,
+          -7.5,
+          22.0
+        ]
+      ],
+      "logical_connection": "Receiver servo iBUS output \u2192 J8.3",
+      "pin_order_verified": false
+    },
+    {
+      "id": "GPS_UART_5V",
+      "label": "GPS UART / 5V",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 4.0,
+      "length_mm": 78.62457394660892,
+      "points_mm": [
+        [
+          -1.35,
+          -62.5,
+          33.0
+        ],
+        [
+          -1.35,
+          -52.0,
+          33.0
+        ],
+        [
+          -14.35,
+          -42.0,
+          27.0
+        ],
+        [
+          -28.35,
+          -29.0,
+          25.0
+        ],
+        [
+          -26.35,
+          -4.0,
+          25.5
+        ],
+        [
+          -20.35,
+          -2.0,
+          21.0
+        ]
+      ],
+      "logical_connection": "J4.1 \u2192 GPS 5V",
+      "pin_order_verified": false
+    },
+    {
+      "id": "GPS_UART_GND",
+      "label": "GPS UART / GND",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 4.0,
+      "length_mm": 78.62457394660898,
+      "points_mm": [
+        [
+          -0.45,
+          -62.5,
+          33.0
+        ],
+        [
+          -0.45,
+          -52.0,
+          33.0
+        ],
+        [
+          -13.45,
+          -42.0,
+          27.0
+        ],
+        [
+          -27.45,
+          -29.0,
+          25.0
+        ],
+        [
+          -25.45,
+          -4.0,
+          25.5
+        ],
+        [
+          -19.45,
+          -2.0,
+          21.0
+        ]
+      ],
+      "logical_connection": "J4.2 \u2192 GPS GND",
+      "pin_order_verified": false
+    },
+    {
+      "id": "GPS_UART_TX",
+      "label": "GPS UART / TX",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 4.0,
+      "length_mm": 78.62457394660899,
+      "points_mm": [
+        [
+          0.45,
+          -62.5,
+          33.0
+        ],
+        [
+          0.45,
+          -52.0,
+          33.0
+        ],
+        [
+          -12.55,
+          -42.0,
+          27.0
+        ],
+        [
+          -26.55,
+          -29.0,
+          25.0
+        ],
+        [
+          -24.55,
+          -4.0,
+          25.5
+        ],
+        [
+          -18.55,
+          -2.0,
+          21.0
+        ]
+      ],
+      "logical_connection": "GPS TX \u2192 J4.3",
+      "pin_order_verified": false
+    },
+    {
+      "id": "GPS_UART_RX",
+      "label": "GPS UART / RX",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 3.9999999999999996,
+      "length_mm": 78.62457394660879,
+      "points_mm": [
+        [
+          1.35,
+          -62.5,
+          33.0
+        ],
+        [
+          1.35,
+          -52.0,
+          33.0
+        ],
+        [
+          -11.65,
+          -42.0,
+          27.0
+        ],
+        [
+          -25.65,
+          -29.0,
+          25.0
+        ],
+        [
+          -23.65,
+          -4.0,
+          25.5
+        ],
+        [
+          -17.65,
+          -2.0,
+          21.0
+        ]
+      ],
+      "logical_connection": "J4.4 \u2192 GPS RX",
+      "pin_order_verified": false
+    },
+    {
+      "id": "GPS_Compass_SCL",
+      "label": "GPS Compass / SCL",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 3.746040850578729,
+      "length_mm": 72.68313567376914,
+      "points_mm": [
+        [
+          3.0,
+          -62.5,
+          32.55
+        ],
+        [
+          3.0,
+          -49.0,
+          31.55
+        ],
+        [
+          -14.0,
+          -39.0,
+          25.55
+        ],
+        [
+          -29.0,
+          -32.0,
+          24.55
+        ],
+        [
+          -23.0,
+          -24.0,
+          21.55
+        ],
+        [
+          -9.5,
+          -19.0,
+          20.55
+        ]
+      ],
+      "logical_connection": "GPS actual compass SCL \u2192 J9.3",
+      "pin_order_verified": false
+    },
+    {
+      "id": "GPS_Compass_SDA",
+      "label": "GPS Compass / SDA",
+      "od_mm": 0.75,
+      "minimum_bend_radius_mm": 3.746040850578729,
+      "length_mm": 72.68313567376914,
+      "points_mm": [
+        [
+          3.0,
+          -62.5,
+          33.45
+        ],
+        [
+          3.0,
+          -49.0,
+          32.45
+        ],
+        [
+          -14.0,
+          -39.0,
+          26.45
+        ],
+        [
+          -29.0,
+          -32.0,
+          25.45
+        ],
+        [
+          -23.0,
+          -24.0,
+          22.45
+        ],
+        [
+          -9.5,
+          -19.0,
+          21.45
+        ]
+      ],
+      "logical_connection": "GPS actual compass SDA \u2192 J9.4",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Receiver_Antenna_1",
+      "label": "Receiver antenna route 1",
+      "od_mm": 0.9,
+      "minimum_bend_radius_mm": 6.0,
+      "length_mm": 84.10550201593068,
+      "points_mm": [
+        [
+          -64,
+          -15,
+          19
+        ],
+        [
+          -72,
+          -20,
+          24
+        ],
+        [
+          -77,
+          -40,
+          30
+        ],
+        [
+          -99,
+          -53,
+          30
+        ],
+        [
+          -126,
+          -53,
+          30
+        ]
+      ],
+      "logical_connection": "Receiver integral coax antenna 1; representative route only",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Receiver_Antenna_2",
+      "label": "Receiver antenna route 2",
+      "od_mm": 0.9,
+      "minimum_bend_radius_mm": 6.0,
+      "length_mm": 58.930979620018604,
+      "points_mm": [
+        [
+          -64,
+          14,
+          19
+        ],
+        [
+          -72,
+          20,
+          27
+        ],
+        [
+          -84,
+          20,
+          33
+        ],
+        [
+          -85,
+          17,
+          44
+        ],
+        [
+          -85,
+          17,
+          66
+        ]
+      ],
+      "logical_connection": "Receiver integral coax antenna 2; representative route only",
+      "pin_order_verified": false
+    },
+    {
+      "id": "Camera_Antenna_Coax",
+      "label": "XIAO antenna coax route",
+      "od_mm": 0.8,
+      "minimum_bend_radius_mm": 3.0,
+      "length_mm": 27.9115515777992,
+      "points_mm": [
+        [
+          6,
+          107,
+          29
+        ],
+        [
+          16,
+          109,
+          34
+        ],
+        [
+          28,
+          109,
+          35
+        ],
+        [
+          32,
+          108,
+          33
+        ]
+      ],
+      "logical_connection": "XIAO antenna connector \u2192 supplied 2.4GHz antenna; representative route",
+      "pin_order_verified": false
+    }
+  ]
+}

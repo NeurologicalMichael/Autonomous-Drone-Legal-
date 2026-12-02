@@ -1,0 +1,167 @@
+[
+  {
+    "number": 1,
+    "title": "Understanding your drone PCB",
+    "section": "Cover"
+  },
+  {
+    "number": 2,
+    "title": "The learning path",
+    "section": "Contents"
+  },
+  {
+    "number": 3,
+    "title": "What the flight controller does",
+    "section": "Read the board"
+  },
+  {
+    "number": 4,
+    "title": "The schematic and PCB describe one circuit",
+    "section": "Read the board"
+  },
+  {
+    "number": 5,
+    "title": "Read the reference, value and net name",
+    "section": "Read the board"
+  },
+  {
+    "number": 6,
+    "title": "Copper carries both the signal and its return",
+    "section": "Read the board"
+  },
+  {
+    "number": 7,
+    "title": "Keep the three power names separate",
+    "section": "Power"
+  },
+  {
+    "number": 8,
+    "title": "U3 makes the board’s 3.3 V supply",
+    "section": "Power"
+  },
+  {
+    "number": 9,
+    "title": "A capacitor stores charge locally",
+    "section": "Capacitors"
+  },
+  {
+    "number": 10,
+    "title": "Decoupling works through a short current loop",
+    "section": "Capacitors"
+  },
+  {
+    "number": 11,
+    "title": "Find the bypass capacitors around each chip",
+    "section": "Capacitors"
+  },
+  {
+    "number": 12,
+    "title": "Some capacitors serve internal regulators",
+    "section": "Capacitors"
+  },
+  {
+    "number": 13,
+    "title": "The processor has several supply connections",
+    "section": "Processor"
+  },
+  {
+    "number": 14,
+    "title": "Y2 gives the processor a clock reference",
+    "section": "Processor"
+  },
+  {
+    "number": 15,
+    "title": "Boot, reset and programming have separate jobs",
+    "section": "Processor"
+  },
+  {
+    "number": 16,
+    "title": "Resistors can limit current or define a state",
+    "section": "Processor"
+  },
+  {
+    "number": 17,
+    "title": "U2 measures motion",
+    "section": "Sensors and signals"
+  },
+  {
+    "number": 18,
+    "title": "U5 measures air pressure",
+    "section": "Sensors and signals"
+  },
+  {
+    "number": 19,
+    "title": "I²C devices share two signal lines",
+    "section": "Sensors and signals"
+  },
+  {
+    "number": 20,
+    "title": "UART links cross transmit and receive",
+    "section": "Sensors and signals"
+  },
+  {
+    "number": 21,
+    "title": "The USB data path includes protection",
+    "section": "Sensors and signals"
+  },
+  {
+    "number": 22,
+    "title": "USB cable detection has its own circuit",
+    "section": "Sensors and signals"
+  },
+  {
+    "number": 23,
+    "title": "The battery divider makes voltage measurable",
+    "section": "Sensors and signals"
+  },
+  {
+    "number": 24,
+    "title": "Motor power stays outside the controller",
+    "section": "Sensors and signals"
+  },
+  {
+    "number": 25,
+    "title": "Placement balances several constraints",
+    "section": "Placement and review"
+  },
+  {
+    "number": 26,
+    "title": "Rule checks leave engineering questions open",
+    "section": "Placement and review"
+  },
+  {
+    "number": 27,
+    "title": "Practice reading three capacitors",
+    "section": "Practice"
+  },
+  {
+    "number": 28,
+    "title": "Use the nets to explain the function",
+    "section": "Practice"
+  },
+  {
+    "number": 29,
+    "title": "Capacitor reference, C1 to C10",
+    "section": "Reference"
+  },
+  {
+    "number": 30,
+    "title": "Capacitor reference, C11 to C20",
+    "section": "Reference"
+  },
+  {
+    "number": 31,
+    "title": "Connector reference",
+    "section": "Reference"
+  },
+  {
+    "number": 32,
+    "title": "Resistor reference",
+    "section": "Reference"
+  },
+  {
+    "number": 33,
+    "title": "Sources for a closer look",
+    "section": "Reference"
+  }
+]

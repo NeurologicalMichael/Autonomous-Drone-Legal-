@@ -1,0 +1,98 @@
+{
+  "full": {
+    "source": "02-pcb-routing.jpg",
+    "crop": [
+      55,
+      206,
+      1002,
+      1240
+    ],
+    "width": 947,
+    "height": 1034,
+    "file": "full.png"
+  },
+  "power": {
+    "source": "03-power-closeup.jpg",
+    "crop": [
+      175,
+      485,
+      730,
+      900
+    ],
+    "width": 555,
+    "height": 415,
+    "file": "power.png"
+  },
+  "mcu": {
+    "source": "04-mcu-closeup.jpg",
+    "crop": [
+      70,
+      350,
+      1020,
+      1100
+    ],
+    "width": 950,
+    "height": 750,
+    "file": "mcu.png"
+  },
+  "clock": {
+    "source": "05-crystal-closeup.jpg",
+    "crop": [
+      200,
+      410,
+      850,
+      1010
+    ],
+    "width": 650,
+    "height": 600,
+    "file": "clock.png"
+  },
+  "imu": {
+    "source": "06-imu-closeup.jpg",
+    "crop": [
+      260,
+      500,
+      865,
+      980
+    ],
+    "width": 605,
+    "height": 480,
+    "file": "imu.png"
+  },
+  "baro": {
+    "source": "08-baro-closeup.jpg",
+    "crop": [
+      285,
+      530,
+      785,
+      855
+    ],
+    "width": 500,
+    "height": 325,
+    "file": "baro.png"
+  },
+  "usb": {
+    "source": "07-usb-and-baro.jpg",
+    "crop": [
+      80,
+      500,
+      725,
+      1015
+    ],
+    "width": 645,
+    "height": 515,
+    "file": "usb.png"
+  },
+  "schematic-power": {
+    "source": "10-schematic-power.jpg",
+    "crop": [
+      460,
+      250,
+      1170,
+      750
+    ],
+    "width": 710,
+    "height": 500,
+    "file": "schematic-power.png"
+  }
+}

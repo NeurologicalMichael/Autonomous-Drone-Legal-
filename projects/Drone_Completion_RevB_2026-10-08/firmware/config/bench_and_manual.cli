@@ -1,0 +1,58 @@
+# INAV 9.1.0 LARGERDRONEF405 revision B. Props removed. Bench build cannot arm.
+# Apply only after power, clocks, sensor identities and signed axes are verified.
+# Default controller gains remain UNTUNED; this file does not establish flight safety.
+set platform_type = MULTIROTOR
+set motor_pwm_protocol = DSHOT300
+set motor_direction_inverted = OFF
+feature -REVERSIBLE_MOTORS
+set motorstop_on_low = OFF
+feature GPS
+feature VBAT
+set receiver_type = SERIAL
+set serialrx_provider = IBUS
+map AETR
+set gps_provider = UBLOX
+set gps_auto_config = ON
+set gps_auto_baud = ON
+set gps_min_sats = 8
+set acc_hardware = AUTO
+set baro_hardware = BMP280
+set mag_hardware = AUTO
+set nav_extra_arming_safety = ON
+set small_angle = 25
+set vbat_meter_type = ADC
+set vbat_scale = 570
+set vbat_warning_cell_voltage = 360
+set vbat_min_cell_voltage = 340
+set failsafe_procedure = RTH
+set failsafe_delay = 5
+set failsafe_mission_delay = 0
+set failsafe_min_distance = 0
+set nav_wp_load_on_boot = OFF
+set nav_wp_max_safe_distance = 100
+set nav_wp_radius = 100
+set nav_wp_enforce_altitude = 100
+set nav_wp_mission_restart = START
+set nav_auto_speed = 100
+set nav_rth_alt_mode = AT_LEAST
+set nav_rth_altitude = 1500
+set nav_rth_climb_first = ON
+set nav_rth_climb_ignore_emerg = OFF
+set nav_rth_allow_landing = ALWAYS
+set nav_rth_fs_landing_delay = 0
+set nav_rth_abort_threshold = 1000
+# CAD +Y = forward, +X = right. mmix index is zero-based.
+# 0 rear-right CW; 1 front-right CCW; 2 rear-left CCW; 3 front-left CW (view from above).
+# Pitch coefficient = 164.924173935 / 170.745027133 = 0.96590909.
+mmix reset
+mmix 0 1 -1 0.96590909 -1
+mmix 1 1 -1 -0.96590909 1
+mmix 2 1 1 0.96590909 1
+mmix 3 1 1 -0.96590909 -1
+# Channel 5 arm switch; channel 6: low ANGLE, middle ALT HOLD, high RTH.
+# These are permanent mode IDs, not internal box enum values.
+aux 0 0 0 1800 2100
+aux 1 1 1 900 1300
+aux 2 3 1 1300 1700
+aux 3 10 1 1700 2100
+save

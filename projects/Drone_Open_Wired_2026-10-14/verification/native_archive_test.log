@@ -1,0 +1,18 @@
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 2832742 bytes (2767 KiB)
+
+Testing archive: C:\Users\micha\Documents\Codex\Drone_Assembly_Casing_2026-10-14\baseline\Drone_Modular_175x_Clean_Joints_MASTER.f3d
+--
+Path = C:\Users\micha\Documents\Codex\Drone_Assembly_Casing_2026-10-14\baseline\Drone_Modular_175x_Clean_Joints_MASTER.f3d
+Type = zip
+Physical Size = 2832742
+
+Everything is Ok
+
+Folders: 12
+Files: 35
+Size:       21230038
+Compressed: 2832742

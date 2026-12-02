@@ -1,0 +1,68 @@
+C:\Users\micha\Documents\Codex\Drone_Assembly_Casing_2026-10-14\tools\render_review.py:12: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.diffuse_color=col;m.use_nodes=True
+00:04.125  io.stl           | WARNING Removed 9 degenerate triangles during import
+00:04.125  io.stl           | WARNING Removed 125 duplicate triangles during import
+C:\Users\micha\Documents\Codex\Drone_Assembly_Casing_2026-10-14\tools\render_review.py:24: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=scene.world;world.use_nodes=True;world.node_tree.nodes['Background'].inputs[0].default_value=(.16,.2,.25,1);world.node_tree.nodes['Background'].inputs[1].default_value=.45
+00:14.343  render           | Saved: 'C:\Users\micha\Documents\Codex\Drone_Assembly_Casing_2026-10-14\presentation\assembly_review_isometric.png'
+Info: Saved as "Drone_Assembly_REVIEW.blend"
+Review render and editable Blender checkpoint saved.
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+Timer 'STL Import' took 23.44 ms
+Timer 'STL Import' took 1.89 ms
+Timer 'STL Import' took 1.83 ms
+Timer 'STL Import' took 1.92 ms
+Timer 'STL Import' took 1.93 ms
+Timer 'STL Import' took 3.41 ms
+Timer 'STL Import' took 1.85 ms
+Timer 'STL Import' took 1.30 ms
+Timer 'STL Import' took 0.62 ms
+Timer 'STL Import' took 26.95 ms
+Timer 'STL Import' took 2.50 ms
+Timer 'STL Import' took 1.52 ms
+Timer 'STL Import' took 0.66 ms
+Timer 'STL Import' took 0.43 ms
+Timer 'STL Import' took 0.42 ms
+Timer 'STL Import' took 0.42 ms
+Timer 'STL Import' took 0.56 ms
+Timer 'STL Import' took 5.09 ms
+Timer 'STL Import' took 0.45 ms
+Timer 'STL Import' took 0.49 ms
+Timer 'STL Import' took 48.72 ms
+Timer 'STL Import' took 0.52 ms
+Timer 'STL Import' took 0.59 ms
+Timer 'STL Import' took 1.34 ms
+Timer 'STL Import' took 1.52 ms
+Timer 'STL Import' took 1.41 ms
+Timer 'STL Import' took 1.47 ms
+Timer 'STL Import' took 3.55 ms
+Timer 'STL Import' took 5.12 ms
+Timer 'STL Import' took 3.59 ms
+Timer 'STL Import' took 2.25 ms
+Timer 'STL Import' took 2.00 ms
+Timer 'STL Import' took 1.75 ms
+Timer 'STL Import' took 1.85 ms
+Timer 'STL Import' took 2.33 ms
+Timer 'STL Import' took 2.86 ms
+Timer 'STL Import' took 1.67 ms
+Timer 'STL Import' took 1.61 ms
+Timer 'STL Import' took 1.54 ms
+Timer 'STL Import' took 1.90 ms
+Timer 'STL Import' took 1.97 ms
+Timer 'STL Import' took 3.09 ms
+Timer 'STL Import' took 1.26 ms
+Timer 'STL Import' took 1.74 ms
+Timer 'STL Import' took 2.60 ms
+Timer 'STL Import' took 1.81 ms
+Timer 'STL Import' took 2.13 ms
+Timer 'STL Import' took 3.32 ms
+Timer 'STL Import' took 1.31 ms
+Timer 'STL Import' took 1.57 ms
+Timer 'STL Import' took 1.76 ms
+Timer 'STL Import' took 1.98 ms
+Timer 'STL Import' took 2.38 ms
+Timer 'STL Import' took 3.50 ms
+Timer 'STL Import' took 1.61 ms
+Timer 'STL Import' took 5.39 ms
+
+Blender quit

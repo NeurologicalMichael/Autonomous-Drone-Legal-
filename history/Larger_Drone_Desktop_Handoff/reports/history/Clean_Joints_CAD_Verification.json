@@ -1,0 +1,1073 @@
+{
+  "source_document_unchanged": true,
+  "source_file": "Before_Cleanup_Backup.f3d",
+  "old_overall_xyz_mm": [
+    375.9834356186608,
+    383.1394906683169,
+    9.000000000000002
+  ],
+  "new_overall_xyz_mm": [
+    375.9834356186608,
+    383.1394906683169,
+    9.0
+  ],
+  "PCB_pattern_max_error_mm": 0.0,
+  "PCB_holes_mm": [
+    [
+      -17.5,
+      -19.0,
+      2.200000000000002
+    ],
+    [
+      -17.5,
+      19.000000000000004,
+      2.200000000000002
+    ],
+    [
+      17.5,
+      -19.000000000000004,
+      2.200000000000002
+    ],
+    [
+      17.5,
+      19.000000000000004,
+      2.200000000000002
+    ]
+  ],
+  "PCB_region_symmetric_difference_cm3": [
+    0,
+    0
+  ],
+  "bare_PCB_clearance": [
+    {
+      "board_center_xy_mm": [
+        -0.5,
+        -0.5
+      ],
+      "bottom_z_mm": 4,
+      "board_dimensions_mm": [
+        43,
+        47,
+        1.6
+      ],
+      "maximum_interference_cm3": 0
+    },
+    {
+      "board_center_xy_mm": [
+        0.5,
+        0.5
+      ],
+      "bottom_z_mm": 4,
+      "board_dimensions_mm": [
+        43,
+        47,
+        1.6
+      ],
+      "maximum_interference_cm3": 0
+    }
+  ],
+  "protected_joint_geometry": [
+    {
+      "arm": "Arm_NE",
+      "part": "Center_Body",
+      "protected_r_mm": [
+        55.4,
+        75.4
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_NE",
+      "part": "Arm_NE",
+      "protected_r_mm": [
+        55.6,
+        75.4
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_NW",
+      "part": "Center_Body",
+      "protected_r_mm": [
+        55.4,
+        75.4
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_NW",
+      "part": "Arm_NW",
+      "protected_r_mm": [
+        55.6,
+        75.4
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_SW",
+      "part": "Center_Body",
+      "protected_r_mm": [
+        55.4,
+        75.4
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_SW",
+      "part": "Arm_SW",
+      "protected_r_mm": [
+        55.6,
+        75.4
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_SE",
+      "part": "Center_Body",
+      "protected_r_mm": [
+        55.4,
+        75.4
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Arm_SE",
+      "part": "Arm_SE",
+      "protected_r_mm": [
+        55.6,
+        75.4
+      ],
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ]
+    }
+  ],
+  "motor_pad_checks": [
+    {
+      "arm": "Arm_NE",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "mount_pattern_error_mm": 0.0
+    },
+    {
+      "arm": "Arm_NW",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "mount_pattern_error_mm": 0.0
+    },
+    {
+      "arm": "Arm_SW",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "mount_pattern_error_mm": 0.0
+    },
+    {
+      "arm": "Arm_SE",
+      "symmetric_difference_cm3": [
+        0,
+        0
+      ],
+      "mount_pattern_error_mm": 0.0
+    }
+  ],
+  "M3_alignment_checks": [
+    {
+      "arm": "Arm_NE",
+      "r_mm": 60.4,
+      "z_mm": -1,
+      "diameter_core_mm": 3.4,
+      "axis": [
+        -0.7192606115842701,
+        0.6947403634620791,
+        0
+      ],
+      "aligned": true
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 70.4,
+      "z_mm": -1,
+      "diameter_core_mm": 3.4,
+      "axis": [
+        -0.7192606115842701,
+        0.6947403634620791,
+        0
+      ],
+      "aligned": true
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 60.4,
+      "z_mm": -1,
+      "diameter_core_mm": 3.4,
+      "axis": [
+        -0.7192606115842701,
+        -0.6947403634620791,
+        0
+      ],
+      "aligned": true
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 70.4,
+      "z_mm": -1,
+      "diameter_core_mm": 3.4,
+      "axis": [
+        -0.7192606115842701,
+        -0.6947403634620791,
+        0
+      ],
+      "aligned": true
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 60.4,
+      "z_mm": -1,
+      "diameter_core_mm": 3.4,
+      "axis": [
+        0.7192606115842701,
+        -0.6947403634620791,
+        0
+      ],
+      "aligned": true
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 70.4,
+      "z_mm": -1,
+      "diameter_core_mm": 3.4,
+      "axis": [
+        0.7192606115842701,
+        -0.6947403634620791,
+        0
+      ],
+      "aligned": true
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 60.4,
+      "z_mm": -1,
+      "diameter_core_mm": 3.4,
+      "axis": [
+        0.7192606115842701,
+        0.6947403634620791,
+        0
+      ],
+      "aligned": true
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 70.4,
+      "z_mm": -1,
+      "diameter_core_mm": 3.4,
+      "axis": [
+        0.7192606115842701,
+        0.6947403634620791,
+        0
+      ],
+      "aligned": true
+    }
+  ],
+  "hardware_clearance_checks": [
+    [
+      "Arm_NE",
+      60.4,
+      "head",
+      0
+    ],
+    [
+      "Arm_NE",
+      60.4,
+      "washer",
+      0
+    ],
+    [
+      "Arm_NE",
+      60.4,
+      "nyloc_nut",
+      0
+    ],
+    [
+      "Arm_NE",
+      60.4,
+      "M3_shaft",
+      0
+    ],
+    [
+      "Arm_NE",
+      70.4,
+      "head",
+      0
+    ],
+    [
+      "Arm_NE",
+      70.4,
+      "washer",
+      0
+    ],
+    [
+      "Arm_NE",
+      70.4,
+      "nyloc_nut",
+      0
+    ],
+    [
+      "Arm_NE",
+      70.4,
+      "M3_shaft",
+      0
+    ],
+    [
+      "Arm_NW",
+      60.4,
+      "head",
+      0
+    ],
+    [
+      "Arm_NW",
+      60.4,
+      "washer",
+      0
+    ],
+    [
+      "Arm_NW",
+      60.4,
+      "nyloc_nut",
+      0
+    ],
+    [
+      "Arm_NW",
+      60.4,
+      "M3_shaft",
+      0
+    ],
+    [
+      "Arm_NW",
+      70.4,
+      "head",
+      0
+    ],
+    [
+      "Arm_NW",
+      70.4,
+      "washer",
+      0
+    ],
+    [
+      "Arm_NW",
+      70.4,
+      "nyloc_nut",
+      0
+    ],
+    [
+      "Arm_NW",
+      70.4,
+      "M3_shaft",
+      0
+    ],
+    [
+      "Arm_SW",
+      60.4,
+      "head",
+      0
+    ],
+    [
+      "Arm_SW",
+      60.4,
+      "washer",
+      0
+    ],
+    [
+      "Arm_SW",
+      60.4,
+      "nyloc_nut",
+      0
+    ],
+    [
+      "Arm_SW",
+      60.4,
+      "M3_shaft",
+      0
+    ],
+    [
+      "Arm_SW",
+      70.4,
+      "head",
+      0
+    ],
+    [
+      "Arm_SW",
+      70.4,
+      "washer",
+      0
+    ],
+    [
+      "Arm_SW",
+      70.4,
+      "nyloc_nut",
+      0
+    ],
+    [
+      "Arm_SW",
+      70.4,
+      "M3_shaft",
+      0
+    ],
+    [
+      "Arm_SE",
+      60.4,
+      "head",
+      0
+    ],
+    [
+      "Arm_SE",
+      60.4,
+      "washer",
+      0
+    ],
+    [
+      "Arm_SE",
+      60.4,
+      "nyloc_nut",
+      0
+    ],
+    [
+      "Arm_SE",
+      60.4,
+      "M3_shaft",
+      0
+    ],
+    [
+      "Arm_SE",
+      70.4,
+      "head",
+      0
+    ],
+    [
+      "Arm_SE",
+      70.4,
+      "washer",
+      0
+    ],
+    [
+      "Arm_SE",
+      70.4,
+      "nyloc_nut",
+      0
+    ],
+    [
+      "Arm_SE",
+      70.4,
+      "M3_shaft",
+      0
+    ]
+  ],
+  "shaft_centerline_checks": [
+    {
+      "arm": "Arm_NE",
+      "r_mm": 100,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        8.000000000000007
+      ],
+      "width_mm": 16.000000000000014,
+      "center_offset_mm": 0.0
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 130,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        7.999999999999998
+      ],
+      "width_mm": 16.000000000000007,
+      "center_offset_mm": -4.440892098500626e-15
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 150,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        7.999999999999998
+      ],
+      "width_mm": 16.000000000000007,
+      "center_offset_mm": -4.440892098500626e-15
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 180,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        8.000000000000007
+      ],
+      "width_mm": 16.000000000000014,
+      "center_offset_mm": 0.0
+    },
+    {
+      "arm": "Arm_NE",
+      "r_mm": 185,
+      "q_min_max_mm": [
+        -7.999999999999989,
+        8.000000000000007
+      ],
+      "width_mm": 15.999999999999996,
+      "center_offset_mm": 8.881784197001252e-15
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 100,
+      "q_min_max_mm": [
+        -7.999999999999998,
+        7.999999999999989
+      ],
+      "width_mm": 15.999999999999988,
+      "center_offset_mm": -4.440892098500626e-15
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 130,
+      "q_min_max_mm": [
+        -7.999999999999989,
+        7.9999999999999805
+      ],
+      "width_mm": 15.99999999999997,
+      "center_offset_mm": -4.440892098500626e-15
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 150,
+      "q_min_max_mm": [
+        -7.999999999999989,
+        7.9999999999999805
+      ],
+      "width_mm": 15.99999999999997,
+      "center_offset_mm": -4.440892098500626e-15
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 180,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        7.999999999999989
+      ],
+      "width_mm": 15.999999999999996,
+      "center_offset_mm": -8.881784197001252e-15
+    },
+    {
+      "arm": "Arm_NW",
+      "r_mm": 185,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        7.999999999999989
+      ],
+      "width_mm": 15.999999999999996,
+      "center_offset_mm": -8.881784197001252e-15
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 100,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        8.000000000000007
+      ],
+      "width_mm": 16.000000000000014,
+      "center_offset_mm": 0.0
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 130,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        7.999999999999998
+      ],
+      "width_mm": 16.000000000000007,
+      "center_offset_mm": -4.440892098500626e-15
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 150,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        7.999999999999998
+      ],
+      "width_mm": 16.000000000000007,
+      "center_offset_mm": -4.440892098500626e-15
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 180,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        8.000000000000007
+      ],
+      "width_mm": 16.000000000000014,
+      "center_offset_mm": 0.0
+    },
+    {
+      "arm": "Arm_SW",
+      "r_mm": 185,
+      "q_min_max_mm": [
+        -7.999999999999989,
+        8.000000000000007
+      ],
+      "width_mm": 15.999999999999996,
+      "center_offset_mm": 8.881784197001252e-15
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 100,
+      "q_min_max_mm": [
+        -7.999999999999998,
+        7.999999999999989
+      ],
+      "width_mm": 15.999999999999988,
+      "center_offset_mm": -4.440892098500626e-15
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 130,
+      "q_min_max_mm": [
+        -7.999999999999989,
+        7.9999999999999805
+      ],
+      "width_mm": 15.99999999999997,
+      "center_offset_mm": -4.440892098500626e-15
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 150,
+      "q_min_max_mm": [
+        -7.999999999999989,
+        7.9999999999999805
+      ],
+      "width_mm": 15.99999999999997,
+      "center_offset_mm": -4.440892098500626e-15
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 180,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        7.999999999999989
+      ],
+      "width_mm": 15.999999999999996,
+      "center_offset_mm": -8.881784197001252e-15
+    },
+    {
+      "arm": "Arm_SE",
+      "r_mm": 185,
+      "q_min_max_mm": [
+        -8.000000000000007,
+        7.999999999999989
+      ],
+      "width_mm": 15.999999999999996,
+      "center_offset_mm": -8.881784197001252e-15
+    }
+  ],
+  "pairwise_interference_cm3": [
+    [
+      "Center_Body",
+      "Arm_NE",
+      0
+    ],
+    [
+      "Center_Body",
+      "Arm_NW",
+      0
+    ],
+    [
+      "Center_Body",
+      "Arm_SW",
+      0
+    ],
+    [
+      "Center_Body",
+      "Arm_SE",
+      0
+    ],
+    [
+      "Arm_NE",
+      "Arm_NW",
+      0
+    ],
+    [
+      "Arm_NE",
+      "Arm_SW",
+      0
+    ],
+    [
+      "Arm_NE",
+      "Arm_SE",
+      0
+    ],
+    [
+      "Arm_NW",
+      "Arm_SW",
+      0
+    ],
+    [
+      "Arm_NW",
+      "Arm_SE",
+      0
+    ],
+    [
+      "Arm_SW",
+      "Arm_SE",
+      0
+    ]
+  ],
+  "parts": [
+    {
+      "component": "Center_Body",
+      "file": "Center_Body_175x_Clean.stl",
+      "volume_cm3": 63.571593253434095,
+      "solid": true,
+      "lumps": 1,
+      "faces": 368,
+      "edges": 1114,
+      "bbox_mm": [
+        [
+          -57.59806283902673,
+          -104.0,
+          -5.000000000000001
+        ],
+        [
+          57.59806283902673,
+          104.0,
+          4.0
+        ]
+      ],
+      "print_dimensions_mm": [
+        115.19612567805346,
+        208.0,
+        9.0
+      ],
+      "fits_220_with_5mm_brim": true
+    },
+    {
+      "component": "Arm_NE",
+      "file": "Front_Right_Arm_175x_Clean.stl",
+      "volume_cm3": 21.008070107105986,
+      "solid": true,
+      "lumps": 1,
+      "faces": 79,
+      "edges": 201,
+      "bbox_mm": [
+        [
+          35.05496405708838,
+          36.56418532900923,
+          -5.000000000000001
+        ],
+        [
+          187.9917178093304,
+          191.56974533415845,
+          3.0000000000000018
+        ]
+      ],
+      "print_dimensions_mm": [
+        198.80472606721582,
+        33.57493640142163,
+        8.000000000000004
+      ],
+      "fits_220_with_5mm_brim": true
+    },
+    {
+      "component": "Arm_NW",
+      "file": "Front_Left_Arm_175x_Clean.stl",
+      "volume_cm3": 21.008071031509065,
+      "solid": true,
+      "lumps": 1,
+      "faces": 79,
+      "edges": 201,
+      "bbox_mm": [
+        [
+          -187.9917178093304,
+          36.56418532900923,
+          -5.000000000000001
+        ],
+        [
+          -35.054964057088384,
+          191.56974533415845,
+          3.0000000000000018
+        ]
+      ],
+      "print_dimensions_mm": [
+        198.80472606721582,
+        33.57493640142163,
+        8.000000000000004
+      ],
+      "fits_220_with_5mm_brim": true
+    },
+    {
+      "component": "Arm_SW",
+      "file": "Rear_Left_Arm_175x_Clean.stl",
+      "volume_cm3": 21.008070107105993,
+      "solid": true,
+      "lumps": 1,
+      "faces": 79,
+      "edges": 201,
+      "bbox_mm": [
+        [
+          -187.9917178093304,
+          -191.56974533415845,
+          -5.000000000000001
+        ],
+        [
+          -35.054964057088384,
+          -36.56418532900922,
+          3.0000000000000018
+        ]
+      ],
+      "print_dimensions_mm": [
+        198.80472606721582,
+        33.57493640142163,
+        8.000000000000004
+      ],
+      "fits_220_with_5mm_brim": true
+    },
+    {
+      "component": "Arm_SE",
+      "file": "Rear_Right_Arm_175x_Clean.stl",
+      "volume_cm3": 21.008071031509058,
+      "solid": true,
+      "lumps": 1,
+      "faces": 79,
+      "edges": 201,
+      "bbox_mm": [
+        [
+          35.05496405708838,
+          -191.56974533415845,
+          -5.000000000000001
+        ],
+        [
+          187.9917178093304,
+          -36.56418532900922,
+          3.0000000000000018
+        ]
+      ],
+      "print_dimensions_mm": [
+        198.80472606721582,
+        33.57493640142163,
+        8.000000000000004
+      ],
+      "fits_220_with_5mm_brim": true
+    }
+  ],
+  "healthy_component_features": [
+    [
+      "Center_Body",
+      "Center_Body - keyed modular geometry"
+    ],
+    [
+      "Center_Body",
+      "Center fork upper edges R0.4"
+    ],
+    [
+      "Center_Body",
+      "Center_Body - 1.75 footprint, locked hardware"
+    ],
+    [
+      "Center_Body",
+      "Hide prior modular body after locked-interface enlargement"
+    ],
+    [
+      "Center_Body",
+      "Cleanup - centered shafts and blended roots"
+    ],
+    [
+      "Center_Body",
+      "Remove superseded rough transition body in cleanup copy"
+    ],
+    [
+      "Center_Body",
+      "Round body-to-stem external seam R0.4"
+    ],
+    [
+      "Center_Body",
+      "Blend curved body deck into compact stems R0.6"
+    ],
+    [
+      "Center_Body",
+      "Round four underside root carrier corners R1.0"
+    ],
+    [
+      "Arm_NE",
+      "Arm_NE - keyed modular geometry"
+    ],
+    [
+      "Arm_NE",
+      "Arm_NE shoulder stress relief R0.4"
+    ],
+    [
+      "Arm_NE",
+      "Arm_NE upper taper blend R0.8"
+    ],
+    [
+      "Arm_NE",
+      "Arm_NE taper into original arm R0.3"
+    ],
+    [
+      "Arm_NE",
+      "Arm_NE - 1.75 footprint, locked hardware"
+    ],
+    [
+      "Arm_NE",
+      "Hide prior modular body after locked-interface enlargement"
+    ],
+    [
+      "Arm_NE",
+      "Enlarged shaft shallow-ramp blends R0.8"
+    ],
+    [
+      "Arm_NE",
+      "Cleanup - centered shafts and blended roots"
+    ],
+    [
+      "Arm_NE",
+      "Remove superseded rough transition body in cleanup copy"
+    ],
+    [
+      "Arm_NW",
+      "Arm_NW - keyed modular geometry"
+    ],
+    [
+      "Arm_NW",
+      "Arm_NW shoulder stress relief R0.4"
+    ],
+    [
+      "Arm_NW",
+      "Arm_NW upper taper blend R0.8"
+    ],
+    [
+      "Arm_NW",
+      "Arm_NW taper into original arm R0.3"
+    ],
+    [
+      "Arm_NW",
+      "Arm_NW - 1.75 footprint, locked hardware"
+    ],
+    [
+      "Arm_NW",
+      "Hide prior modular body after locked-interface enlargement"
+    ],
+    [
+      "Arm_NW",
+      "Enlarged shaft shallow-ramp blends R0.8"
+    ],
+    [
+      "Arm_NW",
+      "Cleanup - centered shafts and blended roots"
+    ],
+    [
+      "Arm_NW",
+      "Remove superseded rough transition body in cleanup copy"
+    ],
+    [
+      "Arm_SW",
+      "Arm_SW - keyed modular geometry"
+    ],
+    [
+      "Arm_SW",
+      "Arm_SW shoulder stress relief R0.4"
+    ],
+    [
+      "Arm_SW",
+      "Arm_SW upper taper blend R0.8"
+    ],
+    [
+      "Arm_SW",
+      "Arm_SW taper into original arm R0.3"
+    ],
+    [
+      "Arm_SW",
+      "Arm_SW - 1.75 footprint, locked hardware"
+    ],
+    [
+      "Arm_SW",
+      "Hide prior modular body after locked-interface enlargement"
+    ],
+    [
+      "Arm_SW",
+      "Enlarged shaft shallow-ramp blends R0.8"
+    ],
+    [
+      "Arm_SW",
+      "Cleanup - centered shafts and blended roots"
+    ],
+    [
+      "Arm_SW",
+      "Remove superseded rough transition body in cleanup copy"
+    ],
+    [
+      "Arm_SE",
+      "Arm_SE - keyed modular geometry"
+    ],
+    [
+      "Arm_SE",
+      "Arm_SE shoulder stress relief R0.4"
+    ],
+    [
+      "Arm_SE",
+      "Arm_SE upper taper blend R0.8"
+    ],
+    [
+      "Arm_SE",
+      "Arm_SE taper into original arm R0.3"
+    ],
+    [
+      "Arm_SE",
+      "Arm_SE - 1.75 footprint, locked hardware"
+    ],
+    [
+      "Arm_SE",
+      "Hide prior modular body after locked-interface enlargement"
+    ],
+    [
+      "Arm_SE",
+      "Enlarged shaft shallow-ramp blends R0.8"
+    ],
+    [
+      "Arm_SE",
+      "Cleanup - centered shafts and blended roots"
+    ],
+    [
+      "Arm_SE",
+      "Remove superseded rough transition body in cleanup copy"
+    ]
+  ],
+  "old_main_width_at_r150_mm": 10.8345727770319,
+  "new_main_width_mm": 16.0,
+  "shaft_thickness_mm": 7.0,
+  "joint_thickness_mm": 8.0,
+  "center_max_thickness_mm": 9.0,
+  "geometry_only_verification": "No load/strength/flight analysis performed; no unsupported claims of flight readiness.",
+  "component_clearance_limit": "Bare documented PCB and preserved mounting interfaces verified. Populated PCB, motors, ESCs, battery and wire envelopes are not specified fully in project resources; their actual installed clearance remains unverified."
+}

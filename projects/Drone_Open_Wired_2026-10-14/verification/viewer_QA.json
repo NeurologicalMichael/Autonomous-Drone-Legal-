@@ -1,0 +1,13 @@
+{
+  "ready": true,
+  "groups": 106,
+  "wires": 44,
+  "guardPresent": false,
+  "gps_wire_search_count": 6,
+  "wire_inspection": "PASS",
+  "wire_visibility_control": "PASS",
+  "exploded_and_reset_controls": "PASS",
+  "page_errors": [],
+  "external_network_requests": [],
+  "local_file_loading": "PASS"
+}

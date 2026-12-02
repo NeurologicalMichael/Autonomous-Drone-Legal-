@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780"><style>text{font-family:Arial,sans-serif;fill:#172c3d}.label{font-size:15px}.small{font-size:12px}.title{font-size:25px;font-weight:700}</style><rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="30" y="40" class="title">Mechanical integration — measured locations and declared envelopes</text>
+<text x="30" y="65" class="small">Envelope drawing in mm; frame outline is a bound, not a substitute for the supplied STEP assembly.</text>
+<rect x="95.6" y="140.959" width="488.77790000000005" height="498.08070000000004" rx="0" fill="#f1f5f9" stroke="#94a3b8"/>
+<path d="M340,390 L125.5985738,611.9685351" fill="none" stroke="#a3afbf" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="125.5985738" cy="611.9685351" r="66.03999999999999" fill="none" stroke="#64748b" stroke-dasharray="5 4"/>
+<circle cx="125.5985738" cy="611.9685351" r="11.7" fill="#cbd5e1"/>
+<path d="M340,390 L125.5985738,168.0314649" fill="none" stroke="#a3afbf" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="125.5985738" cy="168.0314649" r="66.03999999999999" fill="none" stroke="#64748b" stroke-dasharray="5 4"/>
+<circle cx="125.5985738" cy="168.0314649" r="11.7" fill="#cbd5e1"/>
+<path d="M340,390 L554.4014262000001,611.9685351" fill="none" stroke="#a3afbf" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="554.4014262000001" cy="611.9685351" r="66.03999999999999" fill="none" stroke="#64748b" stroke-dasharray="5 4"/>
+<circle cx="554.4014262000001" cy="611.9685351" r="11.7" fill="#cbd5e1"/>
+<path d="M340,390 L554.4014262000001,168.0314649" fill="none" stroke="#a3afbf" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="554.4014262000001" cy="168.0314649" r="66.03999999999999" fill="none" stroke="#64748b" stroke-dasharray="5 4"/>
+<circle cx="554.4014262000001" cy="168.0314649" r="11.7" fill="#cbd5e1"/>
+<rect x="319.2" y="265.85" width="41.6" height="79.3" rx="0" fill="#fbbf24" stroke="#334155"/>
+<rect x="267.85" y="357.5" width="36.4" height="65.0" rx="0" fill="#6ee7b7" stroke="#334155"/>
+<rect x="332.2" y="468.65" width="15.600000000000001" height="22.1" rx="0" fill="#c4b5fd" stroke="#334155"/>
+<rect x="312.05" y="360.1" width="55.9" height="61.36000000000001" rx="0" fill="#93c5fd" stroke="#334155"/>
+<rect x="310.75" y="361.4" width="58.5" height="57.2" rx="0" fill="#fecaca" stroke="#334155"/>
+<rect x="322.45" y="371.15" width="35.1" height="37.7" rx="0" fill="#fda4af" stroke="#334155"/>
+<circle cx="317.25" cy="414.7" r="2.4" fill="white" stroke="#334155"/>
+<circle cx="317.25" cy="365.3" r="2.4" fill="white" stroke="#334155"/>
+<circle cx="362.75" cy="414.7" r="2.4" fill="white" stroke="#334155"/>
+<circle cx="362.75" cy="365.3" r="2.4" fill="white" stroke="#334155"/>
+<path d="M340,125 L340,90" fill="none" stroke="#172c3d" stroke-width="2"/>
+<text x="305" y="81" class="small">FRONT +Y</text>
+<text x="70" y="712" class="small">Motor axes: ±164.924 X / ±170.745 Y; 4-inch prop swept circles shown.</text>
+<rect x="650" y="100" width="16" height="16" rx="7" fill="#fbbf24" stroke="#334155"/>
+<text x="678" y="113" class="small">Battery 32 × 61 × 31</text>
+<rect x="650" y="130" width="16" height="16" rx="7" fill="#6ee7b7" stroke="#334155"/>
+<text x="678" y="143" class="small">RX 28 × 50 × 17</text>
+<rect x="650" y="160" width="16" height="16" rx="7" fill="#c4b5fd" stroke="#334155"/>
+<text x="678" y="173" class="small">GPS 12 × 17 × 5</text>
+<rect x="650" y="190" width="16" height="16" rx="7" fill="#93c5fd" stroke="#334155"/>
+<text x="678" y="203" class="small">Populated FC</text>
+<rect x="650" y="220" width="16" height="16" rx="7" fill="#fecaca" stroke="#334155"/>
+<text x="678" y="233" class="small">45 × 44 × 2 adapter</text>
+<rect x="650" y="250" width="16" height="16" rx="7" fill="#fda4af" stroke="#334155"/>
+<text x="678" y="263" class="small">ESC 27 × 29 × 7.6</text>
+<text x="650" y="330" class="label">Central stack side view (z height, mm)</text>
+<rect x="730" y="616" width="230" height="54" rx="0" fill="#e2e8f0" stroke="#334155"/>
+<text x="970" y="647.0" class="small">Frame: -5..4</text>
+<rect x="775" y="558.4" width="140" height="9.600000000000001" rx="0" fill="#bfdbfe" stroke="#334155"/>
+<text x="970" y="567.2" class="small">FC: 12..13.6</text>
+<rect x="810" y="527.23" width="70" height="31.17" rx="0" fill="#bfdbfe" stroke="#334155"/>
+<text x="940" y="546.815" class="small">Tallest FC envelope: 13.6..18.795</text>
+<rect x="762" y="456.4" width="166" height="12" rx="0" fill="#bfdbfe" stroke="#334155"/>
+<text x="970" y="466.4" class="small">Adapter: 28.6..30.6</text>
+<rect x="795" y="392.79999999999995" width="100" height="45.599999999999994" rx="0" fill="#bfdbfe" stroke="#334155"/>
+<text x="970" y="419.6" class="small">ESC: 33.6..41.2</text>
+<rect x="772" y="568" width="6" height="48" rx="0" fill="#cbd5e1" stroke="#334155"/>
+<rect x="772" y="468.4" width="6" height="90" rx="0" fill="#cbd5e1" stroke="#334155"/>
+<rect x="920" y="568" width="6" height="48" rx="0" fill="#cbd5e1" stroke="#334155"/>
+<rect x="920" y="468.4" width="6" height="90" rx="0" fill="#cbd5e1" stroke="#334155"/>
+<rect x="800" y="438.4" width="6" height="18" rx="0" fill="#cbd5e1" stroke="#334155"/>
+<rect x="885" y="438.4" width="6" height="18" rx="0" fill="#cbd5e1" stroke="#334155"/>
+<text x="650" y="684" class="small">8 mm lower spacers / 15 mm upper / 3 mm ESC spacers</text>
+<text x="650" y="710" class="small">9.805 mm tallest-FC clearance beneath adapter</text>
+<text x="650" y="736" class="small">Physical plug bends, shrinkage, strength and thrust still require tests.</text>
+</svg>

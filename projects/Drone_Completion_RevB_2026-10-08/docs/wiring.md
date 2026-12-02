@@ -1,0 +1,16 @@
+# Wiring the selected system
+
+Use `docs/connector_pin_truth.md` generated from the final netlist and `manufacturing/assembly.svg` for pin numbering. Match PCB pad 1 and the connector manufacturer's mating view. Harness wire colors and the ESC's eight-pin plug order are UNKNOWN; continuity-test the harness. The ESC's battery and phase currents do not flow through the FC.
+
+1. XT60 battery positive splits to ESC BAT+, buck VIN and FC J6.3 BAT_RAW sense. Negative splits to ESC BAT−, buck GND and FC J6.2. Keep buck close to the center stack and main leads short; add the correctly rated supplied ESC capacitor directly at BAT+/BAT−. Insulate/strain-relieve branches.
+2. Buck **regulated 5 V** goes to J6.1 (or bench J5.1), never raw battery. Ground is common. J5 and J6 are the same 5 V rail: do not parallel two powered supplies. Leave buck SHDN unused per its manufacturer if always-on operation is wanted.
+3. J3.1..4 connect to the ESC's individually verified **signal input 1..4**; J3.5 to ESC signal GND. Do not connect current-sense or ESC battery-output pins to motor signal pins. The EM40A's eight-pin cable order must be established on the received PCB/manual. Use labeled pads if the connector revision is ambiguous.
+4. Physical positions, viewed from above with CAD +Y/PCB FRONT forward: M1 rear-right CW; M2 front-right CCW; M3 rear-left CCW; M4 front-left CW. Motors have three brushless phase wires each. Any two phases can be exchanged with power disconnected to reverse a motor, or use a verified ESC setting. Check the actual ESC channel-to-pad mapping with no propellers before labeling.
+5. GPS: J4.1 → module 5V/VCC, J4.2 → GND, J4.3 ← module TX, J4.4 → module RX. Selected module includes compass: module's actual SDA → J9.4, SCL → J9.3, common GND → J9.2 if needed; **leave J9.1 unused** because the combo module is powered from J4. Confirm the real six-pad labels; a downloaded four-wire non-compass manual is insufficient. Check I²C idle high voltage ≤3.3 V before connecting the MCU.
+6. Receiver: J8.1 → iA6B servo-output +5 V, J8.2 → GND, J8.3 ← its **iBUS servo-output signal**; J8.4 left unused. Do not use iBUS SENS. The receiver's connector labeling determines polarity. Bind to FS-i6 AFHDS 2A, map AETR, allocate ch5 arm and ch6 three-position mode.
+7. SWD: J1.1 is target 3.3 V **reference**, J1.2 SWDIO, J1.4 SWCLK, J1.10 NRST, ground J1.3/5/9. A probe reference pin need not be a power output. The FC gets its own 5 V supply. Leave SWO/key/TDI unused. Verify the nonpolarized header orientation before attaching a cable.
+8. Micro-USB J7 carries data, VBUS detection and common ground; it **does not power the FC**. Supply regulated 5 V independently, and keep BAT_RAW disconnected unless that supply is live. USB host VBUS is isolated from the buck rail by design.
+
+Route motor phase leads along the arms, keep loop area small and secure clear of props. Keep compass/GPS away from buck, ESC and battery-current loops. Do not cover the BME280 pressure vent with tape, glue or a connector; use a ventilated light shield/foam arrangement after pressure response testing. Avoid clamping the IMU/PCB in a way that bends the board.
+
+See `docs/system_wiring.svg` for the complete electrical block diagram. It gives exact FC pins and deliberately uses labeled ESC/module signals rather than inventing cable orders.

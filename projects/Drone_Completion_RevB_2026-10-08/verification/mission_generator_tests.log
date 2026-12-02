@@ -1,0 +1,13 @@
+test_encoding_and_terminal_rth (__main__.MissionTests.test_encoding_and_terminal_rth) ... ok
+test_excess_path (__main__.MissionTests.test_excess_path) ... ok
+test_excess_speed (__main__.MissionTests.test_excess_speed) ... ok
+test_low_altitude (__main__.MissionTests.test_low_altitude) ... ok
+test_missing_coordinates (__main__.MissionTests.test_missing_coordinates) ... ok
+test_nan (__main__.MissionTests.test_nan) ... ok
+test_radius (__main__.MissionTests.test_radius) ... ok
+test_rth_floor (__main__.MissionTests.test_rth_floor) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

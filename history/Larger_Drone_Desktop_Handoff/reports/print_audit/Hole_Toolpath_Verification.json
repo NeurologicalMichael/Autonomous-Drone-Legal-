@@ -1,0 +1,139 @@
+{
+  "all_8_sliced_holes_clear": true,
+  "minimum_nominal_bead_clear_diameter_mm": 3.260641650891859,
+  "gcode_to_STL_XY_translation_mm": [
+    128.0,
+    125.9999993372167
+  ],
+  "holes": [
+    {
+      "joint": "Front_Right",
+      "axis_r_printZ_mm": [
+        60.4,
+        5.0
+      ],
+      "all_extrusion_beads_clear_M3_shank": true,
+      "conservative_clear_diameter_mm": 3.2606950008354794,
+      "minimum_radial_margin_beyond_M3_shank_mm": 0.13034750041773968,
+      "limiting_bead": {
+        "layer_top_Z_mm": 3.8,
+        "feature": "Outer wall",
+        "Gcode_line": 83172,
+        "nominal_bead_width_mm": 0.41999
+      }
+    },
+    {
+      "joint": "Front_Right",
+      "axis_r_printZ_mm": [
+        70.4,
+        5.0
+      ],
+      "all_extrusion_beads_clear_M3_shank": true,
+      "conservative_clear_diameter_mm": 3.260657898962115,
+      "minimum_radial_margin_beyond_M3_shank_mm": 0.13032894948105755,
+      "limiting_bead": {
+        "layer_top_Z_mm": 6.4,
+        "feature": "Outer wall",
+        "Gcode_line": 133867,
+        "nominal_bead_width_mm": 0.41999
+      }
+    },
+    {
+      "joint": "Front_Left",
+      "axis_r_printZ_mm": [
+        60.4,
+        5.0
+      ],
+      "all_extrusion_beads_clear_M3_shank": true,
+      "conservative_clear_diameter_mm": 3.260695000835489,
+      "minimum_radial_margin_beyond_M3_shank_mm": 0.13034750041774457,
+      "limiting_bead": {
+        "layer_top_Z_mm": 3.8,
+        "feature": "Outer wall",
+        "Gcode_line": 83130,
+        "nominal_bead_width_mm": 0.41999
+      }
+    },
+    {
+      "joint": "Front_Left",
+      "axis_r_printZ_mm": [
+        70.4,
+        5.0
+      ],
+      "all_extrusion_beads_clear_M3_shank": true,
+      "conservative_clear_diameter_mm": 3.260641650891859,
+      "minimum_radial_margin_beyond_M3_shank_mm": 0.1303208254459296,
+      "limiting_bead": {
+        "layer_top_Z_mm": 3.8,
+        "feature": "Outer wall",
+        "Gcode_line": 81929,
+        "nominal_bead_width_mm": 0.41999
+      }
+    },
+    {
+      "joint": "Rear_Left",
+      "axis_r_printZ_mm": [
+        60.4,
+        5.0
+      ],
+      "all_extrusion_beads_clear_M3_shank": true,
+      "conservative_clear_diameter_mm": 3.260693710011399,
+      "minimum_radial_margin_beyond_M3_shank_mm": 0.13034685500569942,
+      "limiting_bead": {
+        "layer_top_Z_mm": 3.8,
+        "feature": "Outer wall",
+        "Gcode_line": 83423,
+        "nominal_bead_width_mm": 0.41999
+      }
+    },
+    {
+      "joint": "Rear_Left",
+      "axis_r_printZ_mm": [
+        70.4,
+        5.0
+      ],
+      "all_extrusion_beads_clear_M3_shank": true,
+      "conservative_clear_diameter_mm": 3.2606429416915934,
+      "minimum_radial_margin_beyond_M3_shank_mm": 0.1303214708457967,
+      "limiting_bead": {
+        "layer_top_Z_mm": 3.8,
+        "feature": "Outer wall",
+        "Gcode_line": 86167,
+        "nominal_bead_width_mm": 0.41999
+      }
+    },
+    {
+      "joint": "Rear_Right",
+      "axis_r_printZ_mm": [
+        60.4,
+        5.0
+      ],
+      "all_extrusion_beads_clear_M3_shank": true,
+      "conservative_clear_diameter_mm": 3.2606937100113895,
+      "minimum_radial_margin_beyond_M3_shank_mm": 0.13034685500569476,
+      "limiting_bead": {
+        "layer_top_Z_mm": 3.8,
+        "feature": "Outer wall",
+        "Gcode_line": 83359,
+        "nominal_bead_width_mm": 0.41999
+      }
+    },
+    {
+      "joint": "Rear_Right",
+      "axis_r_printZ_mm": [
+        70.4,
+        5.0
+      ],
+      "all_extrusion_beads_clear_M3_shank": true,
+      "conservative_clear_diameter_mm": 3.2609085287412434,
+      "minimum_radial_margin_beyond_M3_shank_mm": 0.1304542643706217,
+      "limiting_bead": {
+        "layer_top_Z_mm": 3.8,
+        "feature": "Outer wall",
+        "Gcode_line": 85879,
+        "nominal_bead_width_mm": 0.41999
+      }
+    }
+  ],
+  "method": "All actual G1/G2/G3 extrusion segments, in restored STL coordinates; XY bead capsules using emitted width and full emitted layer thickness. Conservative minimum clearance around the nominal transverse M3 shaft over the full 14.5 mm joint grip. Deposition/PLA shrinkage not physically tested."
+}

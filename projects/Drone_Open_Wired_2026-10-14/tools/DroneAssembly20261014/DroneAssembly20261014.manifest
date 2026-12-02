@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "author": "Local drone project",
+  "description": "Temporary local assembly engineering worker. No cloud saves or purchases.",
+  "version": "1.0.0",
+  "supportedOS": "windows",
+  "editEnabled": true,
+  "runOnStartup": false
+}

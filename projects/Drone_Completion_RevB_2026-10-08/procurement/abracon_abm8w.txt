@@ -1,0 +1,890 @@
+ABRACON IS  
+ISO9001-2015 
+CERTIFIED 
+ Hidden Creek Ln Spicewood TX  78669 
+5101 
+Phone: 512-371-6159 | Fax: 512-351-8858     
+   REVISED: 07-11-22 
+For terms and conditions of sales, please visit: 
+www.abracon.com 
+ LOW ESR, LOW CL CERAMIC SMD CRYSTAL 
+   ABM8W Series 
+3.2 x 2.5 x 0.8 mm 
+RoHS/RoHS II Compliant
+MSL Level = N/A 
+Request Samples 
+Check Inventory 
+  
+ 
+ 
+ 
+Parameters 
+Min. 
+Typ. 
+Max. 
+Units 
+Notes 
+Frequency Range 
+10.0000 
+54.0000 
+MHz 
+Operation Mode 
+Fundamental 
+Operating Temperature Range 
+-40
++125
+ºC 
+See options 
+Storage Temperature 
+-55
++125
+ºC 
+Frequency Tolerance @ +25°C 
+-10
++10
+ppm 
+See options 
+Frequency Stability over the Operating 
+Temperature (ref. to +25°C) 
+-10
++10
+ppm 
+See options 
+Equivalent series resistance (R1) 
+(over -40°C to +125°C) 
+< 100 
+200 
+Ω 
+10.0000 – 11.9999MHz 
+< 60 
+100 
+12.0000 – 15.9999MHz 
+< 40 
+70 
+16.0000 – 19.9999MHz 
+< 25 
+50 
+20.0000 – 29.9999MHz 
+< 20 
+40 
+30.0000 – 39.9999MHz 
+< 18 
+30 
+40.0000 – 54.0000MHz 
+Shunt capacitance (C0) 
+< 1.2 
+2.0 
+pF 
+Load capacitance (CL) 
+4.0 
+pF 
+See options 
+Drive Level 
+10 
+100 
+µW 
+Aging (1 year) 
+-2
++2
+ppm 
+@ 25°C±3°C 
+Insulation Resistance 
+500 
+MΩ 
+@ 100Vdc ± 15V 
+•
+Optimized for energy saving wearables and IoT
+applications
+•
+Plated at exceptionally low plating capacitance, as
+low as 4pF, with optimized ESR
+•
+Seam sealed for long term reliability
+•
+Wearables
+•
+Internet of Things (IoT)
+•
+Bluetooth/Bluetooth Low Energy (BLE)
+•
+Wireless modules
+•
+Machine-to-machine (M2M) connectivity
+•
+Ultra-low power MCU
+•
+Near Field Communication (NFC)
+•
+ISM Band
+Key Electrical Specifications 
+Applications 
+Features 
+
+ABRACON IS  
+ISO9001-2015 
+CERTIFIED 
+ Hidden Creek Ln Spicewood TX  78669 
+5101 
+Phone: 512-371-6159 | Fax: 512-351-8858              REVISED: 07-11-22 
+For terms and conditions of sales, please visit: 
+www.abracon.com 
+ 
+ 
+ 
+     
+ 
+       LOW ESR, LOW CL CERAMIC SMD CRYSTAL 
+ 
+ 
+ 
+   ABM8W Series 
+3.2 x 2.5 x 0.8 mm  
+ 
+ 
+RoHS/RoHS II Compliant 
+ 
+ 
+MSL Level = N/A 
+  
+Request Samples 
+Check Inventory 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ABM8W -                  MHz -     -                 -               -       
+                  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Note 1:  Contact Abracon for part number requests 
+with carrier frequency callouts up to 5 & 6 digit accuracy after the decimal. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Frequency in 
+MHz 
+Please specify the 
+Frequency in MHz 
+out to 4 digit 
+accuracy after the 
+decimal. 
+(e.g. 16.0000MHz)  
+Load  
+Capacitance 
+(pF) 
+8: 8pF 
+7: 7pF 
+6: 6pF 
+4: 4pF 
+Packaging 
+Blank: Bulk 
+T3: 3kpcs / reel 
+ 
+Custom ESR 
+if other than 
+standard 
+R □: Specify a value 
+in Ω (e.g.: R40) 
+Freq. Stability 
+U: ± 10 ppm (*) 
+G: ± 15 ppm (**) 
+X: ± 20 ppm (**) 
+W: ± 25 ppm (**) 
+Y: ± 30 ppm (**) 
+H: ± 35 ppm (**) 
+Z: ± 50 ppm 
+Q: ± 100 ppm 
+ 
+(*) Only offered @ 
+Operating Temp.  
+Range options: I, E, & B 
+(**) Only offered @  
+Operating Temp. 
+Range options: I, E, B,  
+C, N, & D 
+ 
+Contact ABRACON 
+for wider Operating  
+Temp. Range. 
+ 
+Freq.  
+Tolerance 
+1: ± 10 ppm 
+7: ± 15 ppm 
+2: ± 20 ppm 
+3: ± 25 ppm 
+4: ± 30 ppm 
+5: ± 50 ppm 
+Operating Temp. 
+I: 0°C ~ 50°C 
+E: 0°C ~ +70°C 
+B: -20°C ~ +70°C 
+C: -30°C ~ +70°C 
+N: -30°C ~ +85°C 
+D: -40°C ~ +85°C 
+J: -40°C ~ +105°C (*) 
+K: -40°C ~ +125°C (*) 
+ 
+(*) Only offered @ 
+Freq. Stability  
+Options: Z & Q. 
+ 
+Contact ABRACON 
+for tighter  
+Frequency Stability. 
+ 
+Options and Part Identification [Note 1] 
+
+ABRACON IS  
+ISO9001-2015 
+CERTIFIED 
+ Hidden Creek Ln Spicewood TX  78669 
+5101 
+Phone: 512-371-6159 | Fax: 512-351-8858              REVISED: 07-11-22 
+For terms and conditions of sales, please visit: 
+www.abracon.com 
+ 
+ 
+ 
+     
+ 
+       LOW ESR, LOW CL CERAMIC SMD CRYSTAL 
+ 
+ 
+ 
+   ABM8W Series 
+3.2 x 2.5 x 0.8 mm  
+ 
+ 
+RoHS/RoHS II Compliant 
+ 
+ 
+MSL Level = N/A 
+  
+Request Samples 
+Check Inventory 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Typical Frequency vs. Temperature Characteristics: 
+
+ABRACON IS  
+ISO9001-2015 
+CERTIFIED 
+ Hidden Creek Ln Spicewood TX  78669 
+5101 
+Phone: 512-371-6159 | Fax: 512-351-8858              REVISED: 07-11-22 
+For terms and conditions of sales, please visit: 
+www.abracon.com 
+ 
+ 
+ 
+     
+ 
+       LOW ESR, LOW CL CERAMIC SMD CRYSTAL 
+ 
+ 
+ 
+   ABM8W Series 
+3.2 x 2.5 x 0.8 mm  
+ 
+ 
+RoHS/RoHS II Compliant 
+ 
+ 
+MSL Level = N/A 
+  
+Request Samples 
+Check Inventory 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Typical ESR (Equivalent Series Resistance) vs. Temperature Characteristics: 
+
+ABRACON IS  
+ISO9001-2015 
+CERTIFIED 
+ Hidden Creek Ln Spicewood TX  78669 
+5101 
+Phone: 512-371-6159 | Fax: 512-351-8858              REVISED: 07-11-22 
+For terms and conditions of sales, please visit: 
+www.abracon.com 
+ 
+ 
+ 
+     
+ 
+       LOW ESR, LOW CL CERAMIC SMD CRYSTAL 
+ 
+ 
+ 
+   ABM8W Series 
+3.2 x 2.5 x 0.8 mm  
+ 
+ 
+RoHS/RoHS II Compliant 
+ 
+ 
+MSL Level = N/A 
+  
+Request Samples 
+Check Inventory 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Frequency: 10.0000MHz  
+Frequency: 10.0000MHz  
+Plating Load: 4pF 
+Plating Load: 6pF 
+C0 
+= 
+0.88 
+pF 
+C0 
+= 
+0.86 
+pF 
+R1 
+= 
+53.82 
+Ω 
+R1 
+= 
+60.62 
+Ω 
+L1 
+= 
+162.02 
+mH 
+L1 
+= 
+164.96 
+mH 
+C1 
+= 
+1.56 
+fF 
+C1 
+= 
+1.54 
+fF 
+Frequency: 27.0000MHz  
+Frequency: 27.0000MHz  
+Plating Load: 4pF 
+Plating Load: 6pF 
+C0 
+= 
+1.16 
+pF 
+C0 
+= 
+1.16 
+pF 
+R1 
+= 
+11.83 
+Ω 
+R1 
+= 
+11.06 
+Ω 
+L1 
+= 
+9.16 
+mH 
+L1 
+= 
+9.10 
+mH 
+C1 
+= 
+3.80 
+fF 
+C1 
+= 
+3.82 
+fF 
+Frequency: 50.0000MHz  
+Frequency: 50.0000MHz  
+Plating Load: 4pF 
+Plating Load: 6pF 
+C0 
+= 
+1.16 
+pF 
+C0 
+= 
+1.15 
+pF 
+R1 
+= 
+7.61 
+Ω 
+R1 
+= 
+8.06 
+Ω 
+L1 
+= 
+2.45 
+mH 
+L1 
+= 
+2.49 
+mH 
+C1 
+= 
+4.14 
+fF 
+C1 
+= 
+4.07 
+fF 
+Typical Frequency Tolerance Distribution (at 25ºC ± 3ºC): 
+SPICE Models (based on typical values at 25ºC ± 3ºC): 
+
+ABRACON IS  
+ISO9001-2015 
+CERTIFIED 
+ Hidden Creek Ln Spicewood TX  78669 
+5101 
+Phone: 512-371-6159 | Fax: 512-351-8858              REVISED: 07-11-22 
+For terms and conditions of sales, please visit: 
+www.abracon.com 
+ 
+ 
+ 
+     
+ 
+       LOW ESR, LOW CL CERAMIC SMD CRYSTAL 
+ 
+ 
+ 
+   ABM8W Series 
+3.2 x 2.5 x 0.8 mm  
+ 
+ 
+RoHS/RoHS II Compliant 
+ 
+ 
+MSL Level = N/A 
+  
+Request Samples 
+Check Inventory 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Typical ESR Distribution (at 25ºC ± 3ºC): 
+
+ABRACON IS  
+ISO9001-2015 
+CERTIFIED 
+ Hidden Creek Ln Spicewood TX  78669 
+5101 
+Phone: 512-371-6159 | Fax: 512-351-8858              REVISED: 07-11-22 
+For terms and conditions of sales, please visit: 
+www.abracon.com 
+ 
+ 
+ 
+     
+ 
+       LOW ESR, LOW CL CERAMIC SMD CRYSTAL 
+ 
+ 
+ 
+   ABM8W Series 
+3.2 x 2.5 x 0.8 mm  
+ 
+ 
+RoHS/RoHS II Compliant 
+ 
+ 
+MSL Level = N/A 
+  
+Request Samples 
+Check Inventory 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Mechanical Dimensions 
+
+ABRACON IS  
+ISO9001-2015 
+CERTIFIED 
+ Hidden Creek Ln Spicewood TX  78669 
+5101 
+Phone: 512-371-6159 | Fax: 512-351-8858              REVISED: 07-11-22 
+For terms and conditions of sales, please visit: 
+www.abracon.com 
+ 
+ 
+ 
+     
+ 
+       LOW ESR, LOW CL CERAMIC SMD CRYSTAL 
+ 
+ 
+ 
+   ABM8W Series 
+3.2 x 2.5 x 0.8 mm  
+ 
+ 
+RoHS/RoHS II Compliant 
+ 
+ 
+MSL Level = N/A 
+  
+Request Samples 
+Check Inventory 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Table 1 
+  
+  
+SnPb Eutectic Process 
+Classification Temperatures (Tc) 
+Package 
+Thickness 
+Volume mm3  
+<350 
+Volume mm3  
+>350 
+<2.5 mm 
+235 °C 
+220 °C 
+>2.5 mm 
+220 °C 
+220 °C 
+Table 2 
+ 
+ 
+ 
+Pb-Free Process 
+Classification Temperatures (Tc) 
+Package 
+Thickness 
+Volume mm3  
+<350 
+Volume mm3  
+350-2000 
+Volume mm3  
+>2000 
+<1.6 mm 
+260 °C 
+260 °C 
+260 °C 
+1.6 mm - 2.5 mm 
+260 °C 
+250 °C 
+245 °C 
+>2.5 mm 
+250 °C 
+245 °C 
+245 °C 
+Profile Feature 
+Sn-Pb Eutectic 
+ Assembly 
+Pb-Free 
+Assembly 
+Preheat / soak 
+  
+   Temperature minimum (Tsmin) 
+100°C 
+150°C 
+   Temperature maximum (Tsmax) 
+150°C 
+200°C 
+   Time (Tsmin to Tsmax) (ts) 
+60 - 120 sec. 
+60 - 120 sec. 
+Average ramp-up rate (Tsmax to TP) 
+3°C/sec. max 
+3°C/sec. max 
+Liquidous temperature (TL) 
+183°C 
+217°C 
+Time at liquidous (tL) 
+60 - 150 sec. 
+60 - 150 sec. 
+Peak package body temperature (TP)* 
+see Table 1 
+see Table 2 
+Time (tp)** within 5°C of the specified classification temperature (TC) 
+20 sec. 
+30 sec. 
+Ramp-down rate (Tp to Tsmax) 
+6°C/sec. max 
+6°C/sec. max 
+Time 25°C to peak temperature 
+6 min. max 
+8 min. max 
+Reflow cycles 
+2 max 
+2 max 
+*Tolerance for peak profile temperature (TP) is defined as a supplier minimum and a user maximum. 
+ 
+**Tolerance for time at peak profile temperature (tp) is defined as supplier minimum and a user maximum. 
+Reflow Profile [JEDEC J-STD-020] 
+
+ABRACON IS  
+ISO9001-2015 
+CERTIFIED 
+ Hidden Creek Ln Spicewood TX  78669 
+5101 
+Phone: 512-371-6159 | Fax: 512-351-8858              REVISED: 07-11-22 
+For terms and conditions of sales, please visit: 
+www.abracon.com 
+ 
+ 
+ 
+     
+ 
+       LOW ESR, LOW CL CERAMIC SMD CRYSTAL 
+ 
+ 
+ 
+   ABM8W Series 
+3.2 x 2.5 x 0.8 mm  
+ 
+ 
+RoHS/RoHS II Compliant 
+ 
+ 
+MSL Level = N/A 
+  
+Request Samples 
+Check Inventory 
+ 
+T3: Tape and reel (3,000pcs/reel) 
+ 
+ATTENTION: Abracon LLC’s products are COTS – Commercial-Off-The-Shelf products; suitable for Commercial, Industrial and, where designated, Automotive Applications. Abracon’s products 
+are not specifically designed for Military, Aviation, Aerospace, Life-dependent Medical applications or any application requiring high reliability where component failure could result in loss of life 
+and/or property. For applications requiring high reliability and/or presenting an extreme operating environment, written consent and authorization from Abracon LLC is required. Please contact 
+Abracon LLC for more information.
+ATTENTION: Abracon LLC’s products are COTS – Commercial-Off-The-Shelf products; suitable for Commercial, Industrial and, where designated, Automotive Applications. Abracon’s products 
+are not specifically designed for Military, Aviation, Aerospace, Life-dependent Medical applications or any application requiring high reliability where component failure could result in loss of life 
+and/or property. For applications requiring high reliability and/or presenting an extreme operating environment, written consent and authorization from Abracon LLC is required. Please contact 
+Abracon LLC for more information.
+Packaging: 

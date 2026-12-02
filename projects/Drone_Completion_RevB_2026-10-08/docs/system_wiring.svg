@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="900" viewBox="0 0 1160 900"><style>text{font-family:Arial,sans-serif;fill:#172c3d}.label{font-size:15px}.small{font-size:12px}.title{font-size:25px;font-weight:700}</style><rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="30" y="40" class="title">Revision B system wiring — exact FC pins, labeled external pads</text>
+<text x="30" y="68" class="small">No orders / no physical assembly. Wire colors and ESC plug order must be verified.</text>
+<rect x="30" y="115" width="210" height="105" rx="7" fill="#e0edf5" stroke="#334155"/>
+<text x="42" y="140" class="label">4S 850 mAh XT60</text>
+<text x="42" y="163" class="small">14.8 V nominal / 16.8 V full</text>
+<text x="42" y="183" class="small">BAT+ and BAT− parallel branches</text>
+<text x="42" y="203" class="small">LiPo balance charger stays off aircraft</text>
+<rect x="310" y="115" width="290" height="105" rx="7" fill="#e0edf5" stroke="#334155"/>
+<text x="322" y="140" class="label">JHEMCU EM40A 4-in-1</text>
+<text x="322" y="163" class="small">BAT+ / BAT− + rated capacitor</text>
+<text x="322" y="183" class="small">Actual SIGNAL 1..4 and GND pads</text>
+<text x="322" y="203" class="small">2–6S; no BEC; actual DShot300 test</text>
+<rect x="700" y="115" width="410" height="105" rx="7" fill="#e0edf5" stroke="#334155"/>
+<text x="712" y="140" class="label">4 brushless motors / 4024 two-blade props</text>
+<text x="712" y="163" class="small">M1 rear-right CW     M2 front-right CCW</text>
+<text x="712" y="183" class="small">M3 rear-left CCW     M4 front-left CW</text>
+<text x="712" y="203" class="small">View from above: PCB FRONT / CAD +Y forward</text>
+<path d="M240,140 L310,140" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M240,195 L310,195" fill="none" stroke="#172c3d" stroke-width="2"/>
+<path d="M600,168 L700,168" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="611" y="158" class="small">3 phase / motor</text>
+<rect x="30" y="285" width="210" height="105" rx="7" fill="#e0edf5" stroke="#334155"/>
+<text x="42" y="310" class="label">Pololu D24V5F5 buck</text>
+<text x="42" y="333" class="small">VIN ← battery BAT+; GND common</text>
+<text x="42" y="353" class="small">VOUT regulated 5 V / 500 mA</text>
+<text x="42" y="373" class="small">SHDN unused; insulate PCB</text>
+<path d="M80,220 L80,285" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M210,220 L210,285" fill="none" stroke="#172c3d" stroke-width="2"/>
+<rect x="310" y="280" width="360" height="275" rx="7" fill="#dbeafe" stroke="#334155"/>
+<text x="322" y="305" class="label">STM32F405 controller — revision B</text>
+<text x="322" y="328" class="small">J6.1  5 V IN     J6.2 GND</text>
+<text x="322" y="348" class="small">J6.3  BAT_RAW sense only</text>
+<text x="322" y="368" class="small">J3.1 / .2 / .3 / .4  M1 / M2 / M3 / M4</text>
+<text x="322" y="388" class="small">J3.5  ESC signal GND</text>
+<text x="322" y="408" class="small">J4.1/.2  GPS 5 V/GND</text>
+<text x="322" y="428" class="small">J4.3 ← GPS TX      J4.4 → GPS RX</text>
+<text x="322" y="448" class="small">J8.1/.2 RX 5 V/GND; J8.3 ← iBUS</text>
+<text x="322" y="468" class="small">J9.3 SCL / .4 SDA; .2 GND</text>
+<text x="322" y="488" class="small">Onboard ICM-20602 + BME280</text>
+<path d="M240,320 L310,320" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M240,365 L310,365" fill="none" stroke="#172c3d" stroke-width="2"/>
+<text x="247" y="308" class="small">5 V</text>
+<path d="M268,140 L268,340" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M268,340 L310,340" fill="none" stroke="#b45309" stroke-width="2"/>
+<path d="M240,140 L268,140" fill="none" stroke="#b45309" stroke-width="2"/>
+<text x="272" y="263" class="small">raw sense</text>
+<path d="M455,220 L455,280" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="468" y="252" class="small">4 signals + GND</text>
+<rect x="750" y="285" width="360" height="125" rx="7" fill="#e0edf5" stroke="#334155"/>
+<text x="762" y="310" class="label">Flywoo GM10 Nano V3 with compass</text>
+<text x="762" y="333" class="small">Actual module 5V / GND / TX / RX → J4</text>
+<text x="762" y="353" class="small">Actual SDA / SCL → J9.4 / J9.3</text>
+<text x="762" y="373" class="small">J9.1 (3.3 V) UNUSED; powered via J4</text>
+<text x="762" y="393" class="small">Check 6-pad labels / compass ID / 3.3 V bus</text>
+<path d="M670,390 L750,330" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text x="681" y="392" class="small">UART + I²C</text>
+<rect x="750" y="465" width="360" height="125" rx="7" fill="#e0edf5" stroke="#334155"/>
+<text x="762" y="490" class="label">FS-iA6B ↔ FS-i6 six-channel radio</text>
+<text x="762" y="513" class="small">iBUS SERVO output → J8.3; 5V/GND</text>
+<text x="762" y="533" class="small">J8.4 unused; do not use SENS port</text>
+<text x="762" y="553" class="small">Four controls + ARM ch5 + modes ch6</text>
+<text x="762" y="573" class="small">Prove RF-loss detection with props off</text>
+<path d="M670,445 L750,490" fill="none" stroke="#2563eb" stroke-width="2"/>
+<rect x="30" y="645" width="320" height="115" rx="7" fill="#e0edf5" stroke="#334155"/>
+<text x="42" y="670" class="label">SWD probe / candidate Tiny2040</text>
+<text x="42" y="693" class="small">J1.1 3.3 V reference; target separately powered</text>
+<text x="42" y="713" class="small">J1.2 SWDIO ← Tiny GPIO3; .4 SWCLK ← GPIO2</text>
+<text x="42" y="733" class="small">J1.10 NRST ← optional GPIO1; GND common</text>
+<text x="42" y="753" class="small">Verify actual probe; never supply 5 V to 3.3 V</text>
+<path d="M350,685 L410,555" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<rect x="480" y="645" width="280" height="115" rx="7" fill="#e0edf5" stroke="#334155"/>
+<text x="492" y="670" class="label">Micro-USB host / Configurator</text>
+<text x="492" y="693" class="small">J7 data / ground / VBUS detection</text>
+<text x="492" y="713" class="small">USB VBUS ≠ FC 5 V rail</text>
+<text x="492" y="733" class="small">External regulated 5 V still required</text>
+<text x="492" y="753" class="small">Detach/attach gated by buffered VBUS</text>
+<path d="M540,645 L540,555" fill="none" stroke="#7c3aed" stroke-width="2"/>
+<rect x="820" y="645" width="290" height="115" rx="7" fill="#fef3c7" stroke="#334155"/>
+<text x="832" y="670" class="label">Common ground / sequencing</text>
+<text x="832" y="693" class="small">Buck, FC, ESC, GPS, RX share GND</text>
+<text x="832" y="713" class="small">Never connect raw LiPo to 5 V IN</text>
+<text x="832" y="733" class="small">Disconnect sense if FC 5 V is absent</text>
+<text x="832" y="753" class="small">Default disarmed; BENCH build cannot arm</text>
+<text x="30" y="821" class="small">FC connector pad numbers come from final_netlist.xml. Use assembly.svg and continuity checks to establish physical pin 1.</text>
+<text x="30" y="846" class="small">ESC connector order and module wire colors are intentionally unspecified because the actual hardware revision has not been inspected.</text>
+</svg>

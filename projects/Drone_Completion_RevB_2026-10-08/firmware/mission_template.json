@@ -1,0 +1,7 @@
+{
+  "home": {"latitude_deg": null, "longitude_deg": null},
+  "rth_altitude_m": 15,
+  "waypoints": [
+    {"latitude_deg": null, "longitude_deg": null, "altitude_m_relative_home": 8, "speed_m_s": 1}
+  ]
+}
